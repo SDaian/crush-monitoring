@@ -1,12 +1,12 @@
 {
   "_comment": "Generated from real official disclosures by congress/landing_data.py (daily Action). Do not edit by hand. 'filedDaysLate' counts days past the STOCK Act's 45-day statutory maximum; 0 = on time.",
   "windowDays": 45,
-  "from": "2026-10-11",
-  "to": "2026-11-25",
-  "members": 20,
-  "buys": 204,
+  "from": "2026-10-15",
+  "to": "2026-11-29",
+  "members": 17,
+  "buys": 163,
   "options": 0,
-  "companies": 134,
+  "companies": 103,
   "rows": [
     {
       "ticker": "NVDA",
@@ -37,58 +37,6 @@
       "estLabel": "$72K",
       "est": 72004,
       "lastFiling": "2026-11-25"
-    },
-    {
-      "ticker": "TSM",
-      "tickerLabel": "TSM",
-      "slug": "tsm",
-      "company": "Taiwan Semiconductor Manufacturing Company Ltd.",
-      "members": 3,
-      "buyers": [
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        },
-        {
-          "name": "Cleo Fields",
-          "slug": "cleo-fields"
-        },
-        {
-          "name": "Gilbert Ray Cisneros, Jr.",
-          "slug": "gilbert-ray-cisneros-jr"
-        }
-      ],
-      "buys": 4,
-      "options": 0,
-      "estLabel": "$32K",
-      "est": 32002,
-      "lastFiling": "2026-11-23"
-    },
-    {
-      "ticker": "MSFT",
-      "tickerLabel": "MSFT",
-      "slug": "msft",
-      "company": "Microsoft Corporation",
-      "members": 3,
-      "buyers": [
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        },
-        {
-          "name": "Lisa C. McClain",
-          "slug": null
-        },
-        {
-          "name": "Michael A. Rulli",
-          "slug": null
-        }
-      ],
-      "buys": 3,
-      "options": 0,
-      "estLabel": "$24K",
-      "est": 24002,
-      "lastFiling": "2026-11-23"
     },
     {
       "ticker": "PLD",
@@ -135,28 +83,6 @@
       "lastFiling": "2026-11-23"
     },
     {
-      "ticker": "T",
-      "tickerLabel": "T",
-      "slug": "t",
-      "company": "AT&T Inc.",
-      "members": 2,
-      "buyers": [
-        {
-          "name": "David J. Taylor",
-          "slug": null
-        },
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        }
-      ],
-      "buys": 5,
-      "options": 0,
-      "estLabel": "$40K",
-      "est": 40002,
-      "lastFiling": "2026-11-23"
-    },
-    {
       "ticker": "MU",
       "tickerLabel": "MU",
       "slug": "mu",
@@ -166,6 +92,28 @@
         {
           "name": "John J. McGuire III",
           "slug": "john-j-mcguire-iii"
+        },
+        {
+          "name": "Harriet M. Hageman",
+          "slug": null
+        }
+      ],
+      "buys": 4,
+      "options": 0,
+      "estLabel": "$32K",
+      "est": 32002,
+      "lastFiling": "2026-11-23"
+    },
+    {
+      "ticker": "T",
+      "tickerLabel": "T",
+      "slug": "t",
+      "company": "AT&T Inc.",
+      "members": 2,
+      "buyers": [
+        {
+          "name": "David J. Taylor",
+          "slug": null
         },
         {
           "name": "Harriet M. Hageman",
@@ -201,47 +149,25 @@
       "lastFiling": "2026-11-23"
     },
     {
-      "ticker": "BHE",
-      "tickerLabel": "BHE",
-      "slug": null,
-      "company": "Benchmark Electronics, Inc.",
+      "ticker": "TSM",
+      "tickerLabel": "TSM",
+      "slug": "tsm",
+      "company": "Taiwan Semiconductor Manufacturing Company Ltd.",
       "members": 2,
       "buyers": [
-        {
-          "name": "Gilbert Ray Cisneros, Jr.",
-          "slug": "gilbert-ray-cisneros-jr"
-        },
-        {
-          "name": "Josh Gottheimer",
-          "slug": "josh-gottheimer"
-        }
-      ],
-      "buys": 2,
-      "options": 0,
-      "estLabel": "$41K",
-      "est": 40501,
-      "lastFiling": "2026-11-05"
-    },
-    {
-      "ticker": "ABT",
-      "tickerLabel": "ABT",
-      "slug": "abt",
-      "company": "Abbott Laboratories",
-      "members": 2,
-      "buyers": [
-        {
-          "name": "Gilbert Ray Cisneros, Jr.",
-          "slug": "gilbert-ray-cisneros-jr"
-        },
         {
           "name": "Harriet M. Hageman",
           "slug": null
+        },
+        {
+          "name": "Cleo Fields",
+          "slug": "cleo-fields"
         }
       ],
-      "buys": 2,
+      "buys": 3,
       "options": 0,
-      "estLabel": "$16K",
-      "est": 16001,
+      "estLabel": "$24K",
+      "est": 24002,
       "lastFiling": "2026-11-23"
     },
     {
@@ -289,6 +215,28 @@
       "lastFiling": "2026-11-10"
     },
     {
+      "ticker": "MSFT",
+      "tickerLabel": "MSFT",
+      "slug": "msft",
+      "company": "Microsoft Corporation",
+      "members": 2,
+      "buyers": [
+        {
+          "name": "Harriet M. Hageman",
+          "slug": null
+        },
+        {
+          "name": "Michael A. Rulli",
+          "slug": null
+        }
+      ],
+      "buys": 2,
+      "options": 0,
+      "estLabel": "$16K",
+      "est": 16001,
+      "lastFiling": "2026-11-23"
+    },
+    {
       "ticker": "NOW",
       "tickerLabel": "NOW",
       "slug": "now",
@@ -323,28 +271,6 @@
         },
         {
           "name": "Thomas H. Kean, Jr.",
-          "slug": null
-        }
-      ],
-      "buys": 2,
-      "options": 0,
-      "estLabel": "$16K",
-      "est": 16001,
-      "lastFiling": "2026-11-23"
-    },
-    {
-      "ticker": "VZ",
-      "tickerLabel": "VZ",
-      "slug": "vz",
-      "company": "Verizon Communications Inc.",
-      "members": 2,
-      "buyers": [
-        {
-          "name": "Gilbert Ray Cisneros, Jr.",
-          "slug": "gilbert-ray-cisneros-jr"
-        },
-        {
-          "name": "Harriet M. Hageman",
           "slug": null
         }
       ],
@@ -443,6 +369,60 @@
       "estLabel": "$24K",
       "est": 24002,
       "lastFiling": "2026-11-23"
+    },
+    {
+      "ticker": "DDOG",
+      "tickerLabel": "DDOG",
+      "slug": null,
+      "company": "Datadog, Inc.",
+      "members": 1,
+      "buyers": [
+        {
+          "name": "Jonathan L. Jackson",
+          "slug": null
+        }
+      ],
+      "buys": 2,
+      "options": 0,
+      "estLabel": "$83K",
+      "est": 83001,
+      "lastFiling": "2026-11-13"
+    },
+    {
+      "ticker": "EL",
+      "tickerLabel": "EL",
+      "slug": null,
+      "company": "Estee Lauder Companies, Inc.",
+      "members": 1,
+      "buyers": [
+        {
+          "name": "Jonathan L. Jackson",
+          "slug": null
+        }
+      ],
+      "buys": 2,
+      "options": 0,
+      "estLabel": "$83K",
+      "est": 83001,
+      "lastFiling": "2026-11-13"
+    },
+    {
+      "ticker": "UPS",
+      "tickerLabel": "UPS",
+      "slug": "ups",
+      "company": "United Parcel Service, Inc.",
+      "members": 1,
+      "buyers": [
+        {
+          "name": "Harriet M. Hageman",
+          "slug": null
+        }
+      ],
+      "buys": 2,
+      "options": 0,
+      "estLabel": "$41K",
+      "est": 40501,
+      "lastFiling": "2026-11-23"
     }
   ],
   "largest": {
@@ -459,7 +439,7 @@
   "faq": [
     {
       "q": "What stocks is Congress buying?",
-      "a": "In filings from the last 45 days, to Nov 25, 2026, 20 members of Congress disclosed 204 purchases across 134 companies. The stocks bought by the most members were NVDA (4 members), TSM (3 members) and MSFT (3 members). Filings arrive up to 45 days after the trade: this is recent disclosure, not live trading."
+      "a": "In filings from the last 45 days, to Nov 29, 2026, 17 members of Congress disclosed 163 purchases across 103 companies. The stocks bought by the most members were NVDA (4 members), PLD (2 members) and PG (2 members). Filings arrive up to 45 days after the trade: this is recent disclosure, not live trading."
     },
     {
       "q": "What is the largest stock purchase Congress disclosed recently?",
