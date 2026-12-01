@@ -12,29 +12,25 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-11-27",
-    "price": 172.86,
-    "chg1d": -0.21,
-    "chg1w": 2.98,
-    "chg1m": 9.23,
-    "rsi14": 65.8,
-    "sma50": 158.86,
-    "sma200": 150.52,
-    "ema8": 171.18,
-    "ema21": 167.83,
-    "emaGap": 2.0,
-    "vsSma50": 8.8,
-    "vsSma200": 14.8,
-    "relVol": 0.49,
+    "asOf": "2026-11-30",
+    "price": 172.96,
+    "chg1d": 0.06,
+    "chg1w": 2.12,
+    "chg1m": 7.7,
+    "rsi14": 65.9,
+    "sma50": 159.39,
+    "sma200": 150.58,
+    "ema8": 171.58,
+    "ema21": 168.29,
+    "emaGap": 1.95,
+    "vsSma50": 8.5,
+    "vsSma200": 14.9,
+    "relVol": 1.06,
     "vol1y": 20.9,
     "high52w": 173.23,
     "low52w": 138.04,
     "rangePos": 99.0,
     "series": [
-      {
-        "d": "2025-12-05",
-        "c": 143.45
-      },
       {
         "d": "2025-12-12",
         "c": 142.84
@@ -238,6 +234,10 @@
       {
         "d": "2026-11-27",
         "c": 172.86
+      },
+      {
+        "d": "2026-11-30",
+        "c": 172.96
       }
     ],
     "signals": [],
@@ -280,19 +280,19 @@
     }
   },
   "summary": {
-    "trades": 71,
+    "trades": 72,
     "members": 32,
     "congress": 31,
     "executive": 1,
     "whoLabel": "31 members of Congress and 1 executive-branch filer",
     "buys": 35,
-    "sells": 36,
+    "sells": 37,
     "other": 0,
     "firstTx": "2024-08-07",
-    "lastTx": "2026-11-05",
-    "lastFiling": "2026-11-24",
+    "lastTx": "2026-11-24",
+    "lastFiling": "2026-11-29",
     "estBuyLabel": "$329K",
-    "estSellLabel": "$852K",
+    "estSellLabel": "$860K",
     "pctLate": 18
   },
   "topMembers": [
@@ -301,10 +301,10 @@
       "slug": "david-j-taylor",
       "party": "R",
       "chamber": "House",
-      "trades": 15,
+      "trades": 16,
       "buys": 11,
-      "sells": 4,
-      "estLabel": "$120K",
+      "sells": 5,
+      "estLabel": "$128K",
       "hasPage": false
     },
     {
@@ -408,6 +408,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "David J. Taylor",
+      "memberSlug": "david-j-taylor",
+      "hasPage": false,
+      "party": "R",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-24",
+      "filedDate": "2026-11-29",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf"
+    },
     {
       "member": "David J. Taylor",
       "memberSlug": "david-j-taylor",
@@ -695,33 +707,21 @@
       "filedDate": "2026-11-23",
       "daysLate": 234,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
-    },
-    {
-      "member": "Lloyd Doggett",
-      "memberSlug": "lloyd-doggett",
-      "hasPage": false,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-02-17",
-      "filedDate": "2026-03-05",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034132.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded PG stock?",
-      "a": "31 members of Congress and 1 executive-branch filer have disclosed 71 PG trades since August 2024. The most active is David J. Taylor, with 15 trades, followed by Lloyd Doggett and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "31 members of Congress and 1 executive-branch filer have disclosed 72 PG trades since August 2024. The most active is David J. Taylor, with 16 trades, followed by Lloyd Doggett and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling PG?",
-      "a": "Of the 71 disclosed PG trades, 35 were buys and 36 were sells. By the midpoint of each filed amount bracket, the buying comes to about $329K and the selling to about $852K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 72 disclosed PG trades, 35 were buys and 37 were sells. By the midpoint of each filed amount bracket, the buying comes to about $329K and the selling to about $860K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are PG trades disclosed?",
-      "a": "18% of the disclosed PG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 5, 2026, and the newest filing arrived on Nov 24, 2026."
+      "a": "18% of the disclosed PG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 24, 2026, and the newest filing arrived on Nov 29, 2026."
     }
   ]
 }

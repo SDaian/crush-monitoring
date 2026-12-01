@@ -409,34 +409,8 @@
   "Alan Armstrong": {
    "bioguide": "A000383",
    "chamber": "senate",
-   "committees": [
-    {
-     "id": "SSHR",
-     "name": "Senate Committee on Health, Education, Labor, and Pensions",
-     "shortName": "Senate Health, Education, Labor & Pensions",
-     "url": "http://www.help.senate.gov/",
-     "title": null,
-     "subcommittees": [
-      {
-       "name": "Employment and Workplace Safety",
-       "title": null
-      },
-      {
-       "name": "Primary Health and Retirement Security",
-       "title": null
-      }
-     ]
-    },
-    {
-     "id": "SLIA",
-     "name": "Senate Committee on Indian Affairs",
-     "shortName": "Senate Indian Affairs",
-     "url": "http://www.indian.senate.gov/",
-     "title": null,
-     "subcommittees": []
-    }
-   ],
-   "reason": "assigned"
+   "committees": [],
+   "reason": "former_member"
   },
   "Alex Padilla": {
    "bioguide": "P000145",
@@ -2870,7 +2844,7 @@
       },
       {
        "name": "Middle East and North Africa",
-       "title": "Ranking Member"
+       "title": null
       }
      ]
     }
@@ -2889,7 +2863,7 @@
      "title": null,
      "subcommittees": [
       {
-       "name": "Oversight and Intelligence",
+       "name": "Middle East and North Africa",
        "title": null
       }
      ]
@@ -5357,8 +5331,96 @@
   "Darline Graham": {
    "bioguide": "G000608",
    "chamber": "senate",
-   "committees": [],
-   "reason": "none_current"
+   "committees": [
+    {
+     "id": "SSAP",
+     "name": "Senate Committee on Appropriations",
+     "shortName": "Senate Appropriations",
+     "url": "http://www.appropriations.senate.gov/",
+     "title": null,
+     "subcommittees": [
+      {
+       "name": "Commerce, Justice, Science, and Related Agencies",
+       "title": null
+      },
+      {
+       "name": "Departments of Labor, Health and Human Services, and Education, and Related Agencies",
+       "title": null
+      },
+      {
+       "name": "Energy and Water Development",
+       "title": null
+      },
+      {
+       "name": "Financial Services and General Government",
+       "title": null
+      },
+      {
+       "name": "Military Construction, Veterans Affairs, and Related Agencies",
+       "title": null
+      },
+      {
+       "name": "Transportation, Housing and Urban Development, and Related Agencies",
+       "title": null
+      }
+     ]
+    },
+    {
+     "id": "SSEV",
+     "name": "Senate Committee on Environment and Public Works",
+     "shortName": "Senate Environment & Public Works",
+     "url": "http://www.epw.senate.gov/",
+     "title": null,
+     "subcommittees": [
+      {
+       "name": "Chemical Safety, Waste Management, Environmental Justice, and Regulatory Oversight",
+       "title": null
+      },
+      {
+       "name": "Clean Air, Climate, and Nuclear Innovation and Safety",
+       "title": null
+      },
+      {
+       "name": "Transportation and Infrastructure",
+       "title": null
+      }
+     ]
+    },
+    {
+     "id": "SSBU",
+     "name": "Senate Committee on the Budget",
+     "shortName": "Senate the Budget",
+     "url": "http://www.budget.senate.gov/",
+     "title": null,
+     "subcommittees": []
+    },
+    {
+     "id": "SSJU",
+     "name": "Senate Committee on the Judiciary",
+     "shortName": "Senate the Judiciary",
+     "url": "http://www.judiciary.senate.gov/",
+     "title": null,
+     "subcommittees": [
+      {
+       "name": "Border Security and Immigration",
+       "title": null
+      },
+      {
+       "name": "Crime and Counterterrorism",
+       "title": null
+      },
+      {
+       "name": "Federal Courts, Oversight, Agency Action, and Federal Rights",
+       "title": null
+      },
+      {
+       "name": "Privacy, Technology, and the Law",
+       "title": null
+      }
+     ]
+    }
+   ],
+   "reason": "assigned"
   },
   "Darrell Issa": {
    "bioguide": "I000056",
@@ -6054,7 +6116,12 @@
      "shortName": "House Foreign Affairs",
      "url": "https://foreignaffairs.house.gov/",
      "title": null,
-     "subcommittees": []
+     "subcommittees": [
+      {
+       "name": "Oversight and Intelligence",
+       "title": null
+      }
+     ]
     }
    ],
    "reason": "assigned"
@@ -7551,8 +7618,17 @@
   "Everton Blair Jr.": {
    "bioguide": "B001328",
    "chamber": "house",
-   "committees": [],
-   "reason": "none_current"
+   "committees": [
+    {
+     "id": "HSBA",
+     "name": "House Committee on Financial Services",
+     "shortName": "House Financial Services",
+     "url": "https://financialservices.house.gov/",
+     "title": null,
+     "subcommittees": []
+    }
+   ],
+   "reason": "assigned"
   },
   "Frank D. Lucas": {
    "bioguide": "L000491",
@@ -10047,7 +10123,7 @@
        "title": null
       },
       {
-       "name": "Oversight and Intelligence",
+       "name": "Middle East and North Africa",
        "title": "Ranking Member"
       }
      ]
@@ -12821,6 +12897,10 @@
        "title": null
       },
       {
+       "name": "Oversight and Intelligence",
+       "title": "Ranking Member"
+      },
+      {
        "name": "Western Hemisphere",
        "title": null
       }
@@ -13868,28 +13948,10 @@
    "reason": "assigned"
   },
   "Kevin Hern": {
-   "bioguide": "H001082",
+   "bioguide": "T000493",
    "chamber": "house",
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means",
-     "shortName": "House Ways & Means",
-     "url": "https://waysandmeans.house.gov/",
-     "title": null,
-     "subcommittees": [
-      {
-       "name": "Health",
-       "title": null
-      },
-      {
-       "name": "Tax",
-       "title": null
-      }
-     ]
-    }
-   ],
-   "reason": "assigned"
+   "committees": [],
+   "reason": "none_current"
   },
   "Kevin Kiley": {
    "bioguide": "K000401",
@@ -15140,7 +15202,16 @@
      "shortName": "House Veterans' Affairs",
      "url": "https://veterans.house.gov/",
      "title": null,
-     "subcommittees": []
+     "subcommittees": [
+      {
+       "name": "Health",
+       "title": null
+      },
+      {
+       "name": "Technology Modernization",
+       "title": null
+      }
+     ]
     }
    ],
    "reason": "assigned"
@@ -15928,7 +15999,12 @@
      "shortName": "House Foreign Affairs",
      "url": "https://foreignaffairs.house.gov/",
      "title": null,
-     "subcommittees": []
+     "subcommittees": [
+      {
+       "name": "Africa",
+       "title": null
+      }
+     ]
     }
    ],
    "reason": "assigned"
@@ -25382,7 +25458,12 @@
      "shortName": "House Foreign Affairs",
      "url": "https://foreignaffairs.house.gov/",
      "title": null,
-     "subcommittees": []
+     "subcommittees": [
+      {
+       "name": "Western Hemisphere",
+       "title": null
+      }
+     ]
     },
     {
      "id": "HSGO",

@@ -7,7 +7,7 @@
   "chamber": "Senate",
   "district": null,
   "bioguide": "A000383",
-  "former": false,
+  "former": true,
   "knownAs": [],
   "summary": {
     "trades": 731,
@@ -8470,11 +8470,11 @@
   "performance": {
     "available": true,
     "benchLabel": "S&P 500",
-    "asofDate": "2026-11-27",
+    "asofDate": "2026-11-30",
     "kpis": {
-      "medianPct": 9.4,
-      "medianBenchPct": 14.9,
-      "beat": 30,
+      "medianPct": 8.7,
+      "medianBenchPct": 15.6,
+      "beat": 31,
       "beatOf": 72,
       "priced": 72,
       "pricedOf": 322
@@ -8516,7 +8516,8 @@
         "2026-11-06",
         "2026-11-13",
         "2026-11-20",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-30"
       ],
       "member": [
         100.0,
@@ -8554,7 +8555,8 @@
         116.6,
         120.3,
         108.9,
-        115.3
+        115.3,
+        116.1
       ],
       "bench": [
         100.0,
@@ -8592,7 +8594,8 @@
         115.9,
         118.9,
         108.8,
-        114.8
+        114.8,
+        115.6
       ],
       "buys": 72
     },
@@ -8600,172 +8603,95 @@
       {
         "ticker": "ASML",
         "txDate": "2026-03-31",
-        "pct": 0.4,
-        "benchPct": 12.0,
-        "excess": -11.6
+        "pct": -0.4,
+        "benchPct": 12.7,
+        "excess": -13.1
       },
       {
         "ticker": "AZN",
         "txDate": "2026-03-31",
-        "pct": -6.9,
-        "benchPct": 12.0,
-        "excess": -18.9
+        "pct": -7.7,
+        "benchPct": 12.7,
+        "excess": -20.4
       },
       {
         "ticker": "TSLA",
         "txDate": "2026-03-30",
-        "pct": 12.6,
-        "benchPct": 15.2,
-        "excess": -2.6
+        "pct": 16.5,
+        "benchPct": 16.0,
+        "excess": 0.5
       },
       {
         "ticker": "UBER",
         "txDate": "2026-03-30",
-        "pct": -4.7,
-        "benchPct": 15.2,
-        "excess": -19.9
+        "pct": -5.8,
+        "benchPct": 16.0,
+        "excess": -21.8
       },
       {
         "ticker": "GOOG",
         "txDate": "2026-03-30",
-        "pct": -0.3,
-        "benchPct": 15.2,
-        "excess": -15.5
+        "pct": 6.8,
+        "benchPct": 16.0,
+        "excess": -9.2
       },
       {
         "ticker": "AAPL",
         "txDate": "2026-03-30",
-        "pct": 45.4,
-        "benchPct": 15.2,
-        "excess": 30.2
+        "pct": 43.5,
+        "benchPct": 16.0,
+        "excess": 27.5
       },
       {
         "ticker": "ASML",
         "txDate": "2026-03-30",
-        "pct": 5.7,
-        "benchPct": 15.2,
-        "excess": -9.5
+        "pct": 5.0,
+        "benchPct": 16.0,
+        "excess": -11.0
       },
       {
         "ticker": "AZN",
         "txDate": "2026-03-30",
-        "pct": -5.3,
-        "benchPct": 15.2,
-        "excess": -20.5
+        "pct": -6.1,
+        "benchPct": 16.0,
+        "excess": -22.1
       },
       {
         "ticker": "GS",
         "txDate": "2026-03-30",
-        "pct": 0.7,
-        "benchPct": 15.2,
-        "excess": -14.5
+        "pct": 2.8,
+        "benchPct": 16.0,
+        "excess": -13.2
       },
       {
         "ticker": "JNJ",
         "txDate": "2026-03-30",
-        "pct": 13.6,
-        "benchPct": 15.2,
-        "excess": -1.6
+        "pct": 11.7,
+        "benchPct": 16.0,
+        "excess": -4.3
       },
       {
         "ticker": "MSFT",
         "txDate": "2026-03-30",
-        "pct": 37.3,
-        "benchPct": 15.2,
-        "excess": 22.1
+        "pct": 35.7,
+        "benchPct": 16.0,
+        "excess": 19.7
       },
       {
         "ticker": "NVO",
         "txDate": "2026-03-30",
-        "pct": 16.4,
-        "benchPct": 15.2,
-        "excess": 1.2
+        "pct": 16.6,
+        "benchPct": 16.0,
+        "excess": 0.6
       }
     ],
     "rowsOf": 72
   },
-  "committees": {
-    "reason": "assigned",
-    "committees": [
-      {
-        "name": "Senate Health, Education, Labor & Pensions",
-        "url": "http://www.help.senate.gov/",
-        "title": null,
-        "subcommittees": [
-          "Employment and Workplace Safety",
-          "Primary Health and Retirement Security"
-        ]
-      },
-      {
-        "name": "Senate Indian Affairs",
-        "url": "http://www.indian.senate.gov/",
-        "title": null,
-        "subcommittees": []
-      }
-    ],
-    "overlap": [
-      {
-        "sector": "health",
-        "label": "Health care & pharma",
-        "committees": [
-          "Senate Health, Education, Labor & Pensions"
-        ],
-        "tickers": [
-          {
-            "ticker": "NVS",
-            "count": 2
-          },
-          {
-            "ticker": "AZN",
-            "count": 2
-          },
-          {
-            "ticker": "DGX",
-            "count": 2
-          },
-          {
-            "ticker": "JNJ",
-            "count": 2
-          },
-          {
-            "ticker": "SNY",
-            "count": 1
-          },
-          {
-            "ticker": "NVO",
-            "count": 1
-          },
-          {
-            "ticker": "UHS",
-            "count": 1
-          },
-          {
-            "ticker": "ZBH",
-            "count": 1
-          },
-          {
-            "ticker": "VRTX",
-            "count": 1
-          },
-          {
-            "ticker": "UNH",
-            "count": 1
-          }
-        ],
-        "more": 32,
-        "symbols": 42,
-        "trades": 46
-      }
-    ],
-    "coverage": {
-      "classified": 289,
-      "total": 345
-    }
-  },
+  "committees": null,
   "faq": [
     {
       "q": "What stocks does Alan Armstrong trade?",
-      "a": "Alan Armstrong has disclosed 731 trades across 345 tickers since March 2026. The most traded are WMB (5), NVS (2) and SAN (2). Each trade on this page links to the official filing it came from."
+      "a": "Alan Armstrong, a former member of Congress, has disclosed 731 trades across 345 tickers since March 2026. The most traded are WMB (5), NVS (2) and SAN (2). Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Does Alan Armstrong disclose trades on time?",
