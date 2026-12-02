@@ -12,24 +12,24 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-11-30",
-    "price": 192.42,
-    "chg1d": 18.03,
-    "chg1w": 35.14,
-    "chg1m": -13.44,
-    "rsi14": 50.8,
-    "sma50": 224.02,
-    "sma200": 224.35,
-    "ema8": 170.51,
-    "ema21": 183.04,
-    "emaGap": -6.85,
-    "vsSma50": -14.1,
-    "vsSma200": -14.2,
-    "relVol": 1.41,
-    "vol1y": 112.5,
+    "asOf": "2026-12-01",
+    "price": 227.22,
+    "chg1d": 18.09,
+    "chg1w": 35.13,
+    "chg1m": 11.84,
+    "rsi14": 58.9,
+    "sma50": 223.11,
+    "sma200": 224.78,
+    "ema8": 183.11,
+    "ema21": 187.05,
+    "emaGap": -2.11,
+    "vsSma50": 1.8,
+    "vsSma200": 1.1,
+    "relVol": 2.09,
+    "vol1y": 113.4,
     "high52w": 345.85,
     "low52w": 76.97,
-    "rangePos": 43.0,
+    "rangePos": 56.0,
     "series": [
       {
         "d": "2025-12-12",
@@ -236,36 +236,36 @@
         "c": 163.02
       },
       {
-        "d": "2026-11-30",
-        "c": 192.42
+        "d": "2026-12-01",
+        "c": 227.22
       }
     ],
     "signals": [
       {
-        "type": "death_cross",
-        "asof": "2026-11-30",
-        "label": "Death cross (50-day below 200-day)",
-        "dir": "bear"
+        "type": "reclaim_sma50",
+        "asof": "2026-12-01",
+        "label": "Reclaimed the 50-day average",
+        "dir": "bull"
       }
     ],
     "score": {
-      "label": "Strong Sell",
-      "buys": 1,
-      "sells": 5,
-      "holds": 1,
-      "ratio": -0.571
+      "label": "Buy",
+      "buys": 4,
+      "sells": 1,
+      "holds": 2,
+      "ratio": 0.429
     },
     "votes": {
       "ema_cross": {
-        "vote": -1,
-        "muted": false
+        "vote": 0,
+        "muted": true
       },
       "vs_sma50": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "vs_sma200": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "sma50_vs_200": {
@@ -277,7 +277,7 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "chg_1w": {
