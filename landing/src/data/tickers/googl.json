@@ -14,24 +14,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-01",
-    "price": 299.98,
-    "chg1d": 1.63,
-    "chg1w": 6.34,
-    "chg1m": 7.2,
-    "rsi14": 53.6,
-    "sma50": 314.61,
-    "sma200": 336.04,
-    "ema8": 285.68,
-    "ema21": 289.73,
-    "emaGap": -1.4,
-    "vsSma50": -4.6,
-    "vsSma200": -10.7,
-    "relVol": 1.06,
-    "vol1y": 34.5,
+    "asOf": "2026-12-02",
+    "price": 291.63,
+    "chg1d": -2.78,
+    "chg1w": 4.51,
+    "chg1m": 4.53,
+    "rsi14": 49.0,
+    "sma50": 313.42,
+    "sma200": 335.99,
+    "ema8": 287.0,
+    "ema21": 289.9,
+    "emaGap": -1.0,
+    "vsSma50": -7.0,
+    "vsSma200": -13.2,
+    "relVol": 0.9,
+    "vol1y": 34.6,
     "high52w": 402.62,
     "low52w": 265.29,
-    "rangePos": 25.0,
+    "rangePos": 19.0,
     "series": [
       {
         "d": "2025-12-12",
@@ -238,8 +238,8 @@
         "c": 274.96
       },
       {
-        "d": "2026-12-01",
-        "c": 299.98
+        "d": "2026-12-02",
+        "c": 291.63
       }
     ],
     "signals": [],
@@ -282,17 +282,17 @@
     }
   },
   "summary": {
-    "trades": 171,
-    "members": 43,
-    "congress": 42,
+    "trades": 172,
+    "members": 44,
+    "congress": 43,
     "executive": 1,
-    "whoLabel": "42 members of Congress and 1 executive-branch filer",
+    "whoLabel": "43 members of Congress and 1 executive-branch filer",
     "buys": 92,
-    "sells": 79,
+    "sells": 80,
     "other": 0,
     "firstTx": "2024-08-07",
-    "lastTx": "2026-11-04",
-    "lastFiling": "2026-11-23",
+    "lastTx": "2026-11-06",
+    "lastFiling": "2026-12-01",
     "estBuyLabel": "$4.6M",
     "estSellLabel": "$8.4M",
     "pctLate": 15
@@ -410,6 +410,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "William R. Keating",
+      "memberSlug": "william-r-keating",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-06",
+      "filedDate": "2026-12-01",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
     {
       "member": "Michael A. Rulli",
       "memberSlug": "michael-a-rulli",
@@ -697,33 +709,21 @@
       "filedDate": "2026-06-12",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034780.pdf"
-    },
-    {
-      "member": "Thomas H. Kean, Jr.",
-      "memberSlug": "thomas-h-kean-jr",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-06-02",
-      "filedDate": "2026-07-15",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035003.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded GOOGL and GOOG stock?",
-      "a": "42 members of Congress and 1 executive-branch filer have disclosed 171 GOOGL and GOOG trades since August 2024. The most active is Cleo Fields, with 28 trades, followed by David J. Taylor and Lisa C. McClain. Each trade on this page links to the official filing it came from."
+      "a": "43 members of Congress and 1 executive-branch filer have disclosed 172 GOOGL and GOOG trades since August 2024. The most active is Cleo Fields, with 28 trades, followed by David J. Taylor and Lisa C. McClain. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling GOOGL and GOOG?",
-      "a": "Of the 171 disclosed GOOGL and GOOG trades, 92 were buys and 79 were sells. By the midpoint of each filed amount bracket, the buying comes to about $4.6M and the selling to about $8.4M. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 172 disclosed GOOGL and GOOG trades, 92 were buys and 80 were sells. By the midpoint of each filed amount bracket, the buying comes to about $4.6M and the selling to about $8.4M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are GOOGL and GOOG trades disclosed?",
-      "a": "15% of the disclosed GOOGL and GOOG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 4, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "15% of the disclosed GOOGL and GOOG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
     }
   ]
 }

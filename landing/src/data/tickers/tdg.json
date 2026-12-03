@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-01",
-    "price": 1194.1,
-    "chg1d": 0.81,
-    "chg1w": 4.72,
-    "chg1m": 4.12,
-    "rsi14": 55.4,
-    "sma50": 1147.19,
-    "sma200": 1206.91,
-    "ema8": 1172.29,
-    "ema21": 1171.62,
-    "emaGap": 0.06,
-    "vsSma50": 4.1,
-    "vsSma200": -1.1,
-    "relVol": 0.57,
+    "asOf": "2026-12-02",
+    "price": 1203.28,
+    "chg1d": 0.77,
+    "chg1w": 6.55,
+    "chg1m": -0.85,
+    "rsi14": 57.1,
+    "sma50": 1149.01,
+    "sma200": 1206.41,
+    "ema8": 1179.18,
+    "ema21": 1174.5,
+    "emaGap": 0.4,
+    "vsSma50": 4.7,
+    "vsSma200": -0.3,
+    "relVol": 0.5,
     "vol1y": 28.5,
     "high52w": 1450.0,
     "low52w": 1076.01,
-    "rangePos": 32.0,
+    "rangePos": 34.0,
     "series": [
       {
         "d": "2025-12-12",
@@ -236,17 +236,17 @@
         "c": 1175.32
       },
       {
-        "d": "2026-12-01",
-        "c": 1194.1
+        "d": "2026-12-02",
+        "c": 1203.28
       }
     ],
     "signals": [],
     "score": {
       "label": "Hold",
-      "buys": 3,
-      "sells": 2,
+      "buys": 2,
+      "sells": 3,
       "holds": 2,
-      "ratio": 0.143
+      "ratio": -0.143
     },
     "votes": {
       "ema_cross": {
@@ -270,7 +270,7 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       },
       "chg_1w": {
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 30,
-    "members": 8,
-    "congress": 7,
+    "trades": 31,
+    "members": 9,
+    "congress": 8,
     "executive": 1,
-    "whoLabel": "7 members of Congress and 1 executive-branch filer",
+    "whoLabel": "8 members of Congress and 1 executive-branch filer",
     "buys": 20,
-    "sells": 10,
+    "sells": 11,
     "other": 0,
     "firstTx": "2024-10-29",
-    "lastTx": "2026-08-25",
-    "lastFiling": "2026-09-09",
+    "lastTx": "2026-11-06",
+    "lastFiling": "2026-12-01",
     "estBuyLabel": "$234K",
-    "estSellLabel": "$296K",
-    "pctLate": 7
+    "estSellLabel": "$304K",
+    "pctLate": 6
   },
   "topMembers": [
     {
@@ -383,9 +383,32 @@
       "sells": 1,
       "estLabel": "$8K",
       "hasPage": false
+    },
+    {
+      "name": "William R. Keating",
+      "slug": "william-r-keating",
+      "party": "D",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
+      "hasPage": false
     }
   ],
   "trades": [
+    {
+      "member": "William R. Keating",
+      "memberSlug": "william-r-keating",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-06",
+      "filedDate": "2026-12-01",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
     {
       "member": "April McClain Delaney",
       "memberSlug": "april-mcclain-delaney",
@@ -673,33 +696,21 @@
       "filedDate": "2025-06-22",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030387.pdf"
-    },
-    {
-      "member": "Jefferson Shreve",
-      "memberSlug": "jefferson-shreve",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-07",
-      "filedDate": "2025-05-08",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded TDG stock?",
-      "a": "7 members of Congress and 1 executive-branch filer have disclosed 30 TDG trades since October 2024. The most active is April McClain Delaney, with 12 trades, followed by Gilbert Ray Cisneros, Jr. and Jefferson Shreve. Each trade on this page links to the official filing it came from."
+      "a": "8 members of Congress and 1 executive-branch filer have disclosed 31 TDG trades since October 2024. The most active is April McClain Delaney, with 12 trades, followed by Gilbert Ray Cisneros, Jr. and Jefferson Shreve. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling TDG?",
-      "a": "Of the 30 disclosed TDG trades, 20 were buys and 10 were sells. By the midpoint of each filed amount bracket, the buying comes to about $234K and the selling to about $296K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 31 disclosed TDG trades, 20 were buys and 11 were sells. By the midpoint of each filed amount bracket, the buying comes to about $234K and the selling to about $304K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are TDG trades disclosed?",
-      "a": "7% of the disclosed TDG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Aug 25, 2026, and the newest filing arrived on Sep 9, 2026."
+      "a": "6% of the disclosed TDG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
     }
   ]
 }

@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-01",
-    "price": 324.11,
-    "chg1d": 0.56,
-    "chg1w": 2.35,
-    "chg1m": -3.84,
-    "rsi14": 44.6,
-    "sma50": 333.7,
-    "sma200": 325.4,
-    "ema8": 322.56,
-    "ema21": 328.01,
-    "emaGap": -1.66,
-    "vsSma50": -2.9,
-    "vsSma200": -0.4,
-    "relVol": 0.78,
+    "asOf": "2026-12-02",
+    "price": 325.1,
+    "chg1d": 0.31,
+    "chg1w": 2.52,
+    "chg1m": -4.55,
+    "rsi14": 45.6,
+    "sma50": 333.4,
+    "sma200": 325.49,
+    "ema8": 323.12,
+    "ema21": 327.74,
+    "emaGap": -1.41,
+    "vsSma50": -2.5,
+    "vsSma200": -0.1,
+    "relVol": 0.76,
     "vol1y": 23.0,
     "high52w": 365.18,
     "low52w": 282.84,
-    "rangePos": 50.0,
+    "rangePos": 51.0,
     "series": [
       {
         "d": "2025-12-12",
@@ -236,8 +236,8 @@
         "c": 322.96
       },
       {
-        "d": "2026-12-01",
-        "c": 324.11
+        "d": "2026-12-02",
+        "c": 325.1
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 69,
-    "members": 29,
-    "congress": 28,
+    "trades": 70,
+    "members": 30,
+    "congress": 29,
     "executive": 1,
-    "whoLabel": "28 members of Congress and 1 executive-branch filer",
+    "whoLabel": "29 members of Congress and 1 executive-branch filer",
     "buys": 31,
-    "sells": 38,
+    "sells": 39,
     "other": 0,
     "firstTx": "2024-08-07",
-    "lastTx": "2026-09-04",
-    "lastFiling": "2026-11-23",
+    "lastTx": "2026-11-06",
+    "lastFiling": "2026-12-01",
     "estBuyLabel": "$340K",
-    "estSellLabel": "$734K",
-    "pctLate": 28
+    "estSellLabel": "$767K",
+    "pctLate": 27
   },
   "topMembers": [
     {
@@ -408,6 +408,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "William R. Keating",
+      "memberSlug": "william-r-keating",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-06",
+      "filedDate": "2026-12-01",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
     {
       "member": "Sheldon Whitehouse",
       "memberSlug": "sheldon-whitehouse",
@@ -695,33 +707,21 @@
       "filedDate": "2025-11-21",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
-    },
-    {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-10-17",
-      "filedDate": "2025-11-18",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033455.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded JPM stock?",
-      "a": "28 members of Congress and 1 executive-branch filer have disclosed 69 JPM trades since August 2024. The most active is Lisa C. McClain, with 7 trades, followed by Marjorie Taylor Greene and David J. Taylor. Each trade on this page links to the official filing it came from."
+      "a": "29 members of Congress and 1 executive-branch filer have disclosed 70 JPM trades since August 2024. The most active is Lisa C. McClain, with 7 trades, followed by Marjorie Taylor Greene and David J. Taylor. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling JPM?",
-      "a": "Of the 69 disclosed JPM trades, 31 were buys and 38 were sells. By the midpoint of each filed amount bracket, the buying comes to about $340K and the selling to about $734K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 70 disclosed JPM trades, 31 were buys and 39 were sells. By the midpoint of each filed amount bracket, the buying comes to about $340K and the selling to about $767K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are JPM trades disclosed?",
-      "a": "28% of the disclosed JPM trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Sep 4, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "27% of the disclosed JPM trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
     }
   ]
 }

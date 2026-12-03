@@ -2267,7 +2267,8 @@
       "filedDate": "2026-06-25",
       "daysLate": 0,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F9CA13B970439E8F85258E27002DDF15/$FILE/Donald-J-Trump-06.25.2026-278T%20%282%29.pdf",
-      "bond": false
+      "bond": false,
+      "tickerSlug": "qcom"
     },
     {
       "ticker": "QNST",
@@ -4222,7 +4223,8 @@
       "filedDate": "2026-05-08",
       "daysLate": 40,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T%282%29.pdf",
-      "bond": false
+      "bond": false,
+      "tickerSlug": "qcom"
     },
     {
       "ticker": "SPGI",
@@ -5138,11 +5140,11 @@
   "performance": {
     "available": true,
     "benchLabel": "S&P 500",
-    "asofDate": "2026-12-01",
+    "asofDate": "2026-12-02",
     "kpis": {
-      "medianPct": 8.5,
-      "medianBenchPct": -0.0,
-      "beat": 19,
+      "medianPct": 8.0,
+      "medianBenchPct": 0.0,
+      "beat": 21,
       "beatOf": 32,
       "priced": 32,
       "pricedOf": 99
@@ -5187,7 +5189,7 @@
         "2026-11-12",
         "2026-11-19",
         "2026-11-26",
-        "2026-12-01"
+        "2026-12-02"
       ],
       "member": [
         100.0,
@@ -5228,7 +5230,7 @@
         108.4,
         105.0,
         106.9,
-        108.6
+        109.5
       ],
       "bench": [
         100.0,
@@ -5277,86 +5279,86 @@
       {
         "ticker": "PGR",
         "txDate": "2026-05-22",
-        "pct": 13.6,
+        "pct": 15.0,
         "benchPct": -0.9,
-        "excess": 14.5
+        "excess": 15.9
       },
       {
         "ticker": "GIS",
         "txDate": "2026-05-22",
-        "pct": -0.3,
+        "pct": 0.1,
         "benchPct": -0.9,
-        "excess": 0.6
+        "excess": 1.0
       },
       {
         "ticker": "MCD",
         "txDate": "2026-05-20",
-        "pct": -3.0,
+        "pct": -0.6,
         "benchPct": -0.3,
-        "excess": -2.7
+        "excess": -0.3
       },
       {
         "ticker": "TMO",
         "txDate": "2026-05-18",
-        "pct": 53.2,
-        "benchPct": 0.1,
-        "excess": 53.1
+        "pct": 58.9,
+        "benchPct": 0.0,
+        "excess": 58.9
       },
       {
         "ticker": "PANW",
         "txDate": "2026-05-18",
-        "pct": 60.6,
-        "benchPct": 0.1,
-        "excess": 60.5
+        "pct": 63.4,
+        "benchPct": 0.0,
+        "excess": 63.4
       },
       {
         "ticker": "PANW",
         "txDate": "2026-05-18",
-        "pct": 60.6,
-        "benchPct": 0.1,
-        "excess": 60.5
+        "pct": 63.4,
+        "benchPct": 0.0,
+        "excess": 63.4
       },
       {
         "ticker": "NXPI",
         "txDate": "2026-05-18",
-        "pct": -7.3,
-        "benchPct": 0.1,
-        "excess": -7.4
+        "pct": -9.7,
+        "benchPct": 0.0,
+        "excess": -9.7
       },
       {
         "ticker": "MSFT",
         "txDate": "2026-05-18",
-        "pct": 12.3,
-        "benchPct": 0.1,
-        "excess": 12.2
+        "pct": 12.5,
+        "benchPct": 0.0,
+        "excess": 12.5
       },
       {
         "ticker": "BSX",
         "txDate": "2026-05-18",
-        "pct": -20.7,
-        "benchPct": 0.1,
-        "excess": -20.8
+        "pct": -21.2,
+        "benchPct": 0.0,
+        "excess": -21.2
       },
       {
         "ticker": "BA",
         "txDate": "2026-05-18",
-        "pct": -21.3,
-        "benchPct": 0.1,
-        "excess": -21.4
+        "pct": -21.6,
+        "benchPct": 0.0,
+        "excess": -21.6
       },
       {
         "ticker": "BLK",
         "txDate": "2026-05-18",
-        "pct": 7.4,
-        "benchPct": 0.1,
-        "excess": 7.3
+        "pct": 7.5,
+        "benchPct": 0.0,
+        "excess": 7.5
       },
       {
         "ticker": "T",
         "txDate": "2026-05-18",
-        "pct": -6.8,
-        "benchPct": 0.1,
-        "excess": -6.9
+        "pct": -5.6,
+        "benchPct": 0.0,
+        "excess": -5.6
       }
     ],
     "rowsOf": 32

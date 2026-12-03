@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-01",
-    "price": 661.42,
-    "chg1d": -0.35,
-    "chg1w": 4.08,
-    "chg1m": 3.67,
-    "rsi14": 59.7,
-    "sma50": 617.49,
-    "sma200": 547.95,
-    "ema8": 655.24,
-    "ema21": 646.73,
-    "emaGap": 1.32,
-    "vsSma50": 7.1,
-    "vsSma200": 20.7,
-    "relVol": 0.82,
+    "asOf": "2026-12-02",
+    "price": 672.19,
+    "chg1d": 1.63,
+    "chg1w": 3.82,
+    "chg1m": 2.14,
+    "rsi14": 63.7,
+    "sma50": 619.81,
+    "sma200": 548.7,
+    "ema8": 659.01,
+    "ema21": 649.04,
+    "emaGap": 1.54,
+    "vsSma50": 8.5,
+    "vsSma200": 22.5,
+    "relVol": 0.9,
     "vol1y": 23.6,
     "high52w": 672.68,
     "low52w": 471.55,
-    "rangePos": 94.0,
+    "rangePos": 100.0,
     "series": [
       {
         "d": "2025-12-12",
@@ -236,8 +236,8 @@
         "c": 666.96
       },
       {
-        "d": "2026-12-01",
-        "c": 661.42
+        "d": "2026-12-02",
+        "c": 672.19
       }
     ],
     "signals": [],
@@ -280,19 +280,19 @@
     }
   },
   "summary": {
-    "trades": 29,
-    "members": 15,
-    "congress": 14,
+    "trades": 30,
+    "members": 16,
+    "congress": 15,
     "executive": 1,
-    "whoLabel": "14 members of Congress and 1 executive-branch filer",
+    "whoLabel": "15 members of Congress and 1 executive-branch filer",
     "buys": 12,
-    "sells": 17,
+    "sells": 18,
     "other": 0,
     "firstTx": "2024-10-29",
-    "lastTx": "2026-10-02",
-    "lastFiling": "2026-10-27",
+    "lastTx": "2026-11-06",
+    "lastFiling": "2026-12-01",
     "estBuyLabel": "$188K",
-    "estSellLabel": "$326K",
+    "estSellLabel": "$334K",
     "pctLate": 17
   },
   "topMembers": [
@@ -408,6 +408,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "William R. Keating",
+      "memberSlug": "william-r-keating",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-06",
+      "filedDate": "2026-12-01",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
     {
       "member": "Pete Sessions",
       "memberSlug": "pete-sessions",
@@ -696,33 +708,21 @@
       "filedDate": "2025-02-10",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026732.pdf"
-    },
-    {
-      "member": "Josh Gottheimer",
-      "memberSlug": "josh-gottheimer",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-01-30",
-      "filedDate": "2025-02-10",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026732.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded MA stock?",
-      "a": "14 members of Congress and 1 executive-branch filer have disclosed 29 MA trades since October 2024. The most active is Josh Gottheimer, with 5 trades, followed by Gilbert Ray Cisneros, Jr. and Jefferson Shreve. Each trade on this page links to the official filing it came from."
+      "a": "15 members of Congress and 1 executive-branch filer have disclosed 30 MA trades since October 2024. The most active is Josh Gottheimer, with 5 trades, followed by Gilbert Ray Cisneros, Jr. and Jefferson Shreve. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling MA?",
-      "a": "Of the 29 disclosed MA trades, 12 were buys and 17 were sells. By the midpoint of each filed amount bracket, the buying comes to about $188K and the selling to about $326K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 30 disclosed MA trades, 12 were buys and 18 were sells. By the midpoint of each filed amount bracket, the buying comes to about $188K and the selling to about $334K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are MA trades disclosed?",
-      "a": "17% of the disclosed MA trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 2, 2026, and the newest filing arrived on Oct 27, 2026."
+      "a": "17% of the disclosed MA trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
     }
   ]
 }

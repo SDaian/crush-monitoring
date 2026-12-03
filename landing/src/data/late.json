@@ -1,7 +1,7 @@
 {
   "_comment": "Generated from real official disclosures by congress/landing_data.py (daily Action). Do not edit by hand. 'filedDaysLate' counts days past the STOCK Act's 45-day statutory maximum; 0 = on time.",
   "year": 2026,
-  "totalLateFilings": 994,
+  "totalLateFilings": 998,
   "worst": [
     {
       "member": "P. Jayapal",
@@ -28,6 +28,19 @@
       "tradeDate": "2024-05-16",
       "filedDate": "2026-04-06",
       "lateCount": 7
+    },
+    {
+      "member": "W. Keating",
+      "chamber": "House",
+      "district": "MA-9",
+      "ticker": "KKR",
+      "tickerSlug": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "daysLate": 634,
+      "tradeDate": "2025-01-21",
+      "filedDate": "2026-12-01",
+      "lateCount": 4
     },
     {
       "member": "M. Rulli",
@@ -119,19 +132,6 @@
       "tradeDate": "2025-02-26",
       "filedDate": "2026-06-01",
       "lateCount": 1
-    },
-    {
-      "member": "J. Letlow",
-      "chamber": "House",
-      "district": "LA-5",
-      "ticker": "ABT",
-      "tickerSlug": "abt",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "daysLate": 402,
-      "tradeDate": "2024-10-23",
-      "filedDate": "2026-01-13",
-      "lateCount": 186
     }
   ]
 }

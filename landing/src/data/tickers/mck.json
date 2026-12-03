@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-01",
-    "price": 1044.68,
-    "chg1d": -2.97,
-    "chg1w": -0.36,
-    "chg1m": 5.04,
-    "rsi14": 49.5,
-    "sma50": 995.57,
-    "sma200": 883.53,
-    "ema8": 1067.52,
-    "ema21": 1056.39,
-    "emaGap": 1.05,
-    "vsSma50": 4.9,
-    "vsSma200": 18.2,
-    "relVol": 1.25,
-    "vol1y": 31.3,
+    "asOf": "2026-12-02",
+    "price": 1055.26,
+    "chg1d": 1.01,
+    "chg1w": -2.12,
+    "chg1m": 5.7,
+    "rsi14": 52.4,
+    "sma50": 998.85,
+    "sma200": 884.07,
+    "ema8": 1064.8,
+    "ema21": 1056.28,
+    "emaGap": 0.81,
+    "vsSma50": 5.6,
+    "vsSma200": 19.4,
+    "relVol": 1.15,
+    "vol1y": 31.2,
     "high52w": 1105.04,
     "low52w": 725.17,
-    "rangePos": 84.0,
+    "rangePos": 87.0,
     "series": [
       {
         "d": "2025-12-12",
@@ -236,8 +236,8 @@
         "c": 1075.66
       },
       {
-        "d": "2026-12-01",
-        "c": 1044.68
+        "d": "2026-12-02",
+        "c": 1055.26
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 29,
-    "members": 12,
-    "congress": 12,
+    "trades": 31,
+    "members": 13,
+    "congress": 13,
     "executive": 0,
-    "whoLabel": "12 members of Congress",
+    "whoLabel": "13 members of Congress",
     "buys": 19,
-    "sells": 10,
+    "sells": 12,
     "other": 0,
     "firstTx": "2024-12-18",
-    "lastTx": "2026-07-08",
-    "lastFiling": "2026-07-21",
+    "lastTx": "2026-11-06",
+    "lastFiling": "2026-12-01",
     "estBuyLabel": "$226K",
-    "estSellLabel": "$105K",
-    "pctLate": 21
+    "estSellLabel": "$121K",
+    "pctLate": 23
   },
   "topMembers": [
     {
@@ -363,6 +363,17 @@
       "hasPage": false
     },
     {
+      "name": "William R. Keating",
+      "slug": "william-r-keating",
+      "party": "D",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 0,
+      "sells": 2,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
       "name": "Jefferson Shreve",
       "slug": "jefferson-shreve",
       "party": "R",
@@ -394,20 +405,21 @@
       "sells": 1,
       "estLabel": "$8K",
       "hasPage": false
-    },
-    {
-      "name": "Josh Gottheimer",
-      "slug": "josh-gottheimer",
-      "party": "D",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$8K",
-      "hasPage": true
     }
   ],
   "trades": [
+    {
+      "member": "William R. Keating",
+      "memberSlug": "william-r-keating",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-06",
+      "filedDate": "2026-12-01",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
     {
       "member": "Rick Larsen",
       "memberSlug": "rick-larsen",
@@ -661,6 +673,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030338.pdf"
     },
     {
+      "member": "William R. Keating",
+      "memberSlug": "william-r-keating",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-04-04",
+      "filedDate": "2026-12-01",
+      "daysLate": 561,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
+    {
       "member": "Jonathan L. Jackson",
       "memberSlug": "jonathan-l-jackson",
       "hasPage": false,
@@ -683,45 +707,21 @@
       "filedDate": "2025-04-08",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029065.pdf"
-    },
-    {
-      "member": "Jonathan L. Jackson",
-      "memberSlug": "jonathan-l-jackson",
-      "hasPage": false,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-03-03",
-      "filedDate": "2025-08-25",
-      "daysLate": 130,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030860.pdf"
-    },
-    {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-01-24",
-      "filedDate": "2025-02-11",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026726.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded MCK stock?",
-      "a": "12 members of Congress have disclosed 29 MCK trades since December 2024. The most active is Jonathan L. Jackson, with 6 trades, followed by Gilbert Ray Cisneros, Jr. and Jared Moskowitz. Each trade on this page links to the official filing it came from."
+      "a": "13 members of Congress have disclosed 31 MCK trades since December 2024. The most active is Jonathan L. Jackson, with 6 trades, followed by Gilbert Ray Cisneros, Jr. and Jared Moskowitz. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling MCK?",
-      "a": "Of the 29 disclosed MCK trades, 19 were buys and 10 were sells. By the midpoint of each filed amount bracket, the buying comes to about $226K and the selling to about $105K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 31 disclosed MCK trades, 19 were buys and 12 were sells. By the midpoint of each filed amount bracket, the buying comes to about $226K and the selling to about $121K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are MCK trades disclosed?",
-      "a": "21% of the disclosed MCK trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Jul 8, 2026, and the newest filing arrived on Jul 21, 2026."
+      "a": "23% of the disclosed MCK trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
     }
   ]
 }

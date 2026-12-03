@@ -12,21 +12,21 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-01",
-    "price": 90.58,
-    "chg1d": -0.11,
-    "chg1w": -1.24,
-    "chg1m": -13.83,
-    "rsi14": 30.3,
-    "sma50": 122.16,
-    "sma200": 112.88,
-    "ema8": 92.13,
-    "ema21": 100.51,
-    "emaGap": -8.33,
-    "vsSma50": -25.9,
-    "vsSma200": -19.8,
-    "relVol": 1.02,
-    "vol1y": 67.2,
+    "asOf": "2026-12-02",
+    "price": 90.04,
+    "chg1d": -0.6,
+    "chg1w": -1.85,
+    "chg1m": -15.06,
+    "rsi14": 29.8,
+    "sma50": 121.22,
+    "sma200": 112.81,
+    "ema8": 91.67,
+    "ema21": 99.56,
+    "emaGap": -7.92,
+    "vsSma50": -25.7,
+    "vsSma200": -20.2,
+    "relVol": 0.98,
+    "vol1y": 67.1,
     "high52w": 173.5,
     "low52w": 83.0,
     "rangePos": 8.0,
@@ -236,17 +236,24 @@
         "c": 92.8
       },
       {
-        "d": "2026-12-01",
-        "c": 90.58
+        "d": "2026-12-02",
+        "c": 90.04
       }
     ],
-    "signals": [],
+    "signals": [
+      {
+        "type": "rsi_oversold",
+        "asof": "2026-12-02",
+        "label": "RSI crossed below 30 (oversold)",
+        "dir": "neutral"
+      }
+    ],
     "score": {
-      "label": "Strong Sell",
-      "buys": 1,
+      "label": "Sell",
+      "buys": 2,
       "sells": 5,
-      "holds": 1,
-      "ratio": -0.571
+      "holds": 0,
+      "ratio": -0.429
     },
     "votes": {
       "ema_cross": {
@@ -266,7 +273,7 @@
         "muted": false
       },
       "rsi": {
-        "vote": 0,
+        "vote": 1,
         "muted": false
       },
       "chg_1m": {
@@ -280,19 +287,19 @@
     }
   },
   "summary": {
-    "trades": 44,
-    "members": 17,
-    "congress": 17,
+    "trades": 45,
+    "members": 18,
+    "congress": 18,
     "executive": 0,
-    "whoLabel": "17 members of Congress",
+    "whoLabel": "18 members of Congress",
     "buys": 22,
-    "sells": 22,
+    "sells": 23,
     "other": 0,
     "firstTx": "2024-12-11",
-    "lastTx": "2026-10-21",
-    "lastFiling": "2026-11-23",
+    "lastTx": "2026-11-06",
+    "lastFiling": "2026-12-01",
     "estBuyLabel": "$201K",
-    "estSellLabel": "$268K",
+    "estSellLabel": "$276K",
     "pctLate": 27
   },
   "topMembers": [
@@ -408,6 +415,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "William R. Keating",
+      "memberSlug": "william-r-keating",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-06",
+      "filedDate": "2026-12-01",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
     {
       "member": "Gilbert Ray Cisneros, Jr.",
       "memberSlug": "gilbert-ray-cisneros-jr",
@@ -695,33 +714,21 @@
       "filedDate": "2025-08-13",
       "daysLate": 12,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-06-09",
-      "filedDate": "2025-08-13",
-      "daysLate": 20,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded NOW stock?",
-      "a": "17 members of Congress have disclosed 44 NOW trades since December 2024. The most active is Lisa C. McClain, with 7 trades, followed by Josh Gottheimer and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "18 members of Congress have disclosed 45 NOW trades since December 2024. The most active is Lisa C. McClain, with 7 trades, followed by Josh Gottheimer and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling NOW?",
-      "a": "Of the 44 disclosed NOW trades, 22 were buys and 22 were sells. By the midpoint of each filed amount bracket, the buying comes to about $201K and the selling to about $268K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 45 disclosed NOW trades, 22 were buys and 23 were sells. By the midpoint of each filed amount bracket, the buying comes to about $201K and the selling to about $276K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are NOW trades disclosed?",
-      "a": "27% of the disclosed NOW trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 21, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "27% of the disclosed NOW trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
     }
   ]
 }

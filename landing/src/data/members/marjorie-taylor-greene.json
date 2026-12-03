@@ -1751,7 +1751,8 @@
       "filedDate": "2025-05-06",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030295.pdf",
-      "bond": false
+      "bond": false,
+      "tickerSlug": "qcom"
     },
     {
       "ticker": "NOW",
@@ -2079,7 +2080,8 @@
       "filedDate": "2025-04-11",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029138.pdf",
-      "bond": false
+      "bond": false,
+      "tickerSlug": "qcom"
     },
     {
       "ticker": "SCCO",
@@ -2215,7 +2217,8 @@
       "filedDate": "2025-04-07",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029089.pdf",
-      "bond": false
+      "bond": false,
+      "tickerSlug": "qcom"
     },
     {
       "ticker": "RH",
@@ -3664,11 +3667,11 @@
   "performance": {
     "available": true,
     "benchLabel": "S&P 500",
-    "asofDate": "2026-12-01",
+    "asofDate": "2026-12-02",
     "kpis": {
-      "medianPct": 35.2,
-      "medianBenchPct": 25.4,
-      "beat": 106,
+      "medianPct": 33.8,
+      "medianBenchPct": 25.3,
+      "beat": 104,
       "beatOf": 171,
       "priced": 171,
       "pricedOf": 269
@@ -3774,7 +3777,7 @@
         "2026-11-11",
         "2026-11-18",
         "2026-11-25",
-        "2026-12-01"
+        "2026-12-02"
       ],
       "member": [
         100.0,
@@ -3876,7 +3879,7 @@
         161.4,
         153.8,
         145.8,
-        154.7
+        154.3
       ],
       "bench": [
         100.0,
@@ -3986,72 +3989,72 @@
       {
         "ticker": "PAYX",
         "txDate": "2025-11-12",
-        "pct": 2.9,
+        "pct": 4.4,
         "benchPct": 8.1,
-        "excess": -5.2
+        "excess": -3.7
       },
       {
         "ticker": "PG",
         "txDate": "2025-11-06",
-        "pct": 17.7,
-        "benchPct": 10.3,
-        "excess": 7.4
+        "pct": 19.3,
+        "benchPct": 10.2,
+        "excess": 9.1
       },
       {
         "ticker": "MELI",
         "txDate": "2025-10-24",
-        "pct": -28.2,
+        "pct": -29.5,
         "benchPct": 9.1,
-        "excess": -37.3
+        "excess": -38.6
       },
       {
         "ticker": "HD",
         "txDate": "2025-10-24",
-        "pct": -8.1,
+        "pct": -7.8,
         "benchPct": 9.1,
-        "excess": -17.2
+        "excess": -16.9
       },
       {
         "ticker": "CVX",
         "txDate": "2025-10-24",
-        "pct": 37.3,
+        "pct": 38.6,
         "benchPct": 9.1,
-        "excess": 28.2
+        "excess": 29.5
       },
       {
         "ticker": "BRK.B",
         "txDate": "2025-10-24",
-        "pct": 16.6,
+        "pct": 17.0,
         "benchPct": 9.1,
-        "excess": 7.5
+        "excess": 7.9
       },
       {
         "ticker": "PANW",
         "txDate": "2025-10-24",
-        "pct": 83.1,
+        "pct": 86.3,
         "benchPct": 9.1,
-        "excess": 74.0
+        "excess": 77.2
       },
       {
         "ticker": "NFLX",
         "txDate": "2025-10-24",
-        "pct": -44.3,
+        "pct": -45.0,
         "benchPct": 9.1,
-        "excess": -53.4
+        "excess": -54.1
       },
       {
         "ticker": "MSFT",
         "txDate": "2025-10-24",
-        "pct": -9.2,
+        "pct": -9.0,
         "benchPct": 9.1,
-        "excess": -18.3
+        "excess": -18.1
       },
       {
         "ticker": "AMGN",
         "txDate": "2025-10-24",
-        "pct": 59.9,
+        "pct": 65.3,
         "benchPct": 9.1,
-        "excess": 50.8
+        "excess": 56.2
       },
       {
         "ticker": "AMZN",
@@ -4063,9 +4066,9 @@
       {
         "ticker": "TSLA",
         "txDate": "2025-10-15",
-        "pct": -2.5,
+        "pct": -2.4,
         "benchPct": 11.1,
-        "excess": -13.6
+        "excess": -13.5
       }
     ],
     "rowsOf": 171

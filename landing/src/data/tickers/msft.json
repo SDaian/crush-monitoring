@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-01",
-    "price": 475.46,
-    "chg1d": -2.41,
-    "chg1w": -3.46,
-    "chg1m": -8.9,
-    "rsi14": 34.2,
-    "sma50": 518.8,
-    "sma200": 446.13,
-    "ema8": 491.2,
-    "ema21": 505.02,
-    "emaGap": -2.74,
-    "vsSma50": -8.4,
-    "vsSma200": 6.6,
-    "relVol": 1.16,
+    "asOf": "2026-12-02",
+    "price": 476.54,
+    "chg1d": 0.23,
+    "chg1w": -3.95,
+    "chg1m": -6.03,
+    "rsi14": 34.9,
+    "sma50": 518.37,
+    "sma200": 446.52,
+    "ema8": 487.94,
+    "ema21": 502.43,
+    "emaGap": -2.88,
+    "vsSma50": -8.1,
+    "vsSma200": 6.7,
+    "relVol": 0.77,
     "vol1y": 33.7,
     "high52w": 555.8,
     "low52w": 352.83,
-    "rangePos": 60.0,
+    "rangePos": 61.0,
     "series": [
       {
         "d": "2025-12-12",
@@ -236,8 +236,8 @@
         "c": 492.85
       },
       {
-        "d": "2026-12-01",
-        "c": 475.46
+        "d": "2026-12-02",
+        "c": 476.54
       }
     ],
     "signals": [],
@@ -280,19 +280,19 @@
     }
   },
   "summary": {
-    "trades": 215,
+    "trades": 216,
     "members": 46,
     "congress": 45,
     "executive": 1,
     "whoLabel": "45 members of Congress and 1 executive-branch filer",
     "buys": 111,
-    "sells": 104,
+    "sells": 105,
     "other": 0,
     "firstTx": "2023-03-15",
-    "lastTx": "2026-11-04",
-    "lastFiling": "2026-11-23",
+    "lastTx": "2026-11-06",
+    "lastFiling": "2026-12-01",
     "estBuyLabel": "$28.8M",
-    "estSellLabel": "$25.2M",
+    "estSellLabel": "$25.3M",
     "pctLate": 11
   },
   "topMembers": [
@@ -408,6 +408,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "William R. Keating",
+      "memberSlug": "william-r-keating",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-06",
+      "filedDate": "2026-12-01",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
     {
       "member": "Michael A. Rulli",
       "memberSlug": "michael-a-rulli",
@@ -695,33 +707,21 @@
       "filedDate": "2026-08-04",
       "daysLate": 0,
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/60c01547-0cf9-46c6-9ce6-f0102f5941f6/"
-    },
-    {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2026-07-17",
-      "filedDate": "2026-09-04",
-      "daysLate": 4,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded MSFT stock?",
-      "a": "45 members of Congress and 1 executive-branch filer have disclosed 215 MSFT trades since March 2023. The most active is Josh Gottheimer, with 35 trades, followed by Cleo Fields and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "45 members of Congress and 1 executive-branch filer have disclosed 216 MSFT trades since March 2023. The most active is Josh Gottheimer, with 35 trades, followed by Cleo Fields and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling MSFT?",
-      "a": "Of the 215 disclosed MSFT trades, 111 were buys and 104 were sells. By the midpoint of each filed amount bracket, the buying comes to about $28.8M and the selling to about $25.2M. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 216 disclosed MSFT trades, 111 were buys and 105 were sells. By the midpoint of each filed amount bracket, the buying comes to about $28.8M and the selling to about $25.3M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are MSFT trades disclosed?",
-      "a": "11% of the disclosed MSFT trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 4, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "11% of the disclosed MSFT trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
     }
   ]
 }

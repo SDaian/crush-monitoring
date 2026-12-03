@@ -12,24 +12,24 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-12-01",
-    "price": 152.66,
-    "chg1d": 4.58,
-    "chg1w": 4.67,
-    "chg1m": -3.32,
-    "rsi14": 51.5,
-    "sma50": 165.1,
+    "asOf": "2026-12-02",
+    "price": 146.96,
+    "chg1d": -3.73,
+    "chg1w": 9.96,
+    "chg1m": -4.02,
+    "rsi14": 48.3,
+    "sma50": 164.27,
     "sma200": 181.78,
-    "ema8": 143.76,
-    "ema21": 147.39,
-    "emaGap": -2.46,
-    "vsSma50": -7.5,
-    "vsSma200": -16.0,
-    "relVol": 0.77,
-    "vol1y": 67.6,
+    "ema8": 144.47,
+    "ema21": 147.35,
+    "emaGap": -1.95,
+    "vsSma50": -10.5,
+    "vsSma200": -19.2,
+    "relVol": 0.64,
+    "vol1y": 67.7,
     "high52w": 301.71,
-    "low52w": 115.72,
-    "rangePos": 20.0,
+    "low52w": 117.2,
+    "rangePos": 16.0,
     "series": [
       {
         "d": "2025-12-12",
@@ -236,8 +236,8 @@
         "c": 140.86
       },
       {
-        "d": "2026-12-01",
-        "c": 152.66
+        "d": "2026-12-02",
+        "c": 146.96
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 10,
+    "trades": 11,
     "members": 7,
     "congress": 7,
     "executive": 0,
     "whoLabel": "7 members of Congress",
     "buys": 6,
-    "sells": 4,
+    "sells": 5,
     "other": 0,
     "firstTx": "2024-10-29",
-    "lastTx": "2026-07-01",
-    "lastFiling": "2026-11-23",
+    "lastTx": "2026-11-06",
+    "lastFiling": "2026-12-01",
     "estBuyLabel": "$48K",
-    "estSellLabel": "$32K",
-    "pctLate": 50
+    "estSellLabel": "$65K",
+    "pctLate": 45
   },
   "topMembers": [
     {
@@ -305,6 +305,17 @@
       "buys": 2,
       "sells": 2,
       "estLabel": "$32K",
+      "hasPage": false
+    },
+    {
+      "name": "William R. Keating",
+      "slug": "william-r-keating",
+      "party": "D",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 1,
+      "sells": 1,
+      "estLabel": "$41K",
       "hasPage": false
     },
     {
@@ -361,20 +372,21 @@
       "sells": 0,
       "estLabel": "$8K",
       "hasPage": false
-    },
-    {
-      "name": "William R. Keating",
-      "slug": "william-r-keating",
-      "party": "D",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 1,
-      "sells": 0,
-      "estLabel": "$8K",
-      "hasPage": false
     }
   ],
   "trades": [
+    {
+      "member": "William R. Keating",
+      "memberSlug": "william-r-keating",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-06",
+      "filedDate": "2026-12-01",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
     {
       "member": "Michael A. Rulli",
       "memberSlug": "michael-a-rulli",
@@ -496,19 +508,19 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032070.pdf"
     }
   ],
-  "tradesShown": 10,
+  "tradesShown": 11,
   "faq": [
     {
       "q": "Who in Congress has traded KLAC stock?",
-      "a": "7 members of Congress have disclosed 10 KLAC trades since October 2024. The most active is Val T. Hoyle, with 4 trades, followed by Alan Armstrong and Elizabeth Fletcher. Each trade on this page links to the official filing it came from."
+      "a": "7 members of Congress have disclosed 11 KLAC trades since October 2024. The most active is Val T. Hoyle, with 4 trades, followed by William R. Keating and Alan Armstrong. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling KLAC?",
-      "a": "Of the 10 disclosed KLAC trades, 6 were buys and 4 were sells. By the midpoint of each filed amount bracket, the buying comes to about $48K and the selling to about $32K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 11 disclosed KLAC trades, 6 were buys and 5 were sells. By the midpoint of each filed amount bracket, the buying comes to about $48K and the selling to about $65K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are KLAC trades disclosed?",
-      "a": "50% of the disclosed KLAC trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Jul 1, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "45% of the disclosed KLAC trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
     }
   ]
 }

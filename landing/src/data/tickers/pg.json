@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-01",
-    "price": 172.02,
-    "chg1d": -0.54,
-    "chg1w": 1.43,
-    "chg1m": 6.47,
-    "rsi14": 62.9,
-    "sma50": 159.91,
-    "sma200": 150.64,
-    "ema8": 171.68,
-    "ema21": 168.63,
-    "emaGap": 1.81,
-    "vsSma50": 7.6,
-    "vsSma200": 14.2,
-    "relVol": 0.89,
+    "asOf": "2026-12-02",
+    "price": 174.32,
+    "chg1d": 1.34,
+    "chg1w": 1.07,
+    "chg1m": 6.58,
+    "rsi14": 66.9,
+    "sma50": 160.43,
+    "sma200": 150.71,
+    "ema8": 172.26,
+    "ema21": 169.15,
+    "emaGap": 1.84,
+    "vsSma50": 8.7,
+    "vsSma200": 15.7,
+    "relVol": 0.93,
     "vol1y": 20.9,
-    "high52w": 173.23,
+    "high52w": 174.32,
     "low52w": 138.04,
-    "rangePos": 97.0,
+    "rangePos": 100.0,
     "series": [
       {
         "d": "2025-12-12",
@@ -236,11 +236,18 @@
         "c": 172.86
       },
       {
-        "d": "2026-12-01",
-        "c": 172.02
+        "d": "2026-12-02",
+        "c": 174.32
       }
     ],
-    "signals": [],
+    "signals": [
+      {
+        "type": "new_52w_high",
+        "asof": "2026-12-02",
+        "label": "New 52-week high",
+        "dir": "bull"
+      }
+    ],
     "score": {
       "label": "Strong Buy",
       "buys": 6,
@@ -280,19 +287,19 @@
     }
   },
   "summary": {
-    "trades": 72,
-    "members": 32,
-    "congress": 31,
+    "trades": 73,
+    "members": 33,
+    "congress": 32,
     "executive": 1,
-    "whoLabel": "31 members of Congress and 1 executive-branch filer",
+    "whoLabel": "32 members of Congress and 1 executive-branch filer",
     "buys": 35,
-    "sells": 37,
+    "sells": 38,
     "other": 0,
     "firstTx": "2024-08-07",
     "lastTx": "2026-11-24",
-    "lastFiling": "2026-11-29",
+    "lastFiling": "2026-12-01",
     "estBuyLabel": "$329K",
-    "estSellLabel": "$860K",
+    "estSellLabel": "$868K",
     "pctLate": 18
   },
   "topMembers": [
@@ -419,6 +426,18 @@
       "filedDate": "2026-11-29",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf"
+    },
+    {
+      "member": "William R. Keating",
+      "memberSlug": "william-r-keating",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-06",
+      "filedDate": "2026-12-01",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
     },
     {
       "member": "David J. Taylor",
@@ -695,33 +714,21 @@
       "filedDate": "2026-11-23",
       "daysLate": 234,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
-    },
-    {
-      "member": "Harriet M. Hageman",
-      "memberSlug": "harriet-m-hageman",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-02-17",
-      "filedDate": "2026-11-23",
-      "daysLate": 234,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded PG stock?",
-      "a": "31 members of Congress and 1 executive-branch filer have disclosed 72 PG trades since August 2024. The most active is David J. Taylor, with 16 trades, followed by Lloyd Doggett and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "32 members of Congress and 1 executive-branch filer have disclosed 73 PG trades since August 2024. The most active is David J. Taylor, with 16 trades, followed by Lloyd Doggett and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling PG?",
-      "a": "Of the 72 disclosed PG trades, 35 were buys and 37 were sells. By the midpoint of each filed amount bracket, the buying comes to about $329K and the selling to about $860K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 73 disclosed PG trades, 35 were buys and 38 were sells. By the midpoint of each filed amount bracket, the buying comes to about $329K and the selling to about $868K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are PG trades disclosed?",
-      "a": "18% of the disclosed PG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 24, 2026, and the newest filing arrived on Nov 29, 2026."
+      "a": "18% of the disclosed PG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 24, 2026, and the newest filing arrived on Dec 1, 2026."
     }
   ]
 }

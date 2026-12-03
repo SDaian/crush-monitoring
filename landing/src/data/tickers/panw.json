@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-01",
-    "price": 397.57,
-    "chg1d": -1.58,
-    "chg1w": 12.49,
-    "chg1m": 8.66,
-    "rsi14": 62.8,
-    "sma50": 367.34,
-    "sma200": 287.61,
-    "ema8": 370.33,
-    "ema21": 357.2,
-    "emaGap": 3.68,
-    "vsSma50": 8.2,
-    "vsSma200": 38.2,
-    "relVol": 0.92,
+    "asOf": "2026-12-02",
+    "price": 404.58,
+    "chg1d": 1.76,
+    "chg1w": 14.62,
+    "chg1m": 15.03,
+    "rsi14": 64.3,
+    "sma50": 367.94,
+    "sma200": 288.81,
+    "ema8": 377.94,
+    "ema21": 361.5,
+    "emaGap": 4.55,
+    "vsSma50": 10.0,
+    "vsSma200": 40.1,
+    "relVol": 0.68,
     "vol1y": 52.8,
     "high52w": 419.91,
     "low52w": 141.67,
-    "rangePos": 92.0,
+    "rangePos": 94.0,
     "series": [
       {
         "d": "2025-12-12",
@@ -236,8 +236,8 @@
         "c": 366.76
       },
       {
-        "d": "2026-12-01",
-        "c": 397.57
+        "d": "2026-12-02",
+        "c": 404.58
       }
     ],
     "signals": [],
@@ -280,19 +280,19 @@
     }
   },
   "summary": {
-    "trades": 40,
-    "members": 18,
-    "congress": 17,
+    "trades": 41,
+    "members": 19,
+    "congress": 18,
     "executive": 1,
-    "whoLabel": "17 members of Congress and 1 executive-branch filer",
+    "whoLabel": "18 members of Congress and 1 executive-branch filer",
     "buys": 24,
-    "sells": 16,
+    "sells": 17,
     "other": 0,
     "firstTx": "2024-12-11",
-    "lastTx": "2026-10-14",
-    "lastFiling": "2026-11-23",
+    "lastTx": "2026-11-06",
+    "lastFiling": "2026-12-01",
     "estBuyLabel": "$3.4M",
-    "estSellLabel": "$244K",
+    "estSellLabel": "$252K",
     "pctLate": 15
   },
   "topMembers": [
@@ -408,6 +408,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "William R. Keating",
+      "memberSlug": "william-r-keating",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-06",
+      "filedDate": "2026-12-01",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
     {
       "member": "Harriet M. Hageman",
       "memberSlug": "harriet-m-hageman",
@@ -695,33 +707,21 @@
       "filedDate": "2025-06-22",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030387.pdf"
-    },
-    {
-      "member": "Marjorie Taylor Greene",
-      "memberSlug": "marjorie-taylor-greene",
-      "hasPage": true,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-05-05",
-      "filedDate": "2025-05-06",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030295.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded PANW stock?",
-      "a": "17 members of Congress and 1 executive-branch filer have disclosed 40 PANW trades since December 2024. The most active is Marjorie Taylor Greene, with 5 trades, followed by Gilbert Ray Cisneros, Jr. and Josh Gottheimer. Each trade on this page links to the official filing it came from."
+      "a": "18 members of Congress and 1 executive-branch filer have disclosed 41 PANW trades since December 2024. The most active is Marjorie Taylor Greene, with 5 trades, followed by Gilbert Ray Cisneros, Jr. and Josh Gottheimer. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling PANW?",
-      "a": "Of the 40 disclosed PANW trades, 24 were buys and 16 were sells. By the midpoint of each filed amount bracket, the buying comes to about $3.4M and the selling to about $244K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 41 disclosed PANW trades, 24 were buys and 17 were sells. By the midpoint of each filed amount bracket, the buying comes to about $3.4M and the selling to about $252K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are PANW trades disclosed?",
-      "a": "15% of the disclosed PANW trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 14, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "15% of the disclosed PANW trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
     }
   ]
 }
