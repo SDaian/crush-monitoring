@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-03",
-    "price": 139.51,
-    "chg1d": -1.32,
-    "chg1w": -3.07,
-    "chg1m": 1.63,
-    "rsi14": 48.1,
-    "sma50": 135.62,
-    "sma200": 144.29,
-    "ema8": 141.51,
-    "ema21": 140.91,
-    "emaGap": 0.42,
-    "vsSma50": 2.9,
-    "vsSma200": -3.3,
-    "relVol": 0.8,
+    "asOf": "2026-12-04",
+    "price": 138.17,
+    "chg1d": -0.96,
+    "chg1w": -4.45,
+    "chg1m": -2.98,
+    "rsi14": 45.2,
+    "sma50": 135.82,
+    "sma200": 144.16,
+    "ema8": 140.77,
+    "ema21": 140.66,
+    "emaGap": 0.07,
+    "vsSma50": 1.7,
+    "vsSma200": -4.2,
+    "relVol": 0.82,
     "vol1y": 22.1,
     "high52w": 170.49,
     "low52w": 123.73,
-    "rangePos": 34.0,
+    "rangePos": 31.0,
     "series": [
       {
         "d": "2025-12-12",
@@ -236,17 +236,17 @@
         "c": 144.6
       },
       {
-        "d": "2026-12-03",
-        "c": 139.51
+        "d": "2026-12-04",
+        "c": 138.17
       }
     ],
     "signals": [],
     "score": {
-      "label": "Hold",
-      "buys": 2,
-      "sells": 3,
+      "label": "Sell",
+      "buys": 1,
+      "sells": 4,
       "holds": 2,
-      "ratio": -0.143
+      "ratio": -0.429
     },
     "votes": {
       "ema_cross": {
@@ -270,7 +270,7 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       },
       "chg_1w": {
@@ -280,18 +280,18 @@
     }
   },
   "summary": {
-    "trades": 53,
+    "trades": 55,
     "members": 27,
     "congress": 26,
     "executive": 1,
     "whoLabel": "26 members of Congress and 1 executive-branch filer",
-    "buys": 20,
+    "buys": 22,
     "sells": 33,
     "other": 0,
     "firstTx": "2023-03-15",
-    "lastTx": "2026-11-06",
-    "lastFiling": "2026-12-01",
-    "estBuyLabel": "$209K",
+    "lastTx": "2026-11-09",
+    "lastFiling": "2026-12-03",
+    "estBuyLabel": "$250K",
     "estSellLabel": "$861K",
     "pctLate": 9
   },
@@ -352,6 +352,17 @@
       "hasPage": false
     },
     {
+      "name": "Harriet M. Hageman",
+      "slug": "harriet-m-hageman",
+      "party": "R",
+      "chamber": "House",
+      "trades": 3,
+      "buys": 3,
+      "sells": 0,
+      "estLabel": "$49K",
+      "hasPage": false
+    },
+    {
       "name": "Richard McCormick",
       "slug": "richard-mccormick",
       "party": "R",
@@ -394,20 +405,33 @@
       "sells": 1,
       "estLabel": "$65K",
       "hasPage": false
-    },
-    {
-      "name": "Bruce Westerman",
-      "slug": "bruce-westerman",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
     }
   ],
   "trades": [
+    {
+      "member": "Harriet M. Hageman",
+      "memberSlug": "harriet-m-hageman",
+      "hasPage": false,
+      "party": "R",
+      "side": "BUY",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-09",
+      "filedDate": "2026-12-03",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
+    },
+    {
+      "member": "Harriet M. Hageman",
+      "memberSlug": "harriet-m-hageman",
+      "hasPage": false,
+      "party": "R",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-09",
+      "filedDate": "2026-12-03",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
+    },
     {
       "member": "William R. Keating",
       "memberSlug": "william-r-keating",
@@ -683,45 +707,21 @@
       "filedDate": "2025-11-21",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-10-30",
-      "filedDate": "2025-11-21",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-10-30",
-      "filedDate": "2025-11-21",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded PEP stock?",
-      "a": "26 members of Congress and 1 executive-branch filer have disclosed 53 PEP trades since March 2023. The most active is Julie Johnson, with 7 trades, followed by Jared Moskowitz and Lisa C. McClain. Each trade on this page links to the official filing it came from."
+      "a": "26 members of Congress and 1 executive-branch filer have disclosed 55 PEP trades since March 2023. The most active is Julie Johnson, with 7 trades, followed by Jared Moskowitz and Lisa C. McClain. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling PEP?",
-      "a": "Of the 53 disclosed PEP trades, 20 were buys and 33 were sells. By the midpoint of each filed amount bracket, the buying comes to about $209K and the selling to about $861K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 55 disclosed PEP trades, 22 were buys and 33 were sells. By the midpoint of each filed amount bracket, the buying comes to about $250K and the selling to about $861K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are PEP trades disclosed?",
-      "a": "9% of the disclosed PEP trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
+      "a": "9% of the disclosed PEP trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 9, 2026, and the newest filing arrived on Dec 3, 2026."
     }
   ]
 }
