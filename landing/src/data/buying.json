@@ -1,24 +1,46 @@
 {
   "_comment": "Generated from real official disclosures by congress/landing_data.py (daily Action). Do not edit by hand. 'filedDaysLate' counts days past the STOCK Act's 45-day statutory maximum; 0 = on time.",
   "windowDays": 45,
-  "from": "2026-10-20",
-  "to": "2026-12-04",
-  "members": 17,
-  "buys": 165,
+  "from": "2026-10-23",
+  "to": "2026-12-07",
+  "members": 16,
+  "buys": 152,
   "options": 0,
-  "companies": 103,
+  "companies": 95,
   "rows": [
+    {
+      "ticker": "PG",
+      "tickerLabel": "PG",
+      "slug": "pg",
+      "company": "Procter & Gamble Company",
+      "members": 3,
+      "buyers": [
+        {
+          "name": "Harriet M. Hageman",
+          "slug": null
+        },
+        {
+          "name": "Maria Elvira Salazar",
+          "slug": null
+        },
+        {
+          "name": "Lloyd Doggett",
+          "slug": null
+        }
+      ],
+      "buys": 7,
+      "options": 0,
+      "estLabel": "$56K",
+      "est": 56004,
+      "lastFiling": "2026-12-04"
+    },
     {
       "ticker": "NVDA",
       "tickerLabel": "NVDA",
       "slug": "nvda",
       "company": "NVIDIA Corporation",
-      "members": 4,
+      "members": 3,
       "buyers": [
-        {
-          "name": "Cleo Fields",
-          "slug": "cleo-fields"
-        },
         {
           "name": "Rand Paul",
           "slug": null
@@ -32,10 +54,10 @@
           "slug": null
         }
       ],
-      "buys": 9,
+      "buys": 6,
       "options": 0,
-      "estLabel": "$72K",
-      "est": 72004,
+      "estLabel": "$48K",
+      "est": 48003,
       "lastFiling": "2026-11-25"
     },
     {
@@ -58,28 +80,6 @@
       "options": 0,
       "estLabel": "$138K",
       "est": 137504,
-      "lastFiling": "2026-11-23"
-    },
-    {
-      "ticker": "PG",
-      "tickerLabel": "PG",
-      "slug": "pg",
-      "company": "Procter & Gamble Company",
-      "members": 2,
-      "buyers": [
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        },
-        {
-          "name": "Maria Elvira Salazar",
-          "slug": null
-        }
-      ],
-      "buys": 6,
-      "options": 0,
-      "estLabel": "$48K",
-      "est": 48003,
       "lastFiling": "2026-11-23"
     },
     {
@@ -149,28 +149,6 @@
       "lastFiling": "2026-11-23"
     },
     {
-      "ticker": "TSM",
-      "tickerLabel": "TSM",
-      "slug": "tsm",
-      "company": "Taiwan Semiconductor Manufacturing Company Ltd.",
-      "members": 2,
-      "buyers": [
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        },
-        {
-          "name": "Cleo Fields",
-          "slug": "cleo-fields"
-        }
-      ],
-      "buys": 3,
-      "options": 0,
-      "estLabel": "$24K",
-      "est": 24002,
-      "lastFiling": "2026-11-23"
-    },
-    {
       "ticker": "AVGO",
       "tickerLabel": "AVGO",
       "slug": "avgo",
@@ -191,28 +169,6 @@
       "estLabel": "$16K",
       "est": 16001,
       "lastFiling": "2026-11-23"
-    },
-    {
-      "ticker": "CSCO",
-      "tickerLabel": "CSCO",
-      "slug": "csco",
-      "company": "Cisco Systems, Inc.",
-      "members": 2,
-      "buyers": [
-        {
-          "name": "Gilbert Ray Cisneros, Jr.",
-          "slug": "gilbert-ray-cisneros-jr"
-        },
-        {
-          "name": "John Boozman",
-          "slug": null
-        }
-      ],
-      "buys": 2,
-      "options": 0,
-      "estLabel": "$16K",
-      "est": 16001,
-      "lastFiling": "2026-11-10"
     },
     {
       "ticker": "LLY",
@@ -427,6 +383,42 @@
       "estLabel": "$24K",
       "est": 24002,
       "lastFiling": "2026-11-23"
+    },
+    {
+      "ticker": "UPS",
+      "tickerLabel": "UPS",
+      "slug": "ups",
+      "company": "United Parcel Service, Inc.",
+      "members": 1,
+      "buyers": [
+        {
+          "name": "Harriet M. Hageman",
+          "slug": null
+        }
+      ],
+      "buys": 2,
+      "options": 0,
+      "estLabel": "$41K",
+      "est": 40501,
+      "lastFiling": "2026-11-23"
+    },
+    {
+      "ticker": "ABNB",
+      "tickerLabel": "ABNB",
+      "slug": null,
+      "company": "Airbnb, Inc.",
+      "members": 1,
+      "buyers": [
+        {
+          "name": "Harriet M. Hageman",
+          "slug": null
+        }
+      ],
+      "buys": 2,
+      "options": 0,
+      "estLabel": "$16K",
+      "est": 16001,
+      "lastFiling": "2026-11-23"
     }
   ],
   "largest": {
@@ -443,7 +435,7 @@
   "faq": [
     {
       "q": "What stocks is Congress buying?",
-      "a": "In filings from the last 45 days, to Dec 4, 2026, 17 members of Congress disclosed 165 purchases across 103 companies. The stocks bought by the most members were NVDA (4 members), PLD (2 members) and PG (2 members). Filings arrive up to 45 days after the trade: this is recent disclosure, not live trading."
+      "a": "In filings from the last 45 days, to Dec 7, 2026, 16 members of Congress disclosed 152 purchases across 95 companies. The stocks bought by the most members were PG (3 members), NVDA (3 members) and PLD (2 members). Filings arrive up to 45 days after the trade: this is recent disclosure, not live trading."
     },
     {
       "q": "What is the largest stock purchase Congress disclosed recently?",

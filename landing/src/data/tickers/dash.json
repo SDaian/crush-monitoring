@@ -12,29 +12,25 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-04",
-    "price": 171.39,
-    "chg1d": -1.8,
-    "chg1w": 2.08,
-    "chg1m": -13.7,
-    "rsi14": 48.6,
-    "sma50": 179.45,
-    "sma200": 180.24,
-    "ema8": 170.15,
-    "ema21": 171.24,
-    "emaGap": -0.64,
-    "vsSma50": -4.5,
-    "vsSma200": -4.9,
-    "relVol": 0.55,
-    "vol1y": 47.0,
+    "asOf": "2026-12-07",
+    "price": 180.59,
+    "chg1d": 5.37,
+    "chg1w": 7.42,
+    "chg1m": 0.37,
+    "rsi14": 56.3,
+    "sma50": 179.2,
+    "sma200": 180.26,
+    "ema8": 172.47,
+    "ema21": 172.09,
+    "emaGap": 0.22,
+    "vsSma50": 0.8,
+    "vsSma200": 0.2,
+    "relVol": 0.99,
+    "vol1y": 47.3,
     "high52w": 236.93,
     "low52w": 146.6,
-    "rangePos": 27.0,
+    "rangePos": 38.0,
     "series": [
-      {
-        "d": "2025-12-12",
-        "c": 227.49
-      },
       {
         "d": "2025-12-19",
         "c": 234.25
@@ -238,27 +234,38 @@
       {
         "d": "2026-12-04",
         "c": 171.39
+      },
+      {
+        "d": "2026-12-07",
+        "c": 180.59
       }
     ],
-    "signals": [],
+    "signals": [
+      {
+        "type": "reclaim_sma50",
+        "asof": "2026-12-07",
+        "label": "Reclaimed the 50-day average",
+        "dir": "bull"
+      }
+    ],
     "score": {
-      "label": "Strong Sell",
-      "buys": 1,
-      "sells": 5,
+      "label": "Strong Buy",
+      "buys": 5,
+      "sells": 1,
       "holds": 1,
-      "ratio": -0.571
+      "ratio": 0.571
     },
     "votes": {
       "ema_cross": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "vs_sma50": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "vs_sma200": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "sma50_vs_200": {
@@ -270,7 +277,7 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "chg_1w": {

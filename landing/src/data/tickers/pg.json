@@ -12,29 +12,25 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-04",
-    "price": 175.88,
-    "chg1d": 0.42,
-    "chg1w": 1.75,
-    "chg1m": 5.12,
-    "rsi14": 69.4,
-    "sma50": 161.59,
-    "sma200": 150.89,
-    "ema8": 173.57,
-    "ema21": 170.26,
-    "emaGap": 1.94,
-    "vsSma50": 8.8,
-    "vsSma200": 16.6,
-    "relVol": 0.97,
-    "vol1y": 20.9,
-    "high52w": 175.88,
+    "asOf": "2026-12-07",
+    "price": 176.77,
+    "chg1d": 0.51,
+    "chg1w": 2.2,
+    "chg1m": 5.79,
+    "rsi14": 70.8,
+    "sma50": 162.2,
+    "sma200": 150.97,
+    "ema8": 174.28,
+    "ema21": 170.85,
+    "emaGap": 2.01,
+    "vsSma50": 9.0,
+    "vsSma200": 17.1,
+    "relVol": 0.73,
+    "vol1y": 20.8,
+    "high52w": 176.77,
     "low52w": 138.04,
     "rangePos": 100.0,
     "series": [
-      {
-        "d": "2025-12-12",
-        "c": 142.84
-      },
       {
         "d": "2025-12-19",
         "c": 144.46
@@ -238,12 +234,22 @@
       {
         "d": "2026-12-04",
         "c": 175.88
+      },
+      {
+        "d": "2026-12-07",
+        "c": 176.77
       }
     ],
     "signals": [
       {
+        "type": "rsi_overbought",
+        "asof": "2026-12-07",
+        "label": "RSI crossed above 70 (overbought)",
+        "dir": "neutral"
+      },
+      {
         "type": "new_52w_high",
-        "asof": "2026-12-04",
+        "asof": "2026-12-07",
         "label": "New 52-week high",
         "dir": "bull"
       }
@@ -251,9 +257,9 @@
     "score": {
       "label": "Strong Buy",
       "buys": 6,
-      "sells": 0,
-      "holds": 1,
-      "ratio": 0.857
+      "sells": 1,
+      "holds": 0,
+      "ratio": 0.714
     },
     "votes": {
       "ema_cross": {
@@ -273,7 +279,7 @@
         "muted": false
       },
       "rsi": {
-        "vote": 0,
+        "vote": -1,
         "muted": false
       },
       "chg_1m": {
@@ -287,18 +293,18 @@
     }
   },
   "summary": {
-    "trades": 73,
+    "trades": 74,
     "members": 33,
     "congress": 32,
     "executive": 1,
     "whoLabel": "32 members of Congress and 1 executive-branch filer",
-    "buys": 35,
+    "buys": 36,
     "sells": 38,
     "other": 0,
     "firstTx": "2024-08-07",
     "lastTx": "2026-11-24",
-    "lastFiling": "2026-12-01",
-    "estBuyLabel": "$329K",
+    "lastFiling": "2026-12-04",
+    "estBuyLabel": "$337K",
     "estSellLabel": "$868K",
     "pctLate": 18
   },
@@ -319,10 +325,10 @@
       "slug": "lloyd-doggett",
       "party": "D",
       "chamber": "House",
-      "trades": 5,
-      "buys": 5,
+      "trades": 6,
+      "buys": 6,
       "sells": 0,
-      "estLabel": "$40K",
+      "estLabel": "$48K",
       "hasPage": false
     },
     {
@@ -426,6 +432,18 @@
       "filedDate": "2026-11-29",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf"
+    },
+    {
+      "member": "Lloyd Doggett",
+      "memberSlug": "lloyd-doggett",
+      "hasPage": false,
+      "party": "D",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-16",
+      "filedDate": "2026-12-04",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf"
     },
     {
       "member": "William R. Keating",
@@ -702,33 +720,21 @@
       "filedDate": "2026-03-06",
       "daysLate": 0,
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/2b56957f-6859-43e2-a447-898509c7f142/"
-    },
-    {
-      "member": "Harriet M. Hageman",
-      "memberSlug": "harriet-m-hageman",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-02-17",
-      "filedDate": "2026-11-23",
-      "daysLate": 234,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded PG stock?",
-      "a": "32 members of Congress and 1 executive-branch filer have disclosed 73 PG trades since August 2024. The most active is David J. Taylor, with 16 trades, followed by Lloyd Doggett and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "32 members of Congress and 1 executive-branch filer have disclosed 74 PG trades since August 2024. The most active is David J. Taylor, with 16 trades, followed by Lloyd Doggett and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling PG?",
-      "a": "Of the 73 disclosed PG trades, 35 were buys and 38 were sells. By the midpoint of each filed amount bracket, the buying comes to about $329K and the selling to about $868K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 74 disclosed PG trades, 36 were buys and 38 were sells. By the midpoint of each filed amount bracket, the buying comes to about $337K and the selling to about $868K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are PG trades disclosed?",
-      "a": "18% of the disclosed PG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 24, 2026, and the newest filing arrived on Dec 1, 2026."
+      "a": "18% of the disclosed PG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 24, 2026, and the newest filing arrived on Dec 4, 2026."
     }
   ]
 }
