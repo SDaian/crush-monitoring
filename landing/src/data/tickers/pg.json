@@ -12,22 +12,22 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-07",
-    "price": 176.77,
-    "chg1d": 0.51,
-    "chg1w": 2.2,
-    "chg1m": 5.79,
-    "rsi14": 70.8,
-    "sma50": 162.2,
-    "sma200": 150.97,
-    "ema8": 174.28,
-    "ema21": 170.85,
-    "emaGap": 2.01,
-    "vsSma50": 9.0,
-    "vsSma200": 17.1,
-    "relVol": 0.73,
+    "asOf": "2026-12-08",
+    "price": 177.08,
+    "chg1d": 0.18,
+    "chg1w": 2.94,
+    "chg1m": 7.06,
+    "rsi14": 71.3,
+    "sma50": 162.76,
+    "sma200": 151.03,
+    "ema8": 174.9,
+    "ema21": 171.41,
+    "emaGap": 2.03,
+    "vsSma50": 8.8,
+    "vsSma200": 17.2,
+    "relVol": 0.74,
     "vol1y": 20.8,
-    "high52w": 176.77,
+    "high52w": 177.08,
     "low52w": 138.04,
     "rangePos": 100.0,
     "series": [
@@ -236,20 +236,14 @@
         "c": 175.88
       },
       {
-        "d": "2026-12-07",
-        "c": 176.77
+        "d": "2026-12-08",
+        "c": 177.08
       }
     ],
     "signals": [
       {
-        "type": "rsi_overbought",
-        "asof": "2026-12-07",
-        "label": "RSI crossed above 70 (overbought)",
-        "dir": "neutral"
-      },
-      {
         "type": "new_52w_high",
-        "asof": "2026-12-07",
+        "asof": "2026-12-08",
         "label": "New 52-week high",
         "dir": "bull"
       }
