@@ -6,12 +6,12 @@
       "ticker": "MSFT",
       "aliases": [],
       "company": "Microsoft Corporation",
-      "trades": 216,
+      "trades": 218,
       "members": 46,
-      "buys": 111,
+      "buys": 113,
       "sells": 105,
-      "lastTx": "2026-11-06",
-      "lastFiling": "2026-12-01",
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-08",
       "indexable": true,
       "industry": {
         "key": "tech",
@@ -23,12 +23,12 @@
       "ticker": "NVDA",
       "aliases": [],
       "company": "NVIDIA Corporation",
-      "trades": 196,
+      "trades": 200,
       "members": 38,
-      "buys": 124,
-      "sells": 72,
-      "lastTx": "2026-11-09",
-      "lastFiling": "2026-11-25",
+      "buys": 127,
+      "sells": 73,
+      "lastTx": "2026-11-30",
+      "lastFiling": "2026-12-08",
       "indexable": true,
       "industry": {
         "key": "tech",
@@ -59,12 +59,12 @@
       "ticker": "AAPL",
       "aliases": [],
       "company": "Apple Inc.",
-      "trades": 150,
-      "members": 46,
-      "buys": 75,
+      "trades": 152,
+      "members": 47,
+      "buys": 77,
       "sells": 75,
       "lastTx": "2026-11-16",
-      "lastFiling": "2026-11-23",
+      "lastFiling": "2026-12-08",
       "indexable": true,
       "industry": {
         "key": "tech",
@@ -76,12 +76,12 @@
       "ticker": "AMZN",
       "aliases": [],
       "company": "Amazon.com, Inc.",
-      "trades": 126,
-      "members": 36,
-      "buys": 87,
+      "trades": 129,
+      "members": 38,
+      "buys": 90,
       "sells": 39,
-      "lastTx": "2026-11-06",
-      "lastFiling": "2026-12-01",
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-08",
       "indexable": true,
       "industry": {
         "key": "tech",
@@ -95,12 +95,29 @@
         "FB"
       ],
       "company": "Meta Platforms, Inc.",
-      "trades": 98,
+      "trades": 100,
       "members": 27,
-      "buys": 65,
+      "buys": 67,
       "sells": 33,
-      "lastTx": "2026-10-21",
-      "lastFiling": "2026-11-10",
+      "lastTx": "2026-11-30",
+      "lastFiling": "2026-12-08",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
+      "slug": "avgo",
+      "ticker": "AVGO",
+      "aliases": [],
+      "company": "Broadcom Inc.",
+      "trades": 96,
+      "members": 26,
+      "buys": 54,
+      "sells": 42,
+      "lastTx": "2026-11-12",
+      "lastFiling": "2026-12-08",
       "indexable": true,
       "industry": {
         "key": "tech",
@@ -122,23 +139,6 @@
       "industry": {
         "key": "health",
         "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "avgo",
-      "ticker": "AVGO",
-      "aliases": [],
-      "company": "Broadcom Inc.",
-      "trades": 95,
-      "members": 26,
-      "buys": 53,
-      "sells": 42,
-      "lastTx": "2026-11-05",
-      "lastFiling": "2026-11-23",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
       }
     },
     {
@@ -805,6 +805,23 @@
       }
     },
     {
+      "slug": "mu",
+      "ticker": "MU",
+      "aliases": [],
+      "company": "Micron Technology, Inc.",
+      "trades": 38,
+      "members": 19,
+      "buys": 19,
+      "sells": 19,
+      "lastTx": "2026-11-12",
+      "lastFiling": "2026-12-08",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
       "slug": "mcd",
       "ticker": "MCD",
       "aliases": [],
@@ -887,23 +904,6 @@
       "industry": {
         "key": "agriculture",
         "label": "Agriculture & food"
-      }
-    },
-    {
-      "slug": "mu",
-      "ticker": "MU",
-      "aliases": [],
-      "company": "Micron Technology, Inc.",
-      "trades": 37,
-      "members": 19,
-      "buys": 18,
-      "sells": 19,
-      "lastTx": "2026-10-01",
-      "lastFiling": "2026-11-23",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
       }
     },
     {
@@ -1009,6 +1009,23 @@
       }
     },
     {
+      "slug": "pfe",
+      "ticker": "PFE",
+      "aliases": [],
+      "company": "Pfizer, Inc.",
+      "trades": 35,
+      "members": 18,
+      "buys": 14,
+      "sells": 21,
+      "lastTx": "2026-11-05",
+      "lastFiling": "2026-12-08",
+      "indexable": true,
+      "industry": {
+        "key": "health",
+        "label": "Health care & pharma"
+      }
+    },
+    {
       "slug": "pypl",
       "ticker": "PYPL",
       "aliases": [],
@@ -1074,23 +1091,6 @@
       "industry": {
         "key": "finance",
         "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "pfe",
-      "ticker": "PFE",
-      "aliases": [],
-      "company": "Pfizer, Inc.",
-      "trades": 33,
-      "members": 17,
-      "buys": 12,
-      "sells": 21,
-      "lastTx": "2026-06-08",
-      "lastFiling": "2026-11-23",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
       }
     },
     {

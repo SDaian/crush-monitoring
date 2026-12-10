@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-08",
-    "price": 665.15,
-    "chg1d": -1.91,
-    "chg1w": -9.08,
-    "chg1m": -3.6,
-    "rsi14": 42.9,
-    "sma50": 839.43,
-    "sma200": 787.96,
-    "ema8": 695.26,
-    "ema21": 721.21,
-    "emaGap": -3.6,
-    "vsSma50": -20.8,
-    "vsSma200": -15.6,
-    "relVol": 0.7,
-    "vol1y": 87.6,
+    "asOf": "2026-12-09",
+    "price": 739.08,
+    "chg1d": 11.11,
+    "chg1w": 2.72,
+    "chg1m": 0.81,
+    "rsi14": 50.0,
+    "sma50": 832.91,
+    "sma200": 789.57,
+    "ema8": 705.0,
+    "ema21": 722.83,
+    "emaGap": -2.47,
+    "vsSma50": -11.3,
+    "vsSma200": -6.4,
+    "relVol": 1.36,
+    "vol1y": 88.1,
     "high52w": 1213.56,
     "low52w": 225.52,
-    "rangePos": 44.0,
+    "rangePos": 52.0,
     "series": [
       {
         "d": "2025-12-19",
@@ -236,17 +236,17 @@
         "c": 727.08
       },
       {
-        "d": "2026-12-08",
-        "c": 665.15
+        "d": "2026-12-09",
+        "c": 739.08
       }
     ],
     "signals": [],
     "score": {
-      "label": "Strong Sell",
-      "buys": 1,
-      "sells": 5,
+      "label": "Hold",
+      "buys": 3,
+      "sells": 3,
       "holds": 1,
-      "ratio": -0.571
+      "ratio": 0.0
     },
     "votes": {
       "ema_cross": {
@@ -270,30 +270,30 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "chg_1w": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 37,
+    "trades": 38,
     "members": 19,
     "congress": 19,
     "executive": 0,
     "whoLabel": "19 members of Congress",
-    "buys": 18,
+    "buys": 19,
     "sells": 19,
     "other": 0,
     "firstTx": "2024-10-29",
-    "lastTx": "2026-10-01",
-    "lastFiling": "2026-11-23",
-    "estBuyLabel": "$403K",
+    "lastTx": "2026-11-12",
+    "lastFiling": "2026-12-08",
+    "estBuyLabel": "$411K",
     "estSellLabel": "$201K",
-    "pctLate": 19
+    "pctLate": 18
   },
   "topMembers": [
     {
@@ -319,6 +319,17 @@
       "hasPage": true
     },
     {
+      "name": "John J. McGuire III",
+      "slug": "john-j-mcguire-iii",
+      "party": "R",
+      "chamber": "House",
+      "trades": 4,
+      "buys": 4,
+      "sells": 0,
+      "estLabel": "$32K",
+      "hasPage": true
+    },
+    {
       "name": "Julia Letlow",
       "slug": "julia-letlow",
       "party": "R",
@@ -328,17 +339,6 @@
       "sells": 2,
       "estLabel": "$32K",
       "hasPage": false
-    },
-    {
-      "name": "John J. McGuire III",
-      "slug": "john-j-mcguire-iii",
-      "party": "R",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 3,
-      "sells": 0,
-      "estLabel": "$24K",
-      "hasPage": true
     },
     {
       "name": "Lisa C. McClain",
@@ -408,6 +408,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "John J. McGuire III",
+      "memberSlug": "john-j-mcguire-iii",
+      "hasPage": true,
+      "party": "R",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-08",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
+    },
     {
       "member": "John J. McGuire III",
       "memberSlug": "john-j-mcguire-iii",
@@ -695,33 +707,21 @@
       "filedDate": "2026-01-13",
       "daysLate": 73,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20030977.pdf"
-    },
-    {
-      "member": "John Boozman",
-      "memberSlug": "john-boozman",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-09-17",
-      "filedDate": "2025-10-10",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f87f8a40-efa5-43df-ad71-56327f5a18ce/"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded MU stock?",
-      "a": "19 members of Congress have disclosed 37 MU trades since October 2024. The most active is John Boozman, with 8 trades, followed by Gilbert Ray Cisneros, Jr. and Julia Letlow. Each trade on this page links to the official filing it came from."
+      "a": "19 members of Congress have disclosed 38 MU trades since October 2024. The most active is John Boozman, with 8 trades, followed by Gilbert Ray Cisneros, Jr. and John J. McGuire III. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling MU?",
-      "a": "Of the 37 disclosed MU trades, 18 were buys and 19 were sells. By the midpoint of each filed amount bracket, the buying comes to about $403K and the selling to about $201K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 38 disclosed MU trades, 19 were buys and 19 were sells. By the midpoint of each filed amount bracket, the buying comes to about $411K and the selling to about $201K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are MU trades disclosed?",
-      "a": "19% of the disclosed MU trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 1, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "18% of the disclosed MU trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 12, 2026, and the newest filing arrived on Dec 8, 2026."
     }
   ]
 }

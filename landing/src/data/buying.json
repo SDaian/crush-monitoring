@@ -1,13 +1,69 @@
 {
   "_comment": "Generated from real official disclosures by congress/landing_data.py (daily Action). Do not edit by hand. 'filedDaysLate' counts days past the STOCK Act's 45-day statutory maximum; 0 = on time.",
   "windowDays": 45,
-  "from": "2026-10-23",
-  "to": "2026-12-07",
+  "from": "2026-10-25",
+  "to": "2026-12-09",
   "members": 17,
-  "buys": 153,
+  "buys": 176,
   "options": 0,
-  "companies": 96,
+  "companies": 101,
   "rows": [
+    {
+      "ticker": "MSFT",
+      "tickerLabel": "MSFT",
+      "slug": "msft",
+      "company": "Microsoft Corporation",
+      "members": 4,
+      "buyers": [
+        {
+          "name": "Harriet M. Hageman",
+          "slug": null
+        },
+        {
+          "name": "John J. McGuire III",
+          "slug": "john-j-mcguire-iii"
+        },
+        {
+          "name": "Maria Elvira Salazar",
+          "slug": null
+        },
+        {
+          "name": "Michael A. Rulli",
+          "slug": null
+        }
+      ],
+      "buys": 4,
+      "options": 0,
+      "estLabel": "$32K",
+      "est": 32002,
+      "lastFiling": "2026-12-08"
+    },
+    {
+      "ticker": "NVDA",
+      "tickerLabel": "NVDA",
+      "slug": "nvda",
+      "company": "NVIDIA Corporation",
+      "members": 3,
+      "buyers": [
+        {
+          "name": "Maria Elvira Salazar",
+          "slug": null
+        },
+        {
+          "name": "Rand Paul",
+          "slug": null
+        },
+        {
+          "name": "Harriet M. Hageman",
+          "slug": null
+        }
+      ],
+      "buys": 9,
+      "options": 0,
+      "estLabel": "$72K",
+      "est": 72004,
+      "lastFiling": "2026-12-08"
+    },
     {
       "ticker": "PG",
       "tickerLabel": "PG",
@@ -35,30 +91,30 @@
       "lastFiling": "2026-12-04"
     },
     {
-      "ticker": "NVDA",
-      "tickerLabel": "NVDA",
-      "slug": "nvda",
-      "company": "NVIDIA Corporation",
+      "ticker": "AVGO",
+      "tickerLabel": "AVGO",
+      "slug": "avgo",
+      "company": "Broadcom Inc.",
       "members": 3,
       "buyers": [
         {
-          "name": "Rand Paul",
-          "slug": null
-        },
-        {
-          "name": "Maria Elvira Salazar",
+          "name": "David J. Taylor",
           "slug": null
         },
         {
           "name": "Harriet M. Hageman",
           "slug": null
+        },
+        {
+          "name": "John J. McGuire III",
+          "slug": "john-j-mcguire-iii"
         }
       ],
-      "buys": 6,
+      "buys": 3,
       "options": 0,
-      "estLabel": "$48K",
-      "est": 48003,
-      "lastFiling": "2026-11-25"
+      "estLabel": "$24K",
+      "est": 24002,
+      "lastFiling": "2026-12-08"
     },
     {
       "ticker": "PLD",
@@ -98,11 +154,11 @@
           "slug": null
         }
       ],
-      "buys": 4,
+      "buys": 5,
       "options": 0,
-      "estLabel": "$32K",
-      "est": 32002,
-      "lastFiling": "2026-11-23"
+      "estLabel": "$40K",
+      "est": 40002,
+      "lastFiling": "2026-12-08"
     },
     {
       "ticker": "T",
@@ -127,6 +183,50 @@
       "lastFiling": "2026-11-23"
     },
     {
+      "ticker": "AAPL",
+      "tickerLabel": "AAPL",
+      "slug": "aapl",
+      "company": "Apple Inc.",
+      "members": 2,
+      "buyers": [
+        {
+          "name": "Maria Elvira Salazar",
+          "slug": null
+        },
+        {
+          "name": "Ed Case",
+          "slug": null
+        }
+      ],
+      "buys": 3,
+      "options": 0,
+      "estLabel": "$24K",
+      "est": 24002,
+      "lastFiling": "2026-12-08"
+    },
+    {
+      "ticker": "AMZN",
+      "tickerLabel": "AMZN",
+      "slug": "amzn",
+      "company": "Amazon.com, Inc.",
+      "members": 2,
+      "buyers": [
+        {
+          "name": "Maria Elvira Salazar",
+          "slug": null
+        },
+        {
+          "name": "John J. McGuire III",
+          "slug": "john-j-mcguire-iii"
+        }
+      ],
+      "buys": 3,
+      "options": 0,
+      "estLabel": "$24K",
+      "est": 24002,
+      "lastFiling": "2026-12-08"
+    },
+    {
       "ticker": "GOOGL",
       "tickerLabel": "GOOGL and GOOG",
       "slug": "googl",
@@ -149,14 +249,36 @@
       "lastFiling": "2026-11-23"
     },
     {
-      "ticker": "AVGO",
-      "tickerLabel": "AVGO",
-      "slug": "avgo",
-      "company": "Broadcom Inc.",
+      "ticker": "META",
+      "tickerLabel": "META",
+      "slug": "meta",
+      "company": "Meta Platforms, Inc.",
       "members": 2,
       "buyers": [
         {
-          "name": "David J. Taylor",
+          "name": "Maria Elvira Salazar",
+          "slug": null
+        },
+        {
+          "name": "Gilbert Ray Cisneros, Jr.",
+          "slug": "gilbert-ray-cisneros-jr"
+        }
+      ],
+      "buys": 3,
+      "options": 0,
+      "estLabel": "$24K",
+      "est": 24002,
+      "lastFiling": "2026-12-08"
+    },
+    {
+      "ticker": "PFE",
+      "tickerLabel": "PFE",
+      "slug": "pfe",
+      "company": "Pfizer, Inc.",
+      "members": 2,
+      "buyers": [
+        {
+          "name": "Maria Elvira Salazar",
           "slug": null
         },
         {
@@ -164,11 +286,11 @@
           "slug": null
         }
       ],
-      "buys": 2,
+      "buys": 3,
       "options": 0,
-      "estLabel": "$16K",
-      "est": 16001,
-      "lastFiling": "2026-11-23"
+      "estLabel": "$24K",
+      "est": 24002,
+      "lastFiling": "2026-12-08"
     },
     {
       "ticker": "LLY",
@@ -193,10 +315,10 @@
       "lastFiling": "2026-12-03"
     },
     {
-      "ticker": "MSFT",
-      "tickerLabel": "MSFT",
-      "slug": "msft",
-      "company": "Microsoft Corporation",
+      "ticker": "MRVL",
+      "tickerLabel": "MRVL",
+      "slug": null,
+      "company": "Marvell Technology, Inc.",
       "members": 2,
       "buyers": [
         {
@@ -204,7 +326,7 @@
           "slug": null
         },
         {
-          "name": "Michael A. Rulli",
+          "name": "Maria Elvira Salazar",
           "slug": null
         }
       ],
@@ -212,7 +334,7 @@
       "options": 0,
       "estLabel": "$16K",
       "est": 16001,
-      "lastFiling": "2026-11-23"
+      "lastFiling": "2026-12-08"
     },
     {
       "ticker": "NOW",
@@ -329,96 +451,6 @@
       "estLabel": "$49K",
       "est": 48502,
       "lastFiling": "2026-11-10"
-    },
-    {
-      "ticker": "PEP",
-      "tickerLabel": "PEP",
-      "slug": "pep",
-      "company": "Pepsico, Inc.",
-      "members": 1,
-      "buyers": [
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        }
-      ],
-      "buys": 3,
-      "options": 0,
-      "estLabel": "$49K",
-      "est": 48502,
-      "lastFiling": "2026-12-03"
-    },
-    {
-      "ticker": "LRCX",
-      "tickerLabel": "LRCX",
-      "slug": "lrcx",
-      "company": "Lam Research Corporation",
-      "members": 1,
-      "buyers": [
-        {
-          "name": "David J. Taylor",
-          "slug": null
-        }
-      ],
-      "buys": 3,
-      "options": 0,
-      "estLabel": "$24K",
-      "est": 24002,
-      "lastFiling": "2026-11-29"
-    },
-    {
-      "ticker": "MCD",
-      "tickerLabel": "MCD",
-      "slug": "mcd",
-      "company": "McDonald's Corporation",
-      "members": 1,
-      "buyers": [
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        }
-      ],
-      "buys": 3,
-      "options": 0,
-      "estLabel": "$24K",
-      "est": 24002,
-      "lastFiling": "2026-11-23"
-    },
-    {
-      "ticker": "UPS",
-      "tickerLabel": "UPS",
-      "slug": "ups",
-      "company": "United Parcel Service, Inc.",
-      "members": 1,
-      "buyers": [
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        }
-      ],
-      "buys": 2,
-      "options": 0,
-      "estLabel": "$41K",
-      "est": 40501,
-      "lastFiling": "2026-11-23"
-    },
-    {
-      "ticker": "ABNB",
-      "tickerLabel": "ABNB",
-      "slug": null,
-      "company": "Airbnb, Inc.",
-      "members": 1,
-      "buyers": [
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        }
-      ],
-      "buys": 2,
-      "options": 0,
-      "estLabel": "$16K",
-      "est": 16001,
-      "lastFiling": "2026-11-23"
     }
   ],
   "largest": {
@@ -435,7 +467,7 @@
   "faq": [
     {
       "q": "What stocks is Congress buying?",
-      "a": "In filings from the last 45 days, to Dec 7, 2026, 17 members of Congress disclosed 153 purchases across 96 companies. The stocks bought by the most members were PG (3 members), NVDA (3 members) and PLD (2 members). Filings arrive up to 45 days after the trade: this is recent disclosure, not live trading."
+      "a": "In filings from the last 45 days, to Dec 9, 2026, 17 members of Congress disclosed 176 purchases across 101 companies. The stocks bought by the most members were MSFT (4 members), NVDA (3 members) and PG (3 members). Filings arrive up to 45 days after the trade: this is recent disclosure, not live trading."
     },
     {
       "q": "What is the largest stock purchase Congress disclosed recently?",

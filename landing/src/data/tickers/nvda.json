@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-08",
-    "price": 129.86,
-    "chg1d": -0.77,
-    "chg1w": -17.11,
-    "chg1m": -30.42,
-    "rsi14": 31.5,
-    "sma50": 190.85,
-    "sma200": 201.17,
-    "ema8": 142.03,
-    "ema21": 156.13,
-    "emaGap": -9.04,
-    "vsSma50": -32.0,
-    "vsSma200": -35.4,
-    "relVol": 0.61,
+    "asOf": "2026-12-09",
+    "price": 132.82,
+    "chg1d": 2.28,
+    "chg1w": -12.46,
+    "chg1m": -25.66,
+    "rsi14": 33.7,
+    "sma50": 188.96,
+    "sma200": 200.87,
+    "ema8": 139.98,
+    "ema21": 154.01,
+    "emaGap": -9.11,
+    "vsSma50": -29.7,
+    "vsSma200": -33.9,
+    "relVol": 0.73,
     "vol1y": 51.2,
     "high52w": 239.24,
     "low52w": 125.53,
-    "rangePos": 4.0,
+    "rangePos": 6.0,
     "series": [
       {
         "d": "2025-12-19",
@@ -236,8 +236,8 @@
         "c": 138.81
       },
       {
-        "d": "2026-12-08",
-        "c": 129.86
+        "d": "2026-12-09",
+        "c": 132.82
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 196,
+    "trades": 200,
     "members": 38,
     "congress": 37,
     "executive": 1,
     "whoLabel": "37 members of Congress and 1 executive-branch filer",
-    "buys": 124,
-    "sells": 72,
+    "buys": 127,
+    "sells": 73,
     "other": 0,
     "firstTx": "2024-03-11",
-    "lastTx": "2026-11-09",
-    "lastFiling": "2026-11-25",
+    "lastTx": "2026-11-30",
+    "lastFiling": "2026-12-08",
     "estBuyLabel": "$11.3M",
     "estSellLabel": "$10.7M",
-    "pctLate": 15
+    "pctLate": 14
   },
   "topMembers": [
     {
@@ -408,6 +408,54 @@
     }
   ],
   "trades": [
+    {
+      "member": "Maria Elvira Salazar",
+      "memberSlug": "maria-elvira-salazar",
+      "hasPage": false,
+      "party": "R",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-30",
+      "filedDate": "2026-12-08",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "member": "John J. McGuire III",
+      "memberSlug": "john-j-mcguire-iii",
+      "hasPage": true,
+      "party": "R",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-08",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
+    },
+    {
+      "member": "Maria Elvira Salazar",
+      "memberSlug": "maria-elvira-salazar",
+      "hasPage": false,
+      "party": "R",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-10",
+      "filedDate": "2026-12-08",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "member": "Maria Elvira Salazar",
+      "memberSlug": "maria-elvira-salazar",
+      "hasPage": false,
+      "party": "R",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-10",
+      "filedDate": "2026-12-08",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
     {
       "member": "Rand Paul",
       "memberSlug": "rand-paul",
@@ -659,69 +707,21 @@
       "filedDate": "2026-07-27",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034736.pdf"
-    },
-    {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-07-17",
-      "filedDate": "2026-09-04",
-      "daysLate": 4,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf"
-    },
-    {
-      "member": "Dan Newhouse",
-      "memberSlug": "dan-newhouse",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-07-10",
-      "filedDate": "2026-07-17",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034998.pdf"
-    },
-    {
-      "member": "Sheldon Whitehouse",
-      "memberSlug": "sheldon-whitehouse",
-      "hasPage": false,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2026-06-30",
-      "filedDate": "2026-07-08",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5d9b1b8e-2ae1-442b-860c-e79b8a701dc6/"
-    },
-    {
-      "member": "Cleo Fields",
-      "memberSlug": "cleo-fields",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-06-26",
-      "filedDate": "2026-07-16",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034894.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded NVDA stock?",
-      "a": "37 members of Congress and 1 executive-branch filer have disclosed 196 NVDA trades since March 2024. The most active is Cleo Fields, with 50 trades, followed by Robert P. Bresnahan, Jr. and Daniel Meuser. Each trade on this page links to the official filing it came from."
+      "a": "37 members of Congress and 1 executive-branch filer have disclosed 200 NVDA trades since March 2024. The most active is Cleo Fields, with 50 trades, followed by Robert P. Bresnahan, Jr. and Daniel Meuser. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling NVDA?",
-      "a": "Of the 196 disclosed NVDA trades, 124 were buys and 72 were sells. By the midpoint of each filed amount bracket, the buying comes to about $11.3M and the selling to about $10.7M. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 200 disclosed NVDA trades, 127 were buys and 73 were sells. By the midpoint of each filed amount bracket, the buying comes to about $11.3M and the selling to about $10.7M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are NVDA trades disclosed?",
-      "a": "15% of the disclosed NVDA trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 9, 2026, and the newest filing arrived on Nov 25, 2026."
+      "a": "14% of the disclosed NVDA trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 30, 2026, and the newest filing arrived on Dec 8, 2026."
     }
   ]
 }

@@ -10,25 +10,32 @@
   "former": false,
   "knownAs": [],
   "summary": {
-    "trades": 27,
-    "distinctTickers": 16,
+    "trades": 32,
+    "distinctTickers": 17,
     "firstTx": "2025-04-10",
-    "lastTx": "2026-10-15",
-    "lastFiling": "2026-11-06",
+    "lastTx": "2026-11-20",
+    "lastFiling": "2026-12-08",
     "pctLate": 0,
     "worstLate": 0
   },
   "topTickers": [
     {
+      "ticker": "MSFT",
+      "count": 4,
+      "asset": "Microsoft Corporation - Common Stock",
+      "slug": "msft",
+      "hasPage": true
+    },
+    {
       "ticker": "MU",
-      "count": 3,
+      "count": 4,
       "asset": "Micron Technology, Inc. - Common Stock",
       "slug": "mu",
       "hasPage": true
     },
     {
       "ticker": "NVDA",
-      "count": 3,
+      "count": 4,
       "asset": "NVIDIA Corporation - Common Stock",
       "slug": "nvda",
       "hasPage": true
@@ -41,10 +48,10 @@
       "hasPage": true
     },
     {
-      "ticker": "MSFT",
-      "count": 3,
-      "asset": "Microsoft Corporation - Common Stock",
-      "slug": "msft",
+      "ticker": "AVGO",
+      "count": 2,
+      "asset": "Broadcom Inc. - Common Stock",
+      "slug": "avgo",
       "hasPage": true
     },
     {
@@ -53,16 +60,69 @@
       "asset": "Apple Inc. - Common Stock",
       "slug": "aapl",
       "hasPage": true
-    },
-    {
-      "ticker": "META",
-      "count": 2,
-      "asset": "Meta Platforms, Inc. - Class A Common Stock",
-      "slug": "meta",
-      "hasPage": true
     }
   ],
   "trades": [
+    {
+      "ticker": "AMZN",
+      "asset": "Amazon.com, Inc. - Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-08",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+      "bond": false,
+      "tickerSlug": "amzn"
+    },
+    {
+      "ticker": "MSFT",
+      "asset": "Microsoft Corporation - Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-08",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+      "bond": false,
+      "tickerSlug": "msft"
+    },
+    {
+      "ticker": "AVGO",
+      "asset": "Broadcom Inc. - Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-08",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+      "bond": false,
+      "tickerSlug": "avgo"
+    },
+    {
+      "ticker": "MU",
+      "asset": "Micron Technology, Inc. - Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-08",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+      "bond": false,
+      "tickerSlug": "mu"
+    },
+    {
+      "ticker": "NVDA",
+      "asset": "NVIDIA Corporation - Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-08",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+      "bond": false,
+      "tickerSlug": "nvda"
+    },
     {
       "ticker": "WDC",
       "asset": "Western Digital Corporation - Common Stock",
@@ -387,7 +447,7 @@
       "tickerSlug": "unh"
     }
   ],
-  "tradesShown": 27,
+  "tradesShown": 32,
   "holdings": {
     "available": false,
     "filingDate": null,
@@ -405,14 +465,14 @@
   "performance": {
     "available": true,
     "benchLabel": "S&P 500",
-    "asofDate": "2026-12-08",
+    "asofDate": "2026-12-09",
     "kpis": {
-      "medianPct": -36.5,
+      "medianPct": -29.4,
       "medianBenchPct": 3.5,
-      "beat": 4,
-      "beatOf": 16,
-      "priced": 16,
-      "pricedOf": 16
+      "beat": 3,
+      "beatOf": 20,
+      "priced": 20,
+      "pricedOf": 20
     },
     "series": {
       "dates": [
@@ -503,7 +563,7 @@
         "2026-11-19",
         "2026-11-26",
         "2026-12-03",
-        "2026-12-08"
+        "2026-12-09"
       ],
       "member": [
         100.0,
@@ -589,11 +649,11 @@
         91.2,
         91.1,
         81.1,
-        83.4,
-        76.5,
-        75.0,
-        78.2,
-        75.2
+        85.3,
+        78.1,
+        77.9,
+        82.1,
+        79.8
       ],
       "bench": [
         100.0,
@@ -679,101 +739,101 @@
         111.0,
         111.7,
         106.5,
-        110.0,
-        104.0,
-        104.1,
-        107.4,
-        105.2
+        108.9,
+        102.9,
+        103.1,
+        106.4,
+        104.3
       ],
-      "buys": 16
+      "buys": 20
     },
     "rows": [
       {
+        "ticker": "MSFT",
+        "txDate": "2026-11-20",
+        "pct": -5.5,
+        "benchPct": 5.1,
+        "excess": -10.6
+      },
+      {
+        "ticker": "AMZN",
+        "txDate": "2026-11-20",
+        "pct": 4.3,
+        "benchPct": 5.1,
+        "excess": -0.8
+      },
+      {
+        "ticker": "MU",
+        "txDate": "2026-11-12",
+        "pct": -7.4,
+        "benchPct": -4.3,
+        "excess": -3.1
+      },
+      {
+        "ticker": "AVGO",
+        "txDate": "2026-11-12",
+        "pct": -13.2,
+        "benchPct": -4.3,
+        "excess": -8.9
+      },
+      {
         "ticker": "MU",
         "txDate": "2026-10-01",
-        "pct": -39.4,
-        "benchPct": -5.2,
-        "excess": -34.2
+        "pct": -32.7,
+        "benchPct": -5.1,
+        "excess": -27.6
       },
       {
         "ticker": "MU",
         "txDate": "2026-09-25",
-        "pct": -38.5,
-        "benchPct": -6.1,
-        "excess": -32.4
+        "pct": -31.7,
+        "benchPct": -6.0,
+        "excess": -25.7
       },
       {
         "ticker": "MU",
         "txDate": "2026-09-24",
-        "pct": -38.4,
-        "benchPct": -5.6,
-        "excess": -32.8
+        "pct": -31.6,
+        "benchPct": -5.5,
+        "excess": -26.1
       },
       {
         "ticker": "NVDA",
         "txDate": "2026-08-18",
-        "pct": -40.9,
+        "pct": -39.6,
         "benchPct": -5.6,
-        "excess": -35.3
+        "excess": -34.0
       },
       {
         "ticker": "AMAT",
         "txDate": "2026-07-15",
-        "pct": -45.4,
+        "pct": -43.7,
         "benchPct": -4.0,
-        "excess": -41.4
+        "excess": -39.7
       },
       {
         "ticker": "SPCX",
         "txDate": "2026-06-15",
-        "pct": -29.8,
+        "pct": -28.3,
         "benchPct": -4.0,
-        "excess": -25.8
+        "excess": -24.3
       },
       {
         "ticker": "META",
         "txDate": "2026-06-04",
-        "pct": 5.3,
+        "pct": 3.8,
         "benchPct": -4.3,
-        "excess": 9.6
+        "excess": 8.1
       },
       {
         "ticker": "NVDA",
         "txDate": "2026-04-15",
-        "pct": -34.7,
+        "pct": -33.2,
         "benchPct": 3.5,
-        "excess": -38.2
-      },
-      {
-        "ticker": "MSFT",
-        "txDate": "2026-04-15",
-        "pct": 16.0,
-        "benchPct": 3.5,
-        "excess": 12.5
-      },
-      {
-        "ticker": "AAPL",
-        "txDate": "2026-04-15",
-        "pct": 32.9,
-        "benchPct": 3.5,
-        "excess": 29.4
-      },
-      {
-        "ticker": "NVDA",
-        "txDate": "2026-01-30",
-        "pct": -32.1,
-        "benchPct": 4.7,
-        "excess": -36.8
-      },
-      {
-        "ticker": "MSFT",
-        "txDate": "2026-01-21",
-        "pct": 7.4,
-        "benchPct": 5.7,
-        "excess": 1.7
+        "excess": -36.7
       }
     ],
-    "rowsOf": 16
+    "rowsOf": 20
   },
   "committees": {
     "reason": "assigned",
@@ -817,18 +877,18 @@
       }
     ],
     "coverage": {
-      "classified": 15,
-      "total": 16
+      "classified": 16,
+      "total": 17
     }
   },
   "faq": [
     {
       "q": "What stocks does John J. McGuire III trade?",
-      "a": "John J. McGuire III has disclosed 27 trades across 16 tickers since April 2025. The most traded are MU (3), NVDA (3) and BLK (3). Each trade on this page links to the official filing it came from."
+      "a": "John J. McGuire III has disclosed 32 trades across 17 tickers since April 2025. The most traded are MSFT (4), MU (4) and NVDA (4). Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Does John J. McGuire III disclose trades on time?",
-      "a": "Yes. None of John J. McGuire III's 27 disclosed trades was filed late: each arrived within the STOCK Act's 45-day legal maximum. The newest filing arrived on Nov 6, 2026."
+      "a": "Yes. None of John J. McGuire III's 32 disclosed trades was filed late: each arrived within the STOCK Act's 45-day legal maximum. The newest filing arrived on Dec 8, 2026."
     }
   ]
 }

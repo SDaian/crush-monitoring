@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-08",
-    "price": 259.43,
-    "chg1d": 1.63,
-    "chg1w": -1.16,
-    "chg1m": 0.05,
-    "rsi14": 51.8,
-    "sma50": 256.18,
-    "sma200": 247.97,
-    "ema8": 257.43,
-    "ema21": 257.33,
+    "asOf": "2026-12-09",
+    "price": 257.55,
+    "chg1d": -0.72,
+    "chg1w": -1.87,
+    "chg1m": -3.51,
+    "rsi14": 50.3,
+    "sma50": 256.39,
+    "sma200": 248.21,
+    "ema8": 257.46,
+    "ema21": 257.35,
     "emaGap": 0.04,
-    "vsSma50": 1.3,
-    "vsSma200": 4.6,
-    "relVol": 0.71,
+    "vsSma50": 0.5,
+    "vsSma200": 3.8,
+    "relVol": 0.67,
     "vol1y": 34.3,
     "high52w": 284.02,
     "low52w": 198.79,
-    "rangePos": 71.0,
+    "rangePos": 69.0,
     "series": [
       {
         "d": "2025-12-19",
@@ -236,24 +236,17 @@
         "c": 254.52
       },
       {
-        "d": "2026-12-08",
-        "c": 259.43
+        "d": "2026-12-09",
+        "c": 257.55
       }
     ],
-    "signals": [
-      {
-        "type": "reclaim_sma50",
-        "asof": "2026-12-08",
-        "label": "Reclaimed the 50-day average",
-        "dir": "bull"
-      }
-    ],
+    "signals": [],
     "score": {
-      "label": "Strong Buy",
-      "buys": 5,
-      "sells": 1,
+      "label": "Buy",
+      "buys": 4,
+      "sells": 2,
       "holds": 1,
-      "ratio": 0.571
+      "ratio": 0.286
     },
     "votes": {
       "ema_cross": {
@@ -277,7 +270,7 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       },
       "chg_1w": {
@@ -287,18 +280,18 @@
     }
   },
   "summary": {
-    "trades": 126,
-    "members": 36,
-    "congress": 35,
+    "trades": 129,
+    "members": 38,
+    "congress": 37,
     "executive": 1,
-    "whoLabel": "35 members of Congress and 1 executive-branch filer",
-    "buys": 87,
+    "whoLabel": "37 members of Congress and 1 executive-branch filer",
+    "buys": 90,
     "sells": 39,
     "other": 0,
     "firstTx": "2024-10-23",
-    "lastTx": "2026-11-06",
-    "lastFiling": "2026-12-01",
-    "estBuyLabel": "$4.2M",
+    "lastTx": "2026-11-20",
+    "lastFiling": "2026-12-08",
+    "estBuyLabel": "$4.3M",
     "estSellLabel": "$4.2M",
     "pctLate": 18
   },
@@ -416,6 +409,18 @@
   ],
   "trades": [
     {
+      "member": "John J. McGuire III",
+      "memberSlug": "john-j-mcguire-iii",
+      "hasPage": true,
+      "party": "R",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-08",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
+    },
+    {
       "member": "William R. Keating",
       "memberSlug": "william-r-keating",
       "hasPage": false,
@@ -426,6 +431,30 @@
       "filedDate": "2026-12-01",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
+    {
+      "member": "Maria Elvira Salazar",
+      "memberSlug": "maria-elvira-salazar",
+      "hasPage": false,
+      "party": "R",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-05",
+      "filedDate": "2026-12-08",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "member": "Maria Elvira Salazar",
+      "memberSlug": "maria-elvira-salazar",
+      "hasPage": false,
+      "party": "R",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-05",
+      "filedDate": "2026-12-08",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
     },
     {
       "member": "Pete Sessions",
@@ -678,57 +707,21 @@
       "filedDate": "2026-03-06",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034138.pdf"
-    },
-    {
-      "member": "Jonathan L. Jackson",
-      "memberSlug": "jonathan-l-jackson",
-      "hasPage": false,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-02-11",
-      "filedDate": "2026-03-12",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034113.pdf"
-    },
-    {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-02-10",
-      "filedDate": "2026-03-09",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034144.pdf"
-    },
-    {
-      "member": "David J. Taylor",
-      "memberSlug": "david-j-taylor",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-02-09",
-      "filedDate": "2026-02-20",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034036.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded AMZN stock?",
-      "a": "35 members of Congress and 1 executive-branch filer have disclosed 126 AMZN trades since October 2024. The most active is Cleo Fields, with 16 trades, followed by Gilbert Ray Cisneros, Jr. and Marjorie Taylor Greene. Each trade on this page links to the official filing it came from."
+      "a": "37 members of Congress and 1 executive-branch filer have disclosed 129 AMZN trades since October 2024. The most active is Cleo Fields, with 16 trades, followed by Gilbert Ray Cisneros, Jr. and Marjorie Taylor Greene. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling AMZN?",
-      "a": "Of the 126 disclosed AMZN trades, 87 were buys and 39 were sells. By the midpoint of each filed amount bracket, the buying comes to about $4.2M and the selling to about $4.2M. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 129 disclosed AMZN trades, 90 were buys and 39 were sells. By the midpoint of each filed amount bracket, the buying comes to about $4.3M and the selling to about $4.2M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are AMZN trades disclosed?",
-      "a": "18% of the disclosed AMZN trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
+      "a": "18% of the disclosed AMZN trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 8, 2026."
     }
   ]
 }
