@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-09",
-    "price": 40.8,
-    "chg1d": 6.95,
-    "chg1w": 7.34,
-    "chg1m": 14.16,
-    "rsi14": 73.9,
-    "sma50": 33.67,
-    "sma200": 33.76,
-    "ema8": 38.63,
-    "ema21": 37.07,
-    "emaGap": 4.22,
-    "vsSma50": 21.2,
-    "vsSma200": 20.9,
-    "relVol": 1.55,
-    "vol1y": 40.4,
+    "asOf": "2026-12-10",
+    "price": 39.4,
+    "chg1d": -3.43,
+    "chg1w": 2.07,
+    "chg1m": 9.69,
+    "rsi14": 63.9,
+    "sma50": 33.82,
+    "sma200": 33.77,
+    "ema8": 38.8,
+    "ema21": 37.28,
+    "emaGap": 4.08,
+    "vsSma50": 16.5,
+    "vsSma200": 16.7,
+    "relVol": 1.06,
+    "vol1y": 40.5,
     "high52w": 40.87,
     "low52w": 27.52,
-    "rangePos": 99.0,
+    "rangePos": 89.0,
     "series": [
       {
         "d": "2025-12-19",
@@ -236,24 +236,24 @@
         "c": 38.65
       },
       {
-        "d": "2026-12-09",
-        "c": 40.8
+        "d": "2026-12-10",
+        "c": 39.4
       }
     ],
     "signals": [
       {
-        "type": "rsi_overbought",
-        "asof": "2026-12-09",
-        "label": "RSI crossed above 70 (overbought)",
-        "dir": "neutral"
+        "type": "golden_cross",
+        "asof": "2026-12-10",
+        "label": "Golden cross (50-day above 200-day)",
+        "dir": "bull"
       }
     ],
     "score": {
-      "label": "Buy",
-      "buys": 5,
-      "sells": 2,
-      "holds": 0,
-      "ratio": 0.429
+      "label": "Strong Buy",
+      "buys": 6,
+      "sells": 0,
+      "holds": 1,
+      "ratio": 0.857
     },
     "votes": {
       "ema_cross": {
@@ -269,11 +269,11 @@
         "muted": false
       },
       "sma50_vs_200": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "rsi": {
-        "vote": -1,
+        "vote": 0,
         "muted": false
       },
       "chg_1m": {
