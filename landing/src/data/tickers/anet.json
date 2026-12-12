@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-10",
-    "price": 188.07,
-    "chg1d": -3.55,
-    "chg1w": -6.5,
-    "chg1m": 1.65,
-    "rsi14": 50.2,
-    "sma50": 188.26,
-    "sma200": 171.81,
-    "ema8": 191.21,
-    "ema21": 188.1,
-    "emaGap": 1.65,
-    "vsSma50": -0.1,
-    "vsSma200": 9.5,
-    "relVol": 0.81,
+    "asOf": "2026-12-11",
+    "price": 189.56,
+    "chg1d": 0.79,
+    "chg1w": -3.31,
+    "chg1m": -3.62,
+    "rsi14": 51.1,
+    "sma50": 187.97,
+    "sma200": 172.1,
+    "ema8": 190.85,
+    "ema21": 188.24,
+    "emaGap": 1.39,
+    "vsSma50": 0.8,
+    "vsSma200": 10.1,
+    "relVol": 0.7,
     "vol1y": 60.1,
     "high52w": 216.74,
     "low52w": 116.13,
-    "rangePos": 72.0,
+    "rangePos": 73.0,
     "series": [
       {
         "d": "2025-12-19",
@@ -236,16 +236,16 @@
         "c": 196.05
       },
       {
-        "d": "2026-12-10",
-        "c": 188.07
+        "d": "2026-12-11",
+        "c": 189.56
       }
     ],
     "signals": [
       {
-        "type": "lose_sma50",
-        "asof": "2026-12-10",
-        "label": "Lost the 50-day average",
-        "dir": "bear"
+        "type": "reclaim_sma50",
+        "asof": "2026-12-11",
+        "label": "Reclaimed the 50-day average",
+        "dir": "bull"
       }
     ],
     "score": {
@@ -261,7 +261,7 @@
         "muted": false
       },
       "vs_sma50": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "vs_sma200": {
@@ -277,7 +277,7 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       },
       "chg_1w": {

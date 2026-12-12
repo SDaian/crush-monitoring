@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-10",
-    "price": 303.18,
-    "chg1d": -3.04,
-    "chg1w": -5.52,
-    "chg1m": -11.37,
-    "rsi14": 30.2,
-    "sma50": 330.59,
-    "sma200": 325.77,
-    "ema8": 313.89,
-    "ema21": 321.16,
-    "emaGap": -2.27,
-    "vsSma50": -8.3,
-    "vsSma200": -6.9,
-    "relVol": 1.27,
-    "vol1y": 22.7,
+    "asOf": "2026-12-11",
+    "price": 302.9,
+    "chg1d": -0.09,
+    "chg1w": -4.7,
+    "chg1m": -11.79,
+    "rsi14": 30.0,
+    "sma50": 329.98,
+    "sma200": 325.75,
+    "ema8": 311.45,
+    "ema21": 319.5,
+    "emaGap": -2.52,
+    "vsSma50": -8.2,
+    "vsSma200": -7.0,
+    "relVol": 1.09,
+    "vol1y": 22.5,
     "high52w": 365.18,
     "low52w": 282.84,
-    "rangePos": 25.0,
+    "rangePos": 24.0,
     "series": [
       {
         "d": "2025-12-19",
@@ -236,8 +236,8 @@
         "c": 317.85
       },
       {
-        "d": "2026-12-10",
-        "c": 303.18
+        "d": "2026-12-11",
+        "c": 302.9
       }
     ],
     "signals": [],
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 70,
+    "trades": 72,
     "members": 30,
     "congress": 29,
     "executive": 1,
     "whoLabel": "29 members of Congress and 1 executive-branch filer",
-    "buys": 31,
+    "buys": 33,
     "sells": 39,
     "other": 0,
     "firstTx": "2024-08-07",
-    "lastTx": "2026-11-06",
-    "lastFiling": "2026-12-01",
-    "estBuyLabel": "$340K",
+    "lastTx": "2026-12-09",
+    "lastFiling": "2026-12-10",
+    "estBuyLabel": "$356K",
     "estSellLabel": "$767K",
-    "pctLate": 27
+    "pctLate": 26
   },
   "topMembers": [
+    {
+      "name": "David J. Taylor",
+      "slug": "david-j-taylor",
+      "party": "R",
+      "chamber": "House",
+      "trades": 8,
+      "buys": 6,
+      "sells": 2,
+      "estLabel": "$64K",
+      "hasPage": false
+    },
     {
       "name": "Lisa C. McClain",
       "slug": "lisa-c-mcclain",
@@ -317,17 +328,6 @@
       "sells": 0,
       "estLabel": "$56K",
       "hasPage": true
-    },
-    {
-      "name": "David J. Taylor",
-      "slug": "david-j-taylor",
-      "party": "R",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 4,
-      "sells": 2,
-      "estLabel": "$48K",
-      "hasPage": false
     },
     {
       "name": "Val T. Hoyle",
@@ -408,6 +408,30 @@
     }
   ],
   "trades": [
+    {
+      "member": "David J. Taylor",
+      "memberSlug": "david-j-taylor",
+      "hasPage": false,
+      "party": "R",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-12-09",
+      "filedDate": "2026-12-10",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf"
+    },
+    {
+      "member": "David J. Taylor",
+      "memberSlug": "david-j-taylor",
+      "hasPage": false,
+      "party": "R",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-12-09",
+      "filedDate": "2026-12-10",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf"
+    },
     {
       "member": "William R. Keating",
       "memberSlug": "william-r-keating",
@@ -683,45 +707,21 @@
       "filedDate": "2025-11-21",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-10-30",
-      "filedDate": "2025-11-21",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-10-30",
-      "filedDate": "2025-11-21",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded JPM stock?",
-      "a": "29 members of Congress and 1 executive-branch filer have disclosed 70 JPM trades since August 2024. The most active is Lisa C. McClain, with 7 trades, followed by Marjorie Taylor Greene and David J. Taylor. Each trade on this page links to the official filing it came from."
+      "a": "29 members of Congress and 1 executive-branch filer have disclosed 72 JPM trades since August 2024. The most active is David J. Taylor, with 8 trades, followed by Lisa C. McClain and Marjorie Taylor Greene. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling JPM?",
-      "a": "Of the 70 disclosed JPM trades, 31 were buys and 39 were sells. By the midpoint of each filed amount bracket, the buying comes to about $340K and the selling to about $767K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 72 disclosed JPM trades, 33 were buys and 39 were sells. By the midpoint of each filed amount bracket, the buying comes to about $356K and the selling to about $767K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are JPM trades disclosed?",
-      "a": "27% of the disclosed JPM trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
+      "a": "26% of the disclosed JPM trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 9, 2026, and the newest filing arrived on Dec 10, 2026."
     }
   ]
 }

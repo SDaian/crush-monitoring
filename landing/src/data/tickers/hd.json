@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-10",
-    "price": 345.15,
-    "chg1d": -1.56,
-    "chg1w": -2.74,
-    "chg1m": -1.67,
-    "rsi14": 49.7,
-    "sma50": 329.55,
-    "sma200": 329.71,
-    "ema8": 350.74,
-    "ema21": 348.05,
-    "emaGap": 0.77,
-    "vsSma50": 4.7,
-    "vsSma200": 4.7,
-    "relVol": 0.76,
+    "asOf": "2026-12-11",
+    "price": 346.02,
+    "chg1d": 0.25,
+    "chg1w": -3.02,
+    "chg1m": -1.51,
+    "rsi14": 50.5,
+    "sma50": 330.83,
+    "sma200": 329.56,
+    "ema8": 349.69,
+    "ema21": 347.86,
+    "emaGap": 0.53,
+    "vsSma50": 4.6,
+    "vsSma200": 5.0,
+    "relVol": 0.8,
     "vol1y": 26.9,
     "high52w": 391.05,
     "low52w": 281.15,
-    "rangePos": 58.0,
+    "rangePos": 59.0,
     "series": [
       {
         "d": "2025-12-19",
@@ -236,17 +236,24 @@
         "c": 356.79
       },
       {
-        "d": "2026-12-10",
-        "c": 345.15
+        "d": "2026-12-11",
+        "c": 346.02
       }
     ],
-    "signals": [],
+    "signals": [
+      {
+        "type": "golden_cross",
+        "asof": "2026-12-11",
+        "label": "Golden cross (50-day above 200-day)",
+        "dir": "bull"
+      }
+    ],
     "score": {
-      "label": "Hold",
-      "buys": 3,
-      "sells": 3,
+      "label": "Buy",
+      "buys": 4,
+      "sells": 2,
       "holds": 1,
-      "ratio": 0.0
+      "ratio": 0.286
     },
     "votes": {
       "ema_cross": {
@@ -262,7 +269,7 @@
         "muted": false
       },
       "sma50_vs_200": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "rsi": {
