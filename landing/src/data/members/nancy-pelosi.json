@@ -10,11 +10,11 @@
   "former": false,
   "knownAs": [],
   "summary": {
-    "trades": 40,
+    "trades": 41,
     "distinctTickers": 15,
     "firstTx": "2024-12-20",
-    "lastTx": "2026-10-07",
-    "lastFiling": "2026-11-06",
+    "lastTx": "2026-11-16",
+    "lastFiling": "2026-12-11",
     "pctLate": 0,
     "worstLate": 0
   },
@@ -63,6 +63,17 @@
     }
   ],
   "trades": [
+    {
+      "ticker": "—",
+      "asset": "1635 Chestnut Street",
+      "side": "BUY",
+      "amountBucket": "$1M – $5M",
+      "txDate": "2026-11-16",
+      "filedDate": "2026-12-11",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf",
+      "bond": false
+    },
     {
       "ticker": "WBD",
       "asset": "Warner Bros. Discovery, Inc. - Series A Common Stock",
@@ -537,13 +548,13 @@
       "tickerSlug": "panw"
     }
   ],
-  "tradesShown": 40,
+  "tradesShown": 41,
   "holdings": {
     "available": true,
     "filingDate": "2026-05-15",
     "reportYear": 2025,
     "snapDate": "2025-12-31",
-    "filingsSince": 5,
+    "filingsSince": 6,
     "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075701.pdf",
     "totalLabel": "$153.6M",
     "positions": 26,
@@ -885,10 +896,10 @@
   "performance": {
     "available": true,
     "benchLabel": "S&P 500",
-    "asofDate": "2026-12-11",
+    "asofDate": "2026-12-14",
     "kpis": {
-      "medianPct": -5.3,
-      "medianBenchPct": 2.0,
+      "medianPct": -8.2,
+      "medianBenchPct": 0.8,
       "beat": 3,
       "beatOf": 7,
       "priced": 7,
@@ -999,7 +1010,8 @@
         "2026-11-20",
         "2026-11-27",
         "2026-12-04",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
       "member": [
         100.0,
@@ -1105,7 +1117,8 @@
         100.8,
         109.4,
         115.8,
-        112.2
+        112.2,
+        110.1
       ],
       "bench": [
         100.0,
@@ -1211,7 +1224,8 @@
         106.0,
         111.9,
         111.9,
-        108.4
+        108.4,
+        107.2
       ],
       "buys": 7
     },
@@ -1219,51 +1233,51 @@
       {
         "ticker": "INTC",
         "txDate": "2026-07-24",
-        "pct": -40.8,
-        "benchPct": -4.6,
-        "excess": -36.2
+        "pct": -43.8,
+        "benchPct": -5.6,
+        "excess": -38.2
       },
       {
         "ticker": "AMZN",
         "txDate": "2026-01-16",
-        "pct": 5.5,
-        "benchPct": 2.0,
-        "excess": 3.5
+        "pct": 5.9,
+        "benchPct": 0.8,
+        "excess": 5.1
       },
       {
         "ticker": "NVDA",
         "txDate": "2026-01-16",
-        "pct": -31.5,
-        "benchPct": 2.0,
-        "excess": -33.5
+        "pct": -33.6,
+        "benchPct": 0.8,
+        "excess": -34.4
       },
       {
         "ticker": "GOOGL",
         "txDate": "2026-01-16",
-        "pct": -18.5,
-        "benchPct": 2.0,
-        "excess": -20.5
+        "pct": -19.2,
+        "benchPct": 0.8,
+        "excess": -20.0
       },
       {
         "ticker": "AVGO",
         "txDate": "2025-06-20",
-        "pct": 40.3,
-        "benchPct": 18.7,
-        "excess": 21.6
+        "pct": 39.3,
+        "benchPct": 17.4,
+        "excess": 21.9
       },
       {
         "ticker": "PANW",
         "txDate": "2024-12-20",
-        "pct": 135.5,
-        "benchPct": 19.3,
-        "excess": 116.2
+        "pct": 130.3,
+        "benchPct": 18.0,
+        "excess": 112.3
       },
       {
         "ticker": "NVDA",
         "txDate": "2024-12-20",
-        "pct": -5.3,
-        "benchPct": 19.3,
-        "excess": -24.6
+        "pct": -8.2,
+        "benchPct": 18.0,
+        "excess": -26.2
       }
     ],
     "rowsOf": 7
@@ -1272,11 +1286,11 @@
   "faq": [
     {
       "q": "What stocks does Nancy Pelosi trade?",
-      "a": "Nancy Pelosi has disclosed 40 trades across 15 tickers since December 2024. The most traded are NVDA (6), AAPL (5) and BE (4). Each trade on this page links to the official filing it came from."
+      "a": "Nancy Pelosi has disclosed 41 trades across 15 tickers since December 2024. The most traded are NVDA (6), AAPL (5) and BE (4). Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Does Nancy Pelosi disclose trades on time?",
-      "a": "Yes. None of Nancy Pelosi's 40 disclosed trades was filed late: each arrived within the STOCK Act's 45-day legal maximum. The newest filing arrived on Nov 6, 2026."
+      "a": "Yes. None of Nancy Pelosi's 41 disclosed trades was filed late: each arrived within the STOCK Act's 45-day legal maximum. The newest filing arrived on Dec 11, 2026."
     },
     {
       "q": "What stocks does Nancy Pelosi own?",
