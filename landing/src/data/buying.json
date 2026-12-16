@@ -1,10 +1,10 @@
 {
   "_comment": "Generated from real official disclosures by congress/landing_data.py (daily Action). Do not edit by hand. 'filedDaysLate' counts days past the STOCK Act's 45-day statutory maximum; 0 = on time.",
   "windowDays": 45,
-  "from": "2026-10-27",
-  "to": "2026-12-11",
+  "from": "2026-10-31",
+  "to": "2026-12-15",
   "members": 17,
-  "buys": 178,
+  "buys": 175,
   "options": 0,
   "companies": 102,
   "rows": [
@@ -117,28 +117,6 @@
       "lastFiling": "2026-12-08"
     },
     {
-      "ticker": "PLD",
-      "tickerLabel": "PLD",
-      "slug": null,
-      "company": "Prologis, Inc.",
-      "members": 2,
-      "buyers": [
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        },
-        {
-          "name": "David J. Taylor",
-          "slug": null
-        }
-      ],
-      "buys": 8,
-      "options": 0,
-      "estLabel": "$138K",
-      "est": 137504,
-      "lastFiling": "2026-11-23"
-    },
-    {
       "ticker": "MU",
       "tickerLabel": "MU",
       "slug": "mu",
@@ -159,28 +137,6 @@
       "estLabel": "$40K",
       "est": 40002,
       "lastFiling": "2026-12-08"
-    },
-    {
-      "ticker": "T",
-      "tickerLabel": "T",
-      "slug": "t",
-      "company": "AT&T Inc.",
-      "members": 2,
-      "buyers": [
-        {
-          "name": "David J. Taylor",
-          "slug": null
-        },
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        }
-      ],
-      "buys": 4,
-      "options": 0,
-      "estLabel": "$32K",
-      "est": 32002,
-      "lastFiling": "2026-11-23"
     },
     {
       "ticker": "AAPL",
@@ -293,6 +249,50 @@
       "lastFiling": "2026-12-08"
     },
     {
+      "ticker": "T",
+      "tickerLabel": "T",
+      "slug": "t",
+      "company": "AT&T Inc.",
+      "members": 2,
+      "buyers": [
+        {
+          "name": "David J. Taylor",
+          "slug": null
+        },
+        {
+          "name": "Harriet M. Hageman",
+          "slug": null
+        }
+      ],
+      "buys": 3,
+      "options": 0,
+      "estLabel": "$24K",
+      "est": 24002,
+      "lastFiling": "2026-11-23"
+    },
+    {
+      "ticker": "WFC",
+      "tickerLabel": "WFC",
+      "slug": "wfc",
+      "company": "Wells Fargo & Company",
+      "members": 2,
+      "buyers": [
+        {
+          "name": "Gilbert Ray Cisneros, Jr.",
+          "slug": "gilbert-ray-cisneros-jr"
+        },
+        {
+          "name": "Mitch McConnell",
+          "slug": null
+        }
+      ],
+      "buys": 2,
+      "options": 0,
+      "estLabel": "$41K",
+      "est": 40501,
+      "lastFiling": "2026-12-15"
+    },
+    {
       "ticker": "LLY",
       "tickerLabel": "LLY",
       "slug": "lly",
@@ -359,25 +359,21 @@
       "lastFiling": "2026-11-23"
     },
     {
-      "ticker": "TXN",
-      "tickerLabel": "TXN",
-      "slug": "txn",
-      "company": "Texas Instruments Incorporated - Common Stock $200?",
-      "members": 2,
+      "ticker": "PLD",
+      "tickerLabel": "PLD",
+      "slug": null,
+      "company": "Prologis, Inc.",
+      "members": 1,
       "buyers": [
         {
           "name": "Harriet M. Hageman",
           "slug": null
-        },
-        {
-          "name": "Thomas H. Kean, Jr.",
-          "slug": null
         }
       ],
-      "buys": 2,
+      "buys": 6,
       "options": 0,
-      "estLabel": "$16K",
-      "est": 16001,
+      "estLabel": "$122K",
+      "est": 121503,
       "lastFiling": "2026-11-23"
     },
     {
@@ -455,23 +451,22 @@
   ],
   "largest": {
     "ticker": "PLD",
-    "estLabel": "$138K",
-    "buys": 8,
+    "estLabel": "$122K",
+    "buys": 6,
     "options": 0,
     "company": "Prologis, Inc.",
     "buyers": [
-      "David J. Taylor",
       "Harriet M. Hageman"
     ]
   },
   "faq": [
     {
       "q": "What stocks is Congress buying?",
-      "a": "In filings from the last 45 days, to Dec 11, 2026, 17 members of Congress disclosed 178 purchases across 102 companies. The stocks bought by the most members were MSFT (4 members), NVDA (3 members) and PG (3 members). Filings arrive up to 45 days after the trade: this is recent disclosure, not live trading."
+      "a": "In filings from the last 45 days, to Dec 15, 2026, 17 members of Congress disclosed 175 purchases across 102 companies. The stocks bought by the most members were MSFT (4 members), NVDA (3 members) and PG (3 members). Filings arrive up to 45 days after the trade: this is recent disclosure, not live trading."
     },
     {
       "q": "What is the largest stock purchase Congress disclosed recently?",
-      "a": "By the midpoint of each filed amount bracket, the largest recent buying was in Prologis, Inc. (PLD): about $138K across 8 purchases, by David J. Taylor and Harriet M. Hageman. Filings disclose brackets, never exact amounts, so this is an estimate."
+      "a": "By the midpoint of each filed amount bracket, the largest recent buying was in Prologis, Inc. (PLD): about $122K across 6 purchases, by Harriet M. Hageman. Filings disclose brackets, never exact amounts, so this is an estimate."
     },
     {
       "q": "Does this include the President's trades?",

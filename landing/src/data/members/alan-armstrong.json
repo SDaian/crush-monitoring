@@ -10,11 +10,11 @@
   "former": true,
   "knownAs": [],
   "summary": {
-    "trades": 731,
+    "trades": 732,
     "distinctTickers": 345,
     "firstTx": "2026-03-24",
-    "lastTx": "2026-10-30",
-    "lastFiling": "2026-11-20",
+    "lastTx": "2026-11-25",
+    "lastFiling": "2026-12-15",
     "pctLate": 96,
     "worstLate": 74
   },
@@ -63,6 +63,17 @@
     }
   ],
   "trades": [
+    {
+      "ticker": "—",
+      "asset": "Florida State Transportation Revenue Bond Rate/Coupon: 5.0% Matures: 2035-07-01",
+      "side": "BUY",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-25",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/",
+      "bond": true
+    },
     {
       "ticker": "—",
       "asset": "Alabama Toll Rd Brdg & Tunl Auth Revenue Bond Rate/Coupon: 5.0% Matures: 2032-10-01",
@@ -8212,7 +8223,7 @@
       "bond": false
     }
   ],
-  "tradesShown": 731,
+  "tradesShown": 732,
   "holdings": {
     "available": true,
     "filingDate": "2026-07-21",
@@ -8471,10 +8482,10 @@
   "performance": {
     "available": true,
     "benchLabel": "S&P 500",
-    "asofDate": "2026-12-14",
+    "asofDate": "2026-12-15",
     "kpis": {
-      "medianPct": 7.0,
-      "medianBenchPct": 10.0,
+      "medianPct": 5.4,
+      "medianBenchPct": 8.6,
       "beat": 34,
       "beatOf": 71,
       "priced": 71,
@@ -8520,7 +8531,7 @@
         "2026-11-27",
         "2026-12-04",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-15"
       ],
       "member": [
         100.0,
@@ -8561,7 +8572,7 @@
         116.1,
         117.6,
         114.0,
-        112.5
+        111.4
       ],
       "bench": [
         100.0,
@@ -8602,7 +8613,7 @@
         114.9,
         114.8,
         111.2,
-        110.0
+        108.6
       ],
       "buys": 71
     },
@@ -8611,85 +8622,85 @@
         "ticker": "ASML",
         "txDate": "2026-03-31",
         "pct": -3.7,
-        "benchPct": 7.2,
-        "excess": -10.9
+        "benchPct": 5.9,
+        "excess": -9.6
       },
       {
         "ticker": "TSLA",
         "txDate": "2026-03-30",
-        "pct": 2.1,
-        "benchPct": 10.4,
-        "excess": -8.3
+        "pct": 3.1,
+        "benchPct": 9.0,
+        "excess": -5.9
       },
       {
         "ticker": "UBER",
         "txDate": "2026-03-30",
-        "pct": -13.8,
-        "benchPct": 10.4,
-        "excess": -24.2
+        "pct": -17.6,
+        "benchPct": 9.0,
+        "excess": -26.6
       },
       {
         "ticker": "GOOG",
         "txDate": "2026-03-30",
-        "pct": -3.7,
-        "benchPct": 10.4,
-        "excess": -14.1
+        "pct": -5.2,
+        "benchPct": 9.0,
+        "excess": -14.2
       },
       {
         "ticker": "AAPL",
         "txDate": "2026-03-30",
-        "pct": 34.9,
-        "benchPct": 10.4,
-        "excess": 24.5
+        "pct": 32.9,
+        "benchPct": 9.0,
+        "excess": 23.9
       },
       {
         "ticker": "ASML",
         "txDate": "2026-03-30",
         "pct": 1.4,
-        "benchPct": 10.4,
-        "excess": -9.0
+        "benchPct": 9.0,
+        "excess": -7.6
       },
       {
         "ticker": "GS",
         "txDate": "2026-03-30",
-        "pct": -3.6,
-        "benchPct": 10.4,
-        "excess": -14.0
+        "pct": -4.2,
+        "benchPct": 9.0,
+        "excess": -13.2
       },
       {
         "ticker": "JNJ",
         "txDate": "2026-03-30",
-        "pct": 7.0,
-        "benchPct": 10.4,
-        "excess": -3.4
+        "pct": 5.4,
+        "benchPct": 9.0,
+        "excess": -3.6
       },
       {
         "ticker": "MSFT",
         "txDate": "2026-03-30",
-        "pct": 19.3,
-        "benchPct": 10.4,
-        "excess": 8.9
+        "pct": 17.6,
+        "benchPct": 9.0,
+        "excess": 8.6
       },
       {
         "ticker": "NVO",
         "txDate": "2026-03-30",
-        "pct": 12.0,
-        "benchPct": 10.4,
-        "excess": 1.6
+        "pct": 13.0,
+        "benchPct": 9.0,
+        "excess": 4.0
       },
       {
         "ticker": "NVDA",
         "txDate": "2026-03-30",
-        "pct": -25.2,
-        "benchPct": 10.4,
-        "excess": -35.6
+        "pct": -27.8,
+        "benchPct": 9.0,
+        "excess": -36.8
       },
       {
         "ticker": "MMM",
         "txDate": "2026-03-27",
-        "pct": 26.9,
-        "benchPct": 10.0,
-        "excess": 16.9
+        "pct": 24.6,
+        "benchPct": 8.6,
+        "excess": 16.0
       }
     ],
     "rowsOf": 71
@@ -8698,11 +8709,11 @@
   "faq": [
     {
       "q": "What stocks does Alan Armstrong trade?",
-      "a": "Alan Armstrong, a former member of Congress, has disclosed 731 trades across 345 tickers since March 2026. The most traded are WMB (5), NVS (2) and SAN (2). Each trade on this page links to the official filing it came from."
+      "a": "Alan Armstrong, a former member of Congress, has disclosed 732 trades across 345 tickers since March 2026. The most traded are WMB (5), NVS (2) and SAN (2). Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Does Alan Armstrong disclose trades on time?",
-      "a": "Not always. 96% of Alan Armstrong's disclosed trades were filed late, past the STOCK Act's 45-day legal maximum. The worst was 74 days late. The newest filing arrived on Nov 20, 2026."
+      "a": "Not always. 96% of Alan Armstrong's disclosed trades were filed late, past the STOCK Act's 45-day legal maximum. The worst was 74 days late. The newest filing arrived on Dec 15, 2026."
     },
     {
       "q": "What stocks does Alan Armstrong own?",

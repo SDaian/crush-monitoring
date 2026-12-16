@@ -12,23 +12,23 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-14",
-    "price": 123.62,
-    "chg1d": -3.07,
-    "chg1w": -5.54,
-    "chg1m": -25.62,
-    "rsi14": 31.1,
-    "sma50": 182.63,
-    "sma200": 199.97,
-    "ema8": 132.26,
-    "ema21": 146.93,
-    "emaGap": -9.98,
-    "vsSma50": -32.3,
-    "vsSma200": -38.2,
-    "relVol": 0.63,
-    "vol1y": 51.6,
+    "asOf": "2026-12-15",
+    "price": 119.22,
+    "chg1d": -3.56,
+    "chg1w": -8.19,
+    "chg1m": -26.79,
+    "rsi14": 29.4,
+    "sma50": 180.24,
+    "sma200": 199.65,
+    "ema8": 129.36,
+    "ema21": 144.41,
+    "emaGap": -10.42,
+    "vsSma50": -33.9,
+    "vsSma200": -40.3,
+    "relVol": 0.89,
+    "vol1y": 51.7,
     "high52w": 239.24,
-    "low52w": 123.62,
+    "low52w": 119.22,
     "rangePos": 0.0,
     "series": [
       {
@@ -236,24 +236,30 @@
         "c": 127.53
       },
       {
-        "d": "2026-12-14",
-        "c": 123.62
+        "d": "2026-12-15",
+        "c": 119.22
       }
     ],
     "signals": [
       {
+        "type": "rsi_oversold",
+        "asof": "2026-12-15",
+        "label": "RSI crossed below 30 (oversold)",
+        "dir": "neutral"
+      },
+      {
         "type": "new_52w_low",
-        "asof": "2026-12-14",
+        "asof": "2026-12-15",
         "label": "New 52-week low",
         "dir": "bear"
       }
     ],
     "score": {
       "label": "Strong Sell",
-      "buys": 0,
+      "buys": 1,
       "sells": 6,
-      "holds": 1,
-      "ratio": -0.857
+      "holds": 0,
+      "ratio": -0.714
     },
     "votes": {
       "ema_cross": {
@@ -273,7 +279,7 @@
         "muted": false
       },
       "rsi": {
-        "vote": 0,
+        "vote": 1,
         "muted": false
       },
       "chg_1m": {
@@ -287,19 +293,19 @@
     }
   },
   "summary": {
-    "trades": 200,
-    "members": 38,
-    "congress": 37,
+    "trades": 201,
+    "members": 39,
+    "congress": 38,
     "executive": 1,
-    "whoLabel": "37 members of Congress and 1 executive-branch filer",
+    "whoLabel": "38 members of Congress and 1 executive-branch filer",
     "buys": 127,
-    "sells": 73,
+    "sells": 74,
     "other": 0,
     "firstTx": "2024-03-11",
     "lastTx": "2026-11-30",
-    "lastFiling": "2026-12-08",
+    "lastFiling": "2026-12-14",
     "estBuyLabel": "$11.3M",
-    "estSellLabel": "$10.7M",
+    "estSellLabel": "$10.8M",
     "pctLate": 14
   },
   "topMembers": [
@@ -498,6 +504,18 @@
       "filedDate": "2026-11-25",
       "daysLate": 0,
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
+    },
+    {
+      "member": "Jonathan L. Jackson",
+      "memberSlug": "jonathan-l-jackson",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-02",
+      "filedDate": "2026-12-14",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
     },
     {
       "member": "Michael A. Rulli",
@@ -702,33 +720,21 @@
       "filedDate": "2026-09-09",
       "daysLate": 0,
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/e5144197-e49c-4f74-bec4-19f1f3124668/"
-    },
-    {
-      "member": "Sam T. Liccardo",
-      "memberSlug": "sam-t-liccardo",
-      "hasPage": false,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2026-07-21",
-      "filedDate": "2026-07-27",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034736.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded NVDA stock?",
-      "a": "37 members of Congress and 1 executive-branch filer have disclosed 200 NVDA trades since March 2024. The most active is Cleo Fields, with 50 trades, followed by Robert P. Bresnahan, Jr. and Daniel Meuser. Each trade on this page links to the official filing it came from."
+      "a": "38 members of Congress and 1 executive-branch filer have disclosed 201 NVDA trades since March 2024. The most active is Cleo Fields, with 50 trades, followed by Robert P. Bresnahan, Jr. and Daniel Meuser. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling NVDA?",
-      "a": "Of the 200 disclosed NVDA trades, 127 were buys and 73 were sells. By the midpoint of each filed amount bracket, the buying comes to about $11.3M and the selling to about $10.7M. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 201 disclosed NVDA trades, 127 were buys and 74 were sells. By the midpoint of each filed amount bracket, the buying comes to about $11.3M and the selling to about $10.8M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are NVDA trades disclosed?",
-      "a": "14% of the disclosed NVDA trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 30, 2026, and the newest filing arrived on Dec 8, 2026."
+      "a": "14% of the disclosed NVDA trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 30, 2026, and the newest filing arrived on Dec 14, 2026."
     }
   ]
 }
