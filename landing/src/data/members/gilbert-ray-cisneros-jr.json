@@ -10,11 +10,11 @@
   "former": false,
   "knownAs": [],
   "summary": {
-    "trades": 1711,
-    "distinctTickers": 487,
+    "trades": 1791,
+    "distinctTickers": 497,
     "firstTx": "2025-01-07",
-    "lastTx": "2026-11-04",
-    "lastFiling": "2026-11-10",
+    "lastTx": "2026-12-01",
+    "lastFiling": "2026-12-15",
     "pctLate": 4,
     "worstLate": 113
   },
@@ -34,17 +34,17 @@
       "hasPage": true
     },
     {
+      "ticker": "APP",
+      "count": 17,
+      "asset": "Applovin Corporation - Class A Common Stock",
+      "slug": "app",
+      "hasPage": true
+    },
+    {
       "ticker": "GDDY",
       "count": 17,
       "asset": "GoDaddy Inc. Class A Common Stock $200?",
       "slug": "gddy",
-      "hasPage": true
-    },
-    {
-      "ticker": "APP",
-      "count": 16,
-      "asset": "Applovin Corporation - Class A Common Stock",
-      "slug": "app",
       "hasPage": true
     },
     {
@@ -64,6 +64,901 @@
   ],
   "trades": [
     {
+      "ticker": "BNS",
+      "asset": "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "BOOT",
+      "asset": "Boot Barn Holdings, Inc. Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "COMP",
+      "asset": "Compass, Inc. Class A Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "CYTK",
+      "asset": "Cytokinetics, Incorporated - Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "ETN",
+      "asset": "Eaton Corporation, PLC Ordinary Shares",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "etn"
+    },
+    {
+      "ticker": "SHAK",
+      "asset": "Shake Shack, Inc. Class A Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "DSGX",
+      "asset": "The Descartes Systems Group Inc. - Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "UFPI",
+      "asset": "UFP Industries, Inc. - Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "AZTA",
+      "asset": "Azenta, Inc. - Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "FINMF",
+      "asset": "LEONARDO SPA ORD",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-27",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "NVS",
+      "asset": "Novartis AG Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-23",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "PBT",
+      "asset": "PBT Land and Minerals, Inc. Class A Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-23",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "TDY",
+      "asset": "Teledyne Technologies Incorporated Common Stock",
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-23",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "UTZ",
+      "asset": "Utz Brands Inc Class A Common Stock",
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-23",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "ACN",
+      "asset": "Accenture plc Class A Ordinary Shares",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "acn"
+    },
+    {
+      "ticker": "BE",
+      "asset": "Bloom Energy Corporation Class A Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "be"
+    },
+    {
+      "ticker": "CF",
+      "asset": "CF Industries Holdings, Inc. Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "CSCO",
+      "asset": "Cisco Systems, Inc. - Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "csco"
+    },
+    {
+      "ticker": "COHR",
+      "asset": "Coherent Corp.",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "COIN",
+      "asset": "Coinbase Global, Inc. - Class A Common Stock $200?",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "CMCSA",
+      "asset": "Comcast Corporation - Class A Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "cmcsa"
+    },
+    {
+      "ticker": "CRWD",
+      "asset": "CrowdStrike Holdings, Inc. - Class A Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "DELL",
+      "asset": "Dell Technologies Inc. Class C Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "dell"
+    },
+    {
+      "ticker": "AMD",
+      "asset": "Advanced Micro Devices, Inc.",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "amd"
+    },
+    {
+      "ticker": "EIX",
+      "asset": "Edison International Common Stock $200?",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "FDS",
+      "asset": "FactSet Research Systems Inc. Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "FIS",
+      "asset": "Fidelity National Information Services, Inc. Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "fis"
+    },
+    {
+      "ticker": "FOXA",
+      "asset": "Fox Corporation - Class A Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "GIS",
+      "asset": "General Mills, Inc. Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "PODD",
+      "asset": "Insulet Corporation - Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "IBM",
+      "asset": "International Business Machines Corporation Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "ibm"
+    },
+    {
+      "ticker": "ARE",
+      "asset": "Alexandria Real Estate Equities, Inc. Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "IP",
+      "asset": "International Paper Company Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "KLAC",
+      "asset": "KLA Corporation - Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "klac"
+    },
+    {
+      "ticker": "LITE",
+      "asset": "Lumentum Holdings Inc. - Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "MRVL",
+      "asset": "Marvell Technology, Inc. - Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "MRNA",
+      "asset": "Moderna, Inc. - Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "MOS",
+      "asset": "Mosaic Company",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "NWS",
+      "asset": "News Corporation - Class B Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "NVDA",
+      "asset": "NVIDIA Corporation - Common Stock",
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "nvda"
+    },
+    {
+      "ticker": "NVDA",
+      "asset": "NVIDIA Corporation - Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "nvda"
+    },
+    {
+      "ticker": "OKTA",
+      "asset": "Okta, Inc. - Class A Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "PWR",
+      "asset": "Quanta Services, Inc. Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "pwr"
+    },
+    {
+      "ticker": "APP",
+      "asset": "Applovin Corporation - Class A Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "app"
+    },
+    {
+      "ticker": "HOOD",
+      "asset": "Robinhood Markets, Inc. - Class A Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "hood"
+    },
+    {
+      "ticker": "SKYD",
+      "asset": "Skydance Corporation Class B Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "TTWO",
+      "asset": "Take-Two Interactive Software, Inc. - Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "TSLA",
+      "asset": "Tesla, Inc. - Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "tsla"
+    },
+    {
+      "ticker": "VZ",
+      "asset": "Verizon Communications Inc. Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "vz"
+    },
+    {
+      "ticker": "WFC",
+      "asset": "Wells Fargo & Company Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "wfc"
+    },
+    {
+      "ticker": "WDC",
+      "asset": "Western Digital Corporation - Common Stock $200?",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "WDAY",
+      "asset": "Workday, Inc. - Class A Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "wday"
+    },
+    {
+      "ticker": "ANET",
+      "asset": "Arista Networks, Inc. Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "anet"
+    },
+    {
+      "ticker": "—",
+      "asset": "California Community Choice Financing Authority Rev Bonds",
+      "side": "BUY",
+      "amountBucket": "$250K – $500K",
+      "txDate": "2026-11-18",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": true
+    },
+    {
+      "ticker": "KMX",
+      "asset": "CarMax Inc",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-17",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "DB",
+      "asset": "Deutsche Bank AG Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-17",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "RVTY",
+      "asset": "Revvity, Inc. Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-17",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "COO",
+      "asset": "The Cooper Companies, Inc. $200?",
+      "side": "BUY",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-17",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "VLTO",
+      "asset": "Veralto Corp Common Stock",
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-17",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "HZN",
+      "asset": "Bright Horizon Energy Corporation Common Stock",
+      "side": "EXCHANGE",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-16",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "CHGCF",
+      "asset": "Chugai Pharmaceutical Co Ltd Ordinary Shares",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-13",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "MRAAF",
+      "asset": "Murata Manufacturing Ordinary Shares",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-13",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "NVDA",
+      "asset": "NVIDIA Corporation - Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-13",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "nvda"
+    },
+    {
+      "ticker": "WUXIF",
+      "asset": "WUXI APPTEC CO REG SHS H",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-13",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "ADBE",
+      "asset": "Adobe Inc. - Common Stock",
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "adbe"
+    },
+    {
+      "ticker": "CECO",
+      "asset": "CECO Environmental Corp. - Common Stock",
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "AEIS",
+      "asset": "Advanced Energy Industries, Inc. - Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "ENPH",
+      "asset": "Enphase Energy, Inc. - Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "MOG.A",
+      "asset": "Moog Inc. Class A Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "NHI",
+      "asset": "National Health Investors, Inc. Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "NEO",
+      "asset": "NeoGenomics, Inc. - Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "DSGX",
+      "asset": "The Descartes Systems Group Inc. - Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "ANET",
+      "asset": "Arista Networks, Inc. Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "anet"
+    },
+    {
+      "ticker": "YETI",
+      "asset": "YETI Holdings, Inc. Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
+      "ticker": "BE",
+      "asset": "Bloom Energy Corporation Class A Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-09",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "be"
+    },
+    {
+      "ticker": "—",
+      "asset": "California Community Choice Financing Authority Rev Bonds",
+      "side": "SELL",
+      "amountBucket": "$250K – $500K",
+      "txDate": "2026-11-09",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": true
+    },
+    {
+      "ticker": "COST",
+      "asset": "Costco Wholesale Corporation - Common Stock",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-09",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "cost"
+    },
+    {
+      "ticker": "VRT",
+      "asset": "Vertiv Holdings, LLC Class A Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-09",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false,
+      "tickerSlug": "vrt"
+    },
+    {
+      "ticker": "ALKT",
+      "asset": "Alkami Technology, Inc. - Common Stock",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-05",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
+    },
+    {
       "ticker": "—",
       "asset": "San Ramon Valley CA Fire Protection District Cert of Participation",
       "side": "BUY",
@@ -73,6 +968,17 @@
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf",
       "bond": true
+    },
+    {
+      "ticker": "SUPN",
+      "asset": "Supernus, Inc. - Common Stock",
+      "side": "EXCHANGE",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-02",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "bond": false
     },
     {
       "ticker": "BBIO",
@@ -19382,7 +20288,7 @@
       "tickerSlug": "wab"
     }
   ],
-  "tradesShown": 1711,
+  "tradesShown": 1791,
   "holdings": {
     "available": false,
     "filingDate": null,
@@ -19400,14 +20306,14 @@
   "performance": {
     "available": true,
     "benchLabel": "S&P 500",
-    "asofDate": "2026-12-15",
+    "asofDate": "2026-12-16",
     "kpis": {
-      "medianPct": -5.5,
-      "medianBenchPct": 2.9,
-      "beat": 121,
-      "beatOf": 291,
-      "priced": 291,
-      "pricedOf": 984
+      "medianPct": -3.3,
+      "medianBenchPct": 3.7,
+      "beat": 126,
+      "beatOf": 298,
+      "priced": 298,
+      "pricedOf": 1024
     },
     "series": {
       "dates": [
@@ -19510,7 +20416,7 @@
         "2026-11-27",
         "2026-12-04",
         "2026-12-11",
-        "2026-12-15"
+        "2026-12-16"
       ],
       "member": [
         100.0,
@@ -19596,23 +20502,23 @@
         108.6,
         110.1,
         109.0,
-        109.8,
+        109.9,
         108.8,
+        107.2,
         107.1,
-        107.0,
         108.2,
         107.5,
         109.3,
-        106.3,
-        107.2,
+        106.4,
+        107.3,
         104.8,
         102.8,
-        105.6,
-        95.1,
-        101.5,
-        102.8,
-        99.8,
-        97.4
+        105.7,
+        95.3,
+        101.7,
+        103.1,
+        100.0,
+        98.7
       ],
       "bench": [
         100.0,
@@ -19696,115 +20602,115 @@
         110.5,
         111.7,
         115.5,
-        115.9,
+        116.0,
         114.0,
         114.4,
-        114.5,
+        114.6,
         113.6,
         113.0,
-        114.3,
+        114.4,
         114.1,
         115.4,
         113.1,
-        112.4,
+        112.5,
         111.8,
         108.8,
         111.6,
         102.0,
         107.7,
-        107.7,
+        107.6,
         104.3,
-        101.8
+        102.9
       ],
-      "buys": 291
+      "buys": 298
     },
     "rows": [
       {
+        "ticker": "TSLA",
+        "txDate": "2026-11-20",
+        "pct": 5.1,
+        "benchPct": 0.9,
+        "excess": 4.2
+      },
+      {
+        "ticker": "APP",
+        "txDate": "2026-11-20",
+        "pct": 28.7,
+        "benchPct": 0.9,
+        "excess": 27.8
+      },
+      {
+        "ticker": "GIS",
+        "txDate": "2026-11-20",
+        "pct": -15.2,
+        "benchPct": 0.9,
+        "excess": -16.1
+      },
+      {
+        "ticker": "AMD",
+        "txDate": "2026-11-20",
+        "pct": 7.1,
+        "benchPct": 0.9,
+        "excess": 6.2
+      },
+      {
+        "ticker": "DELL",
+        "txDate": "2026-11-20",
+        "pct": 16.1,
+        "benchPct": 0.9,
+        "excess": 15.2
+      },
+      {
+        "ticker": "CRWD",
+        "txDate": "2026-11-20",
+        "pct": 2.5,
+        "benchPct": 0.9,
+        "excess": 1.6
+      },
+      {
+        "ticker": "ACN",
+        "txDate": "2026-11-20",
+        "pct": -0.1,
+        "benchPct": 0.9,
+        "excess": -1.0
+      },
+      {
+        "ticker": "COST",
+        "txDate": "2026-11-09",
+        "pct": -4.9,
+        "benchPct": -7.5,
+        "excess": 2.6
+      },
+      {
         "ticker": "NOW",
         "txDate": "2026-10-21",
-        "pct": -49.5,
-        "benchPct": -10.9,
-        "excess": -38.6
+        "pct": -50.4,
+        "benchPct": -10.0,
+        "excess": -40.4
       },
       {
         "ticker": "WFC",
         "txDate": "2026-10-20",
-        "pct": -10.9,
-        "benchPct": -10.5,
-        "excess": -0.4
+        "pct": -9.7,
+        "benchPct": -9.5,
+        "excess": -0.2
       },
       {
         "ticker": "LLY",
         "txDate": "2026-10-20",
-        "pct": 5.0,
-        "benchPct": -10.5,
-        "excess": 15.5
+        "pct": 3.7,
+        "benchPct": -9.5,
+        "excess": 13.2
       },
       {
         "ticker": "CSCO",
         "txDate": "2026-10-20",
-        "pct": 11.0,
-        "benchPct": -10.5,
-        "excess": 21.5
-      },
-      {
-        "ticker": "META",
-        "txDate": "2026-10-09",
-        "pct": -8.5,
-        "benchPct": -11.6,
-        "excess": 3.1
-      },
-      {
-        "ticker": "TSM",
-        "txDate": "2026-09-22",
-        "pct": -29.8,
-        "benchPct": -11.0,
-        "excess": -18.8
-      },
-      {
-        "ticker": "ZTS",
-        "txDate": "2026-09-18",
-        "pct": 8.7,
-        "benchPct": -9.6,
-        "excess": 18.3
-      },
-      {
-        "ticker": "VZ",
-        "txDate": "2026-09-18",
-        "pct": -0.6,
-        "benchPct": -9.6,
-        "excess": 9.0
-      },
-      {
-        "ticker": "APP",
-        "txDate": "2026-09-18",
-        "pct": 40.4,
-        "benchPct": -9.6,
-        "excess": 50.0
-      },
-      {
-        "ticker": "ABT",
-        "txDate": "2026-09-18",
-        "pct": 0.8,
-        "benchPct": -9.6,
-        "excess": 10.4
-      },
-      {
-        "ticker": "NXPI",
-        "txDate": "2026-09-17",
-        "pct": 6.0,
-        "benchPct": -9.7,
-        "excess": 15.7
-      },
-      {
-        "ticker": "NXPI",
-        "txDate": "2026-09-09",
-        "pct": 8.2,
-        "benchPct": -9.7,
-        "excess": 17.9
+        "pct": 12.6,
+        "benchPct": -9.5,
+        "excess": 22.1
       }
     ],
-    "rowsOf": 291
+    "rowsOf": 298
   },
   "committees": {
     "reason": "assigned",
@@ -19869,32 +20775,32 @@
             "count": 5
           },
           {
-            "ticker": "CDRE",
+            "ticker": "MOG.A",
             "count": 3
           },
           {
-            "ticker": "MOG.A",
-            "count": 2
+            "ticker": "CDRE",
+            "count": 3
           }
         ],
         "more": 7,
         "symbols": 17,
-        "trades": 72
+        "trades": 73
       }
     ],
     "coverage": {
-      "classified": 311,
-      "total": 487
+      "classified": 315,
+      "total": 497
     }
   },
   "faq": [
     {
       "q": "What stocks does Gilbert Ray Cisneros, Jr. trade?",
-      "a": "Gilbert Ray Cisneros, Jr. has disclosed 1,711 trades across 487 tickers since January 2025. The most traded are DASH (21), BSX (18) and GDDY (17). Each trade on this page links to the official filing it came from."
+      "a": "Gilbert Ray Cisneros, Jr. has disclosed 1,791 trades across 497 tickers since January 2025. The most traded are DASH (21), BSX (18) and APP (17). Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Does Gilbert Ray Cisneros, Jr. disclose trades on time?",
-      "a": "Not always. 4% of Gilbert Ray Cisneros, Jr.'s disclosed trades were filed late, past the STOCK Act's 45-day legal maximum. The worst was 113 days late. The newest filing arrived on Nov 10, 2026."
+      "a": "Not always. 4% of Gilbert Ray Cisneros, Jr.'s disclosed trades were filed late, past the STOCK Act's 45-day legal maximum. The worst was 113 days late. The newest filing arrived on Dec 15, 2026."
     }
   ]
 }

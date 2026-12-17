@@ -12,24 +12,24 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-12-15",
-    "price": 168.22,
-    "chg1d": -1.38,
-    "chg1w": -5.94,
-    "chg1m": -16.75,
-    "rsi14": 40.4,
-    "sma50": 202.68,
-    "sma200": 267.07,
-    "ema8": 176.12,
-    "ema21": 184.84,
-    "emaGap": -4.72,
-    "vsSma50": -17.0,
-    "vsSma200": -37.0,
-    "relVol": 0.78,
-    "vol1y": 73.5,
+    "asOf": "2026-12-16",
+    "price": 181.13,
+    "chg1d": 7.67,
+    "chg1w": -2.11,
+    "chg1m": -4.0,
+    "rsi14": 46.9,
+    "sma50": 201.24,
+    "sma200": 266.75,
+    "ema8": 177.23,
+    "ema21": 184.51,
+    "emaGap": -3.94,
+    "vsSma50": -10.0,
+    "vsSma200": -32.1,
+    "relVol": 1.12,
+    "vol1y": 73.9,
     "high52w": 376.23,
     "low52w": 149.83,
-    "rangePos": 8.0,
+    "rangePos": 14.0,
     "series": [
       {
         "d": "2025-12-26",
@@ -236,8 +236,8 @@
         "c": 172.29
       },
       {
-        "d": "2026-12-15",
-        "c": 168.22
+        "d": "2026-12-16",
+        "c": 181.13
       }
     ],
     "signals": [],
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 13,
+    "trades": 14,
     "members": 6,
     "congress": 6,
     "executive": 0,
     "whoLabel": "6 members of Congress",
     "buys": 8,
-    "sells": 5,
+    "sells": 6,
     "other": 0,
     "firstTx": "2024-10-29",
-    "lastTx": "2026-03-27",
-    "lastFiling": "2026-07-21",
+    "lastTx": "2026-11-09",
+    "lastFiling": "2026-12-15",
     "estBuyLabel": "$64K",
-    "estSellLabel": "$40K",
-    "pctLate": 31
+    "estSellLabel": "$48K",
+    "pctLate": 29
   },
   "topMembers": [
+    {
+      "name": "Gilbert Ray Cisneros, Jr.",
+      "slug": "gilbert-ray-cisneros-jr",
+      "party": "D",
+      "chamber": "House",
+      "trades": 5,
+      "buys": 3,
+      "sells": 2,
+      "estLabel": "$40K",
+      "hasPage": true
+    },
     {
       "name": "Lisa C. McClain",
       "slug": "lisa-c-mcclain",
@@ -306,17 +317,6 @@
       "sells": 3,
       "estLabel": "$40K",
       "hasPage": false
-    },
-    {
-      "name": "Gilbert Ray Cisneros, Jr.",
-      "slug": "gilbert-ray-cisneros-jr",
-      "party": "D",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 3,
-      "sells": 1,
-      "estLabel": "$32K",
-      "hasPage": true
     },
     {
       "name": "Alan Armstrong",
@@ -364,6 +364,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "Gilbert Ray Cisneros, Jr.",
+      "memberSlug": "gilbert-ray-cisneros-jr",
+      "hasPage": true,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-09",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
     {
       "member": "Alan Armstrong",
       "memberSlug": "alan-armstrong",
@@ -521,19 +533,19 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032070.pdf"
     }
   ],
-  "tradesShown": 13,
+  "tradesShown": 14,
   "faq": [
     {
       "q": "Who in Congress has traded VRT stock?",
-      "a": "6 members of Congress have disclosed 13 VRT trades since October 2024. The most active is Lisa C. McClain, with 5 trades, followed by Gilbert Ray Cisneros, Jr. and Alan Armstrong. Each trade on this page links to the official filing it came from."
+      "a": "6 members of Congress have disclosed 14 VRT trades since October 2024. The most active is Gilbert Ray Cisneros, Jr., with 5 trades, followed by Lisa C. McClain and Alan Armstrong. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling VRT?",
-      "a": "Of the 13 disclosed VRT trades, 8 were buys and 5 were sells. By the midpoint of each filed amount bracket, the buying comes to about $64K and the selling to about $40K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 14 disclosed VRT trades, 8 were buys and 6 were sells. By the midpoint of each filed amount bracket, the buying comes to about $64K and the selling to about $48K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are VRT trades disclosed?",
-      "a": "31% of the disclosed VRT trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Mar 27, 2026, and the newest filing arrived on Jul 21, 2026."
+      "a": "29% of the disclosed VRT trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 9, 2026, and the newest filing arrived on Dec 15, 2026."
     }
   ]
 }

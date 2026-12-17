@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-15",
-    "price": 432.54,
-    "chg1d": 0.14,
-    "chg1w": -0.19,
-    "chg1m": 5.73,
-    "rsi14": 61.3,
-    "sma50": 341.98,
-    "sma200": 404.14,
-    "ema8": 427.71,
-    "ema21": 404.45,
-    "emaGap": 5.75,
-    "vsSma50": 26.5,
-    "vsSma200": 7.0,
-    "relVol": 1.03,
-    "vol1y": 80.8,
+    "asOf": "2026-12-16",
+    "price": 448.21,
+    "chg1d": 3.62,
+    "chg1w": 2.57,
+    "chg1m": 7.95,
+    "rsi14": 64.6,
+    "sma50": 345.37,
+    "sma200": 404.19,
+    "ema8": 432.26,
+    "ema21": 408.43,
+    "emaGap": 5.84,
+    "vsSma50": 29.8,
+    "vsSma200": 10.9,
+    "relVol": 1.3,
+    "vol1y": 80.9,
     "high52w": 733.6,
     "low52w": 228.5,
-    "rangePos": 40.0,
+    "rangePos": 43.0,
     "series": [
       {
         "d": "2025-12-26",
@@ -236,17 +236,17 @@
         "c": 448.53
       },
       {
-        "d": "2026-12-15",
-        "c": 432.54
+        "d": "2026-12-16",
+        "c": 448.21
       }
     ],
     "signals": [],
     "score": {
-      "label": "Buy",
-      "buys": 4,
-      "sells": 2,
+      "label": "Strong Buy",
+      "buys": 5,
+      "sells": 1,
       "holds": 1,
-      "ratio": 0.286
+      "ratio": 0.571
     },
     "votes": {
       "ema_cross": {
@@ -274,24 +274,24 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 29,
+    "trades": 30,
     "members": 6,
     "congress": 6,
     "executive": 0,
     "whoLabel": "6 members of Congress",
-    "buys": 15,
+    "buys": 16,
     "sells": 14,
     "other": 0,
     "firstTx": "2025-02-24",
-    "lastTx": "2026-10-20",
-    "lastFiling": "2026-11-10",
-    "estBuyLabel": "$169K",
+    "lastTx": "2026-11-20",
+    "lastFiling": "2026-12-15",
+    "estBuyLabel": "$177K",
     "estSellLabel": "$210K",
     "pctLate": 7
   },
@@ -301,10 +301,10 @@
       "slug": "gilbert-ray-cisneros-jr",
       "party": "D",
       "chamber": "House",
-      "trades": 16,
-      "buys": 9,
+      "trades": 17,
+      "buys": 10,
       "sells": 7,
-      "estLabel": "$177K",
+      "estLabel": "$185K",
       "hasPage": true
     },
     {
@@ -364,6 +364,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "Gilbert Ray Cisneros, Jr.",
+      "memberSlug": "gilbert-ray-cisneros-jr",
+      "hasPage": true,
+      "party": "D",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
     {
       "member": "Gilbert Ray Cisneros, Jr.",
       "memberSlug": "gilbert-ray-cisneros-jr",
@@ -651,33 +663,21 @@
       "filedDate": "2025-05-08",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf"
-    },
-    {
-      "member": "Josh Gottheimer",
-      "memberSlug": "josh-gottheimer",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-03-13",
-      "filedDate": "2025-04-10",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029083.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded APP stock?",
-      "a": "6 members of Congress have disclosed 29 APP trades since February 2025. The most active is Gilbert Ray Cisneros, Jr., with 16 trades, followed by Jefferson Shreve and Josh Gottheimer. Each trade on this page links to the official filing it came from."
+      "a": "6 members of Congress have disclosed 30 APP trades since February 2025. The most active is Gilbert Ray Cisneros, Jr., with 17 trades, followed by Jefferson Shreve and Josh Gottheimer. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling APP?",
-      "a": "Of the 29 disclosed APP trades, 15 were buys and 14 were sells. By the midpoint of each filed amount bracket, the buying comes to about $169K and the selling to about $210K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 30 disclosed APP trades, 16 were buys and 14 were sells. By the midpoint of each filed amount bracket, the buying comes to about $177K and the selling to about $210K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are APP trades disclosed?",
-      "a": "7% of the disclosed APP trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 20, 2026, and the newest filing arrived on Nov 10, 2026."
+      "a": "7% of the disclosed APP trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 15, 2026."
     }
   ]
 }

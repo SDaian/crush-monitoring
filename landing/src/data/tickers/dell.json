@@ -12,24 +12,24 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-12-15",
-    "price": 298.3,
-    "chg1d": -0.1,
-    "chg1w": -12.78,
-    "chg1m": -13.42,
-    "rsi14": 39.3,
-    "sma50": 399.58,
-    "sma200": 364.64,
-    "ema8": 319.1,
-    "ema21": 336.53,
-    "emaGap": -5.18,
-    "vsSma50": -25.3,
-    "vsSma200": -18.2,
-    "relVol": 0.58,
-    "vol1y": 83.6,
+    "asOf": "2026-12-16",
+    "price": 322.7,
+    "chg1d": 8.18,
+    "chg1w": -8.84,
+    "chg1m": 0.67,
+    "rsi14": 45.3,
+    "sma50": 394.55,
+    "sma200": 365.53,
+    "ema8": 319.9,
+    "ema21": 335.28,
+    "emaGap": -4.59,
+    "vsSma50": -18.2,
+    "vsSma200": -11.7,
+    "relVol": 0.68,
+    "vol1y": 83.9,
     "high52w": 588.4,
     "low52w": 111.07,
-    "rangePos": 39.0,
+    "rangePos": 44.0,
     "series": [
       {
         "d": "2025-12-26",
@@ -236,17 +236,17 @@
         "c": 300.8
       },
       {
-        "d": "2026-12-15",
-        "c": 298.3
+        "d": "2026-12-16",
+        "c": 322.7
       }
     ],
     "signals": [],
     "score": {
-      "label": "Strong Sell",
-      "buys": 1,
-      "sells": 5,
+      "label": "Sell",
+      "buys": 2,
+      "sells": 4,
       "holds": 1,
-      "ratio": -0.571
+      "ratio": -0.286
     },
     "votes": {
       "ema_cross": {
@@ -270,7 +270,7 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "chg_1w": {
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 20,
-    "members": 8,
-    "congress": 8,
+    "trades": 21,
+    "members": 9,
+    "congress": 9,
     "executive": 0,
-    "whoLabel": "8 members of Congress",
-    "buys": 12,
+    "whoLabel": "9 members of Congress",
+    "buys": 13,
     "sells": 8,
     "other": 0,
     "firstTx": "2025-01-02",
-    "lastTx": "2026-06-04",
-    "lastFiling": "2026-07-21",
-    "estBuyLabel": "$170K",
+    "lastTx": "2026-11-20",
+    "lastFiling": "2026-12-15",
+    "estBuyLabel": "$178K",
     "estSellLabel": "$138K",
-    "pctLate": 15
+    "pctLate": 14
   },
   "topMembers": [
     {
@@ -352,6 +352,17 @@
       "hasPage": true
     },
     {
+      "name": "Gilbert Ray Cisneros, Jr.",
+      "slug": "gilbert-ray-cisneros-jr",
+      "party": "D",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": true
+    },
+    {
       "name": "John J. McGuire III",
       "slug": "john-j-mcguire-iii",
       "party": "R",
@@ -386,6 +397,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "Gilbert Ray Cisneros, Jr.",
+      "memberSlug": "gilbert-ray-cisneros-jr",
+      "hasPage": true,
+      "party": "D",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
     {
       "member": "John J. McGuire III",
       "memberSlug": "john-j-mcguire-iii",
@@ -627,19 +650,19 @@
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/446c7588-5f97-42c0-8983-3ca975b91793/"
     }
   ],
-  "tradesShown": 20,
+  "tradesShown": 21,
   "faq": [
     {
       "q": "Who in Congress has traded DELL stock?",
-      "a": "8 members of Congress have disclosed 20 DELL trades since January 2025. The most active is Markwayne Mullin, with 6 trades, followed by Lisa C. McClain and Jared Moskowitz. Each trade on this page links to the official filing it came from."
+      "a": "9 members of Congress have disclosed 21 DELL trades since January 2025. The most active is Markwayne Mullin, with 6 trades, followed by Lisa C. McClain and Jared Moskowitz. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling DELL?",
-      "a": "Of the 20 disclosed DELL trades, 12 were buys and 8 were sells. By the midpoint of each filed amount bracket, the buying comes to about $170K and the selling to about $138K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 21 disclosed DELL trades, 13 were buys and 8 were sells. By the midpoint of each filed amount bracket, the buying comes to about $178K and the selling to about $138K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are DELL trades disclosed?",
-      "a": "15% of the disclosed DELL trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Jun 4, 2026, and the newest filing arrived on Jul 21, 2026."
+      "a": "14% of the disclosed DELL trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 15, 2026."
     }
   ]
 }

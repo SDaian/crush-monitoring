@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-15",
-    "price": 265.64,
-    "chg1d": -1.89,
-    "chg1w": -7.18,
-    "chg1m": 7.49,
-    "rsi14": 55.7,
-    "sma50": 247.28,
-    "sma200": 245.23,
-    "ema8": 270.24,
-    "ema21": 260.65,
-    "emaGap": 3.68,
-    "vsSma50": 7.4,
-    "vsSma200": 8.3,
-    "relVol": 1.0,
+    "asOf": "2026-12-16",
+    "price": 267.77,
+    "chg1d": 0.8,
+    "chg1w": -5.58,
+    "chg1m": 10.42,
+    "rsi14": 57.0,
+    "sma50": 248.21,
+    "sma200": 245.34,
+    "ema8": 269.69,
+    "ema21": 261.29,
+    "emaGap": 3.21,
+    "vsSma50": 7.9,
+    "vsSma200": 9.1,
+    "relVol": 1.4,
     "vol1y": 51.9,
     "high52w": 329.23,
     "low52w": 205.77,
-    "rangePos": 48.0,
+    "rangePos": 50.0,
     "series": [
       {
         "d": "2025-12-26",
@@ -236,8 +236,8 @@
         "c": 275.3
       },
       {
-        "d": "2026-12-15",
-        "c": 265.64
+        "d": "2026-12-16",
+        "c": 267.77
       }
     ],
     "signals": [],
@@ -280,19 +280,19 @@
     }
   },
   "summary": {
-    "trades": 56,
+    "trades": 57,
     "members": 17,
     "congress": 17,
     "executive": 0,
     "whoLabel": "17 members of Congress",
     "buys": 29,
-    "sells": 27,
+    "sells": 28,
     "other": 0,
     "firstTx": "2024-12-10",
-    "lastTx": "2026-10-20",
-    "lastFiling": "2026-11-23",
+    "lastTx": "2026-11-20",
+    "lastFiling": "2026-12-15",
     "estBuyLabel": "$446K",
-    "estSellLabel": "$406K",
+    "estSellLabel": "$414K",
     "pctLate": 11
   },
   "topMembers": [
@@ -301,10 +301,10 @@
       "slug": "gilbert-ray-cisneros-jr",
       "party": "D",
       "chamber": "House",
-      "trades": 10,
+      "trades": 11,
       "buys": 6,
-      "sells": 4,
-      "estLabel": "$178K",
+      "sells": 5,
+      "estLabel": "$186K",
       "hasPage": true
     },
     {
@@ -408,6 +408,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "Gilbert Ray Cisneros, Jr.",
+      "memberSlug": "gilbert-ray-cisneros-jr",
+      "hasPage": true,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
     {
       "member": "Pete Sessions",
       "memberSlug": "pete-sessions",
@@ -695,33 +707,21 @@
       "filedDate": "2026-03-06",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034138.pdf"
-    },
-    {
-      "member": "Jonathan L. Jackson",
-      "memberSlug": "jonathan-l-jackson",
-      "hasPage": false,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$50K – $100K",
-      "txDate": "2026-02-17",
-      "filedDate": "2026-03-12",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034113.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded IBM stock?",
-      "a": "17 members of Congress have disclosed 56 IBM trades since December 2024. The most active is Gilbert Ray Cisneros, Jr., with 10 trades, followed by Lloyd Doggett and Jonathan L. Jackson. Each trade on this page links to the official filing it came from."
+      "a": "17 members of Congress have disclosed 57 IBM trades since December 2024. The most active is Gilbert Ray Cisneros, Jr., with 11 trades, followed by Lloyd Doggett and Jonathan L. Jackson. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling IBM?",
-      "a": "Of the 56 disclosed IBM trades, 29 were buys and 27 were sells. By the midpoint of each filed amount bracket, the buying comes to about $446K and the selling to about $406K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 57 disclosed IBM trades, 29 were buys and 28 were sells. By the midpoint of each filed amount bracket, the buying comes to about $446K and the selling to about $414K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are IBM trades disclosed?",
-      "a": "11% of the disclosed IBM trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 20, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "11% of the disclosed IBM trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 15, 2026."
     }
   ]
 }

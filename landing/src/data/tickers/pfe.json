@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-15",
-    "price": 26.59,
-    "chg1d": -4.9,
-    "chg1w": -7.45,
-    "chg1m": -7.96,
-    "rsi14": 30.8,
-    "sma50": 28.89,
+    "asOf": "2026-12-16",
+    "price": 25.5,
+    "chg1d": -4.1,
+    "chg1w": -10.12,
+    "chg1m": -11.64,
+    "rsi14": 25.0,
+    "sma50": 28.85,
     "sma200": 27.1,
-    "ema8": 27.87,
-    "ema21": 28.29,
-    "emaGap": -1.51,
-    "vsSma50": -8.0,
-    "vsSma200": -1.9,
-    "relVol": 2.93,
-    "vol1y": 22.0,
+    "ema8": 27.34,
+    "ema21": 28.04,
+    "emaGap": -2.5,
+    "vsSma50": -11.6,
+    "vsSma200": -5.9,
+    "relVol": 1.76,
+    "vol1y": 22.2,
     "high52w": 30.79,
     "low52w": 23.67,
-    "rangePos": 41.0,
+    "rangePos": 26.0,
     "series": [
       {
         "d": "2025-12-26",
@@ -236,17 +236,24 @@
         "c": 27.82
       },
       {
-        "d": "2026-12-15",
-        "c": 26.59
+        "d": "2026-12-16",
+        "c": 25.5
       }
     ],
-    "signals": [],
+    "signals": [
+      {
+        "type": "rsi_oversold",
+        "asof": "2026-12-16",
+        "label": "RSI crossed below 30 (oversold)",
+        "dir": "neutral"
+      }
+    ],
     "score": {
-      "label": "Strong Sell",
-      "buys": 1,
+      "label": "Sell",
+      "buys": 2,
       "sells": 5,
-      "holds": 1,
-      "ratio": -0.571
+      "holds": 0,
+      "ratio": -0.429
     },
     "votes": {
       "ema_cross": {
@@ -266,7 +273,7 @@
         "muted": false
       },
       "rsi": {
-        "vote": 0,
+        "vote": 1,
         "muted": false
       },
       "chg_1m": {

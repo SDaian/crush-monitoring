@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-15",
-    "price": 63.93,
-    "chg1d": -4.51,
-    "chg1w": -7.86,
-    "chg1m": -17.89,
-    "rsi14": 35.8,
-    "sma50": 83.57,
-    "sma200": 90.31,
-    "ema8": 68.09,
-    "ema21": 71.56,
-    "emaGap": -4.84,
-    "vsSma50": -23.5,
-    "vsSma200": -29.2,
-    "relVol": 0.9,
+    "asOf": "2026-12-16",
+    "price": 64.6,
+    "chg1d": 1.05,
+    "chg1w": -13.11,
+    "chg1m": -10.35,
+    "rsi14": 37.0,
+    "sma50": 82.62,
+    "sma200": 90.25,
+    "ema8": 67.32,
+    "ema21": 70.92,
+    "emaGap": -5.08,
+    "vsSma50": -21.8,
+    "vsSma200": -28.4,
+    "relVol": 1.01,
     "vol1y": 69.9,
     "high52w": 124.72,
     "low52w": 62.17,
-    "rangePos": 3.0,
+    "rangePos": 4.0,
     "series": [
       {
         "d": "2025-12-26",
@@ -236,8 +236,8 @@
         "c": 67.13
       },
       {
-        "d": "2026-12-15",
-        "c": 63.93
+        "d": "2026-12-16",
+        "c": 64.6
       }
     ],
     "signals": [],
@@ -280,19 +280,19 @@
     }
   },
   "summary": {
-    "trades": 31,
+    "trades": 32,
     "members": 7,
     "congress": 6,
     "executive": 1,
     "whoLabel": "6 members of Congress and 1 executive-branch filer",
     "buys": 16,
-    "sells": 15,
+    "sells": 16,
     "other": 0,
     "firstTx": "2025-01-29",
-    "lastTx": "2026-05-11",
-    "lastFiling": "2026-07-21",
+    "lastTx": "2026-11-20",
+    "lastFiling": "2026-12-15",
     "estBuyLabel": "$293K",
-    "estSellLabel": "$145K",
+    "estSellLabel": "$153K",
     "pctLate": 3
   },
   "topMembers": [
@@ -312,10 +312,10 @@
       "slug": "gilbert-ray-cisneros-jr",
       "party": "D",
       "chamber": "House",
-      "trades": 8,
+      "trades": 9,
       "buys": 5,
-      "sells": 3,
-      "estLabel": "$64K",
+      "sells": 4,
+      "estLabel": "$72K",
       "hasPage": true
     },
     {
@@ -375,6 +375,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "Gilbert Ray Cisneros, Jr.",
+      "memberSlug": "gilbert-ray-cisneros-jr",
+      "hasPage": true,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
     {
       "member": "Donald J. Trump",
       "memberSlug": "donald-j-trump",
@@ -662,33 +674,21 @@
       "filedDate": "2025-04-09",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029055.pdf"
-    },
-    {
-      "member": "Byron Donalds",
-      "memberSlug": "byron-donalds",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-03-06",
-      "filedDate": "2025-04-14",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029092.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded HOOD stock?",
-      "a": "6 members of Congress and 1 executive-branch filer have disclosed 31 HOOD trades since January 2025. The most active is Robert P. Bresnahan, Jr., with 10 trades, followed by Gilbert Ray Cisneros, Jr. and Jonathan L. Jackson. Each trade on this page links to the official filing it came from."
+      "a": "6 members of Congress and 1 executive-branch filer have disclosed 32 HOOD trades since January 2025. The most active is Robert P. Bresnahan, Jr., with 10 trades, followed by Gilbert Ray Cisneros, Jr. and Jonathan L. Jackson. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling HOOD?",
-      "a": "Of the 31 disclosed HOOD trades, 16 were buys and 15 were sells. By the midpoint of each filed amount bracket, the buying comes to about $293K and the selling to about $145K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 32 disclosed HOOD trades, 16 were buys and 16 were sells. By the midpoint of each filed amount bracket, the buying comes to about $293K and the selling to about $153K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are HOOD trades disclosed?",
-      "a": "3% of the disclosed HOOD trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated May 11, 2026, and the newest filing arrived on Jul 21, 2026."
+      "a": "3% of the disclosed HOOD trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 15, 2026."
     }
   ]
 }

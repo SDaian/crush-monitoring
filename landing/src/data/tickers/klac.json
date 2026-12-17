@@ -12,24 +12,24 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-12-15",
-    "price": 132.71,
-    "chg1d": -1.91,
-    "chg1w": -5.01,
-    "chg1m": -12.87,
-    "rsi14": 42.0,
-    "sma50": 154.52,
-    "sma200": 181.34,
-    "ema8": 138.85,
-    "ema21": 143.05,
-    "emaGap": -2.94,
-    "vsSma50": -14.1,
-    "vsSma200": -26.8,
+    "asOf": "2026-12-16",
+    "price": 140.91,
+    "chg1d": 6.18,
+    "chg1w": -1.87,
+    "chg1m": -2.12,
+    "rsi14": 47.5,
+    "sma50": 153.38,
+    "sma200": 181.32,
+    "ema8": 139.31,
+    "ema21": 142.86,
+    "emaGap": -2.49,
+    "vsSma50": -8.1,
+    "vsSma200": -22.3,
     "relVol": 0.88,
-    "vol1y": 68.6,
+    "vol1y": 68.8,
     "high52w": 301.71,
     "low52w": 117.2,
-    "rangePos": 8.0,
+    "rangePos": 13.0,
     "series": [
       {
         "d": "2025-12-26",
@@ -236,8 +236,8 @@
         "c": 142.1
       },
       {
-        "d": "2026-12-15",
-        "c": 132.71
+        "d": "2026-12-16",
+        "c": 140.91
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 11,
+    "trades": 12,
     "members": 7,
     "congress": 7,
     "executive": 0,
     "whoLabel": "7 members of Congress",
-    "buys": 6,
+    "buys": 7,
     "sells": 5,
     "other": 0,
     "firstTx": "2024-10-29",
-    "lastTx": "2026-11-06",
-    "lastFiling": "2026-12-01",
-    "estBuyLabel": "$48K",
+    "lastTx": "2026-11-20",
+    "lastFiling": "2026-12-15",
+    "estBuyLabel": "$56K",
     "estSellLabel": "$65K",
-    "pctLate": 45
+    "pctLate": 42
   },
   "topMembers": [
     {
@@ -319,6 +319,17 @@
       "hasPage": false
     },
     {
+      "name": "Gilbert Ray Cisneros, Jr.",
+      "slug": "gilbert-ray-cisneros-jr",
+      "party": "D",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 1,
+      "sells": 1,
+      "estLabel": "$16K",
+      "hasPage": true
+    },
+    {
       "name": "Alan Armstrong",
       "slug": "alan-armstrong",
       "party": "R",
@@ -339,17 +350,6 @@
       "sells": 1,
       "estLabel": "$8K",
       "hasPage": false
-    },
-    {
-      "name": "Gilbert Ray Cisneros, Jr.",
-      "slug": "gilbert-ray-cisneros-jr",
-      "party": "D",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$8K",
-      "hasPage": true
     },
     {
       "name": "Harriet M. Hageman",
@@ -375,6 +375,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "Gilbert Ray Cisneros, Jr.",
+      "memberSlug": "gilbert-ray-cisneros-jr",
+      "hasPage": true,
+      "party": "D",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
     {
       "member": "William R. Keating",
       "memberSlug": "william-r-keating",
@@ -508,19 +520,19 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032070.pdf"
     }
   ],
-  "tradesShown": 11,
+  "tradesShown": 12,
   "faq": [
     {
       "q": "Who in Congress has traded KLAC stock?",
-      "a": "7 members of Congress have disclosed 11 KLAC trades since October 2024. The most active is Val T. Hoyle, with 4 trades, followed by William R. Keating and Alan Armstrong. Each trade on this page links to the official filing it came from."
+      "a": "7 members of Congress have disclosed 12 KLAC trades since October 2024. The most active is Val T. Hoyle, with 4 trades, followed by William R. Keating and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling KLAC?",
-      "a": "Of the 11 disclosed KLAC trades, 6 were buys and 5 were sells. By the midpoint of each filed amount bracket, the buying comes to about $48K and the selling to about $65K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 12 disclosed KLAC trades, 7 were buys and 5 were sells. By the midpoint of each filed amount bracket, the buying comes to about $56K and the selling to about $65K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are KLAC trades disclosed?",
-      "a": "45% of the disclosed KLAC trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
+      "a": "42% of the disclosed KLAC trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 15, 2026."
     }
   ]
 }

@@ -6,12 +6,12 @@
       "ticker": "MSFT",
       "aliases": [],
       "company": "Microsoft Corporation",
-      "trades": 218,
+      "trades": 227,
       "members": 46,
-      "buys": 113,
-      "sells": 105,
+      "buys": 117,
+      "sells": 110,
       "lastTx": "2026-11-20",
-      "lastFiling": "2026-12-08",
+      "lastFiling": "2026-12-15",
       "indexable": true,
       "industry": {
         "key": "tech",
@@ -23,12 +23,12 @@
       "ticker": "NVDA",
       "aliases": [],
       "company": "NVIDIA Corporation",
-      "trades": 201,
+      "trades": 204,
       "members": 39,
       "buys": 127,
-      "sells": 74,
+      "sells": 77,
       "lastTx": "2026-11-30",
-      "lastFiling": "2026-12-14",
+      "lastFiling": "2026-12-15",
       "indexable": true,
       "industry": {
         "key": "tech",
@@ -265,12 +265,12 @@
       "ticker": "ACN",
       "aliases": [],
       "company": "Accenture plc",
-      "trades": 63,
+      "trades": 64,
       "members": 20,
-      "buys": 19,
+      "buys": 20,
       "sells": 44,
-      "lastTx": "2026-11-06",
-      "lastFiling": "2026-12-01",
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-15",
       "indexable": true,
       "industry": {
         "key": "tech",
@@ -282,12 +282,12 @@
       "ticker": "TSLA",
       "aliases": [],
       "company": "Tesla, Inc.",
-      "trades": 62,
+      "trades": 63,
       "members": 15,
-      "buys": 38,
+      "buys": 39,
       "sells": 24,
-      "lastTx": "2026-10-02",
-      "lastFiling": "2026-11-23",
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-15",
       "indexable": true,
       "industry": {
         "key": "autos",
@@ -316,12 +316,12 @@
       "ticker": "IBM",
       "aliases": [],
       "company": "International Business Machines Corporation",
-      "trades": 56,
+      "trades": 57,
       "members": 17,
       "buys": 29,
-      "sells": 27,
-      "lastTx": "2026-10-20",
-      "lastFiling": "2026-11-23",
+      "sells": 28,
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-15",
       "indexable": true,
       "industry": {
         "key": "tech",
@@ -397,6 +397,23 @@
       }
     },
     {
+      "slug": "amd",
+      "ticker": "AMD",
+      "aliases": [],
+      "company": "Advanced Micro Devices, Inc.",
+      "trades": 53,
+      "members": 16,
+      "buys": 39,
+      "sells": 14,
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-15",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
       "slug": "ups",
       "ticker": "UPS",
       "aliases": [],
@@ -440,23 +457,6 @@
       "buys": 24,
       "sells": 29,
       "lastTx": "2026-09-24",
-      "lastFiling": "2026-11-23",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "amd",
-      "ticker": "AMD",
-      "aliases": [],
-      "company": "Advanced Micro Devices, Inc.",
-      "trades": 52,
-      "members": 16,
-      "buys": 38,
-      "sells": 14,
-      "lastTx": "2026-10-14",
       "lastFiling": "2026-11-23",
       "indexable": true,
       "industry": {
@@ -567,6 +567,23 @@
       }
     },
     {
+      "slug": "vz",
+      "ticker": "VZ",
+      "aliases": [],
+      "company": "Verizon Communications Inc.",
+      "trades": 44,
+      "members": 19,
+      "buys": 15,
+      "sells": 29,
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-15",
+      "indexable": true,
+      "industry": {
+        "key": "telecom",
+        "label": "Telecom & media"
+      }
+    },
+    {
       "slug": "lrcx",
       "ticker": "LRCX",
       "aliases": [],
@@ -598,23 +615,6 @@
       "industry": {
         "key": "tech",
         "label": "Technology"
-      }
-    },
-    {
-      "slug": "vz",
-      "ticker": "VZ",
-      "aliases": [],
-      "company": "Verizon Communications Inc.",
-      "trades": 43,
-      "members": 19,
-      "buys": 15,
-      "sells": 28,
-      "lastTx": "2026-11-19",
-      "lastFiling": "2026-11-24",
-      "indexable": true,
-      "industry": {
-        "key": "telecom",
-        "label": "Telecom & media"
       }
     },
     {
@@ -652,6 +652,40 @@
       }
     },
     {
+      "slug": "etn",
+      "ticker": "ETN",
+      "aliases": [],
+      "company": "Eaton Corporation, PLC",
+      "trades": 42,
+      "members": 14,
+      "buys": 20,
+      "sells": 22,
+      "lastTx": "2026-12-01",
+      "lastFiling": "2026-12-15",
+      "indexable": true,
+      "industry": {
+        "key": "industrial",
+        "label": "Manufacturing"
+      }
+    },
+    {
+      "slug": "adbe",
+      "ticker": "ADBE",
+      "aliases": [],
+      "company": "Adobe Inc.",
+      "trades": 42,
+      "members": 15,
+      "buys": 20,
+      "sells": 22,
+      "lastTx": "2026-11-12",
+      "lastFiling": "2026-12-15",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
       "slug": "t",
       "ticker": "T",
       "aliases": [],
@@ -666,40 +700,6 @@
       "industry": {
         "key": "telecom",
         "label": "Telecom & media"
-      }
-    },
-    {
-      "slug": "etn",
-      "ticker": "ETN",
-      "aliases": [],
-      "company": "Eaton Corporation, PLC",
-      "trades": 41,
-      "members": 14,
-      "buys": 20,
-      "sells": 21,
-      "lastTx": "2026-11-10",
-      "lastFiling": "2026-11-24",
-      "indexable": true,
-      "industry": {
-        "key": "industrial",
-        "label": "Manufacturing"
-      }
-    },
-    {
-      "slug": "adbe",
-      "ticker": "ADBE",
-      "aliases": [],
-      "company": "Adobe Inc.",
-      "trades": 41,
-      "members": 15,
-      "buys": 20,
-      "sells": 21,
-      "lastTx": "2026-08-14",
-      "lastFiling": "2026-11-23",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
       }
     },
     {
@@ -730,6 +730,23 @@
       "sells": 15,
       "lastTx": "2026-11-09",
       "lastFiling": "2026-11-24",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
+      "slug": "csco",
+      "ticker": "CSCO",
+      "aliases": [],
+      "company": "Cisco Systems, Inc.",
+      "trades": 39,
+      "members": 19,
+      "buys": 16,
+      "sells": 23,
+      "lastTx": "2026-11-24",
+      "lastFiling": "2026-12-15",
       "indexable": true,
       "industry": {
         "key": "tech",
@@ -805,6 +822,40 @@
       }
     },
     {
+      "slug": "anet",
+      "ticker": "ANET",
+      "aliases": [],
+      "company": "Arista Networks, Inc.",
+      "trades": 38,
+      "members": 15,
+      "buys": 18,
+      "sells": 20,
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-15",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
+      "slug": "cost",
+      "ticker": "COST",
+      "aliases": [],
+      "company": "Costco Wholesale Corporation",
+      "trades": 38,
+      "members": 19,
+      "buys": 18,
+      "sells": 20,
+      "lastTx": "2026-11-12",
+      "lastFiling": "2026-12-15",
+      "indexable": true,
+      "industry": {
+        "key": "consumer",
+        "label": "Consumer & retail"
+      }
+    },
+    {
       "slug": "mu",
       "ticker": "MU",
       "aliases": [],
@@ -836,23 +887,6 @@
       "industry": {
         "key": "consumer",
         "label": "Consumer & retail"
-      }
-    },
-    {
-      "slug": "csco",
-      "ticker": "CSCO",
-      "aliases": [],
-      "company": "Cisco Systems, Inc.",
-      "trades": 38,
-      "members": 19,
-      "buys": 16,
-      "sells": 22,
-      "lastTx": "2026-11-24",
-      "lastFiling": "2026-12-03",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
       }
     },
     {
@@ -890,6 +924,23 @@
       }
     },
     {
+      "slug": "cmcsa",
+      "ticker": "CMCSA",
+      "aliases": [],
+      "company": "Comcast Corporation",
+      "trades": 37,
+      "members": 17,
+      "buys": 11,
+      "sells": 26,
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-15",
+      "indexable": true,
+      "industry": {
+        "key": "telecom",
+        "label": "Telecom & media"
+      }
+    },
+    {
       "slug": "ko",
       "ticker": "KO",
       "aliases": [],
@@ -904,23 +955,6 @@
       "industry": {
         "key": "agriculture",
         "label": "Agriculture & food"
-      }
-    },
-    {
-      "slug": "cost",
-      "ticker": "COST",
-      "aliases": [],
-      "company": "Costco Wholesale Corporation",
-      "trades": 37,
-      "members": 19,
-      "buys": 17,
-      "sells": 20,
-      "lastTx": "2026-11-12",
-      "lastFiling": "2026-11-23",
-      "indexable": true,
-      "industry": {
-        "key": "consumer",
-        "label": "Consumer & retail"
       }
     },
     {
@@ -958,23 +992,6 @@
       }
     },
     {
-      "slug": "cmcsa",
-      "ticker": "CMCSA",
-      "aliases": [],
-      "company": "Comcast Corporation",
-      "trades": 36,
-      "members": 17,
-      "buys": 10,
-      "sells": 26,
-      "lastTx": "2026-10-29",
-      "lastFiling": "2026-11-24",
-      "indexable": true,
-      "industry": {
-        "key": "telecom",
-        "label": "Telecom & media"
-      }
-    },
-    {
       "slug": "ba",
       "ticker": "BA",
       "aliases": [],
@@ -989,23 +1006,6 @@
       "industry": {
         "key": "defense",
         "label": "Defense & aerospace"
-      }
-    },
-    {
-      "slug": "anet",
-      "ticker": "ANET",
-      "aliases": [],
-      "company": "Arista Networks, Inc.",
-      "trades": 36,
-      "members": 15,
-      "buys": 18,
-      "sells": 18,
-      "lastTx": "2026-07-10",
-      "lastFiling": "2026-07-21",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
       }
     },
     {
@@ -1179,6 +1179,23 @@
       }
     },
     {
+      "slug": "hood",
+      "ticker": "HOOD",
+      "aliases": [],
+      "company": "Robinhood Markets, Inc.",
+      "trades": 32,
+      "members": 7,
+      "buys": 16,
+      "sells": 16,
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-15",
+      "indexable": true,
+      "industry": {
+        "key": "finance",
+        "label": "Banks & finance"
+      }
+    },
+    {
       "slug": "amat",
       "ticker": "AMAT",
       "aliases": [],
@@ -1210,6 +1227,40 @@
       "industry": {
         "key": "energy",
         "label": "Energy & utilities"
+      }
+    },
+    {
+      "slug": "pwr",
+      "ticker": "PWR",
+      "aliases": [],
+      "company": "Quanta Services, Inc.",
+      "trades": 31,
+      "members": 11,
+      "buys": 12,
+      "sells": 19,
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-15",
+      "indexable": true,
+      "industry": {
+        "key": "industrial",
+        "label": "Manufacturing"
+      }
+    },
+    {
+      "slug": "wfc",
+      "ticker": "WFC",
+      "aliases": [],
+      "company": "Wells Fargo & Company",
+      "trades": 31,
+      "members": 14,
+      "buys": 19,
+      "sells": 12,
+      "lastTx": "2026-12-01",
+      "lastFiling": "2026-12-15",
+      "indexable": true,
+      "industry": {
+        "key": "finance",
+        "label": "Banks & finance"
       }
     },
     {
@@ -1298,37 +1349,20 @@
       }
     },
     {
-      "slug": "hood",
-      "ticker": "HOOD",
+      "slug": "app",
+      "ticker": "APP",
       "aliases": [],
-      "company": "Robinhood Markets, Inc.",
-      "trades": 31,
-      "members": 7,
-      "buys": 16,
-      "sells": 15,
-      "lastTx": "2026-05-11",
-      "lastFiling": "2026-07-21",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "wfc",
-      "ticker": "WFC",
-      "aliases": [],
-      "company": "Wells Fargo & Company",
+      "company": "Applovin Corporation",
       "trades": 30,
-      "members": 14,
-      "buys": 19,
-      "sells": 11,
-      "lastTx": "2026-12-01",
+      "members": 6,
+      "buys": 16,
+      "sells": 14,
+      "lastTx": "2026-11-20",
       "lastFiling": "2026-12-15",
       "indexable": true,
       "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
+        "key": "tech",
+        "label": "Technology"
       }
     },
     {
@@ -1346,23 +1380,6 @@
       "industry": {
         "key": "finance",
         "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "pwr",
-      "ticker": "PWR",
-      "aliases": [],
-      "company": "Quanta Services, Inc.",
-      "trades": 30,
-      "members": 11,
-      "buys": 12,
-      "sells": 18,
-      "lastTx": "2026-08-27",
-      "lastFiling": "2026-09-10",
-      "indexable": true,
-      "industry": {
-        "key": "industrial",
-        "label": "Manufacturing"
       }
     },
     {
@@ -1431,23 +1448,6 @@
       "industry": {
         "key": "telecom",
         "label": "Telecom & media"
-      }
-    },
-    {
-      "slug": "app",
-      "ticker": "APP",
-      "aliases": [],
-      "company": "Applovin Corporation",
-      "trades": 29,
-      "members": 6,
-      "buys": 15,
-      "sells": 14,
-      "lastTx": "2026-10-20",
-      "lastFiling": "2026-11-10",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
       }
     },
     {
@@ -1587,6 +1587,23 @@
       }
     },
     {
+      "slug": "fis",
+      "ticker": "FIS",
+      "aliases": [],
+      "company": "Fidelity National Information Services, Inc.",
+      "trades": 27,
+      "members": 8,
+      "buys": 12,
+      "sells": 15,
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-15",
+      "indexable": true,
+      "industry": {
+        "key": "finance",
+        "label": "Banks & finance"
+      }
+    },
+    {
       "slug": "isrg",
       "ticker": "ISRG",
       "aliases": [],
@@ -1655,6 +1672,23 @@
       }
     },
     {
+      "slug": "wday",
+      "ticker": "WDAY",
+      "aliases": [],
+      "company": "Workday, Inc.",
+      "trades": 26,
+      "members": 8,
+      "buys": 14,
+      "sells": 12,
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-15",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
       "slug": "syk",
       "ticker": "SYK",
       "aliases": [],
@@ -1672,23 +1706,6 @@
       }
     },
     {
-      "slug": "fis",
-      "ticker": "FIS",
-      "aliases": [],
-      "company": "Fidelity National Information Services, Inc.",
-      "trades": 26,
-      "members": 8,
-      "buys": 12,
-      "sells": 14,
-      "lastTx": "2026-10-20",
-      "lastFiling": "2026-11-10",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
       "slug": "qcom",
       "ticker": "QCOM",
       "aliases": [],
@@ -1699,23 +1716,6 @@
       "sells": 13,
       "lastTx": "2026-11-06",
       "lastFiling": "2026-12-01",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "wday",
-      "ticker": "WDAY",
-      "aliases": [],
-      "company": "Workday, Inc.",
-      "trades": 25,
-      "members": 8,
-      "buys": 14,
-      "sells": 11,
-      "lastTx": "2026-08-18",
-      "lastFiling": "2026-11-23",
       "indexable": true,
       "industry": {
         "key": "tech",
@@ -1761,12 +1761,12 @@
       "ticker": "DELL",
       "aliases": [],
       "company": "Dell Technologies Inc.",
-      "trades": 20,
-      "members": 8,
-      "buys": 12,
+      "trades": 21,
+      "members": 9,
+      "buys": 13,
       "sells": 8,
-      "lastTx": "2026-06-04",
-      "lastFiling": "2026-07-21",
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-15",
       "indexable": false,
       "industry": {
         "key": "tech",
@@ -1829,12 +1829,12 @@
       "ticker": "VRT",
       "aliases": [],
       "company": "Vertiv Holdings, LLC",
-      "trades": 13,
+      "trades": 14,
       "members": 6,
       "buys": 8,
-      "sells": 5,
-      "lastTx": "2026-03-27",
-      "lastFiling": "2026-07-21",
+      "sells": 6,
+      "lastTx": "2026-11-09",
+      "lastFiling": "2026-12-15",
       "indexable": false,
       "industry": {
         "key": "industrial",
@@ -1842,16 +1842,33 @@
       }
     },
     {
+      "slug": "be",
+      "ticker": "BE",
+      "aliases": [],
+      "company": "Bloom Energy Corporation",
+      "trades": 13,
+      "members": 4,
+      "buys": 9,
+      "sells": 4,
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-15",
+      "indexable": false,
+      "industry": {
+        "key": "energy",
+        "label": "Energy & utilities"
+      }
+    },
+    {
       "slug": "klac",
       "ticker": "KLAC",
       "aliases": [],
       "company": "KLA Corporation",
-      "trades": 11,
+      "trades": 12,
       "members": 7,
-      "buys": 6,
+      "buys": 7,
       "sells": 5,
-      "lastTx": "2026-11-06",
-      "lastFiling": "2026-12-01",
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-15",
       "indexable": false,
       "industry": {
         "key": "tech",
@@ -1893,23 +1910,6 @@
       }
     },
     {
-      "slug": "be",
-      "ticker": "BE",
-      "aliases": [],
-      "company": "Bloom Energy Corporation",
-      "trades": 11,
-      "members": 4,
-      "buys": 8,
-      "sells": 3,
-      "lastTx": "2026-07-28",
-      "lastFiling": "2026-08-21",
-      "indexable": false,
-      "industry": {
-        "key": "energy",
-        "label": "Energy & utilities"
-      }
-    },
-    {
       "slug": "smci",
       "ticker": "SMCI",
       "aliases": [],
@@ -1927,6 +1927,23 @@
       }
     },
     {
+      "slug": "spcx",
+      "ticker": "SPCX",
+      "aliases": [],
+      "company": "Space Exploration Technologies Corp.",
+      "trades": 11,
+      "members": 7,
+      "buys": 9,
+      "sells": 2,
+      "lastTx": "2026-11-17",
+      "lastFiling": "2026-12-15",
+      "indexable": false,
+      "industry": {
+        "key": "defense",
+        "label": "Defense & aerospace"
+      }
+    },
+    {
       "slug": "rok",
       "ticker": "ROK",
       "aliases": [],
@@ -1941,23 +1958,6 @@
       "industry": {
         "key": "industrial",
         "label": "Manufacturing"
-      }
-    },
-    {
-      "slug": "spcx",
-      "ticker": "SPCX",
-      "aliases": [],
-      "company": "Space Exploration Technologies Corp.",
-      "trades": 10,
-      "members": 7,
-      "buys": 9,
-      "sells": 1,
-      "lastTx": "2026-09-24",
-      "lastFiling": "2026-10-07",
-      "indexable": false,
-      "industry": {
-        "key": "defense",
-        "label": "Defense & aerospace"
       }
     },
     {

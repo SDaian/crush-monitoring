@@ -12,24 +12,24 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-12-15",
-    "price": 149.25,
-    "chg1d": 1.57,
-    "chg1w": 10.45,
-    "chg1m": 7.29,
-    "rsi14": 59.7,
-    "sma50": 142.96,
+    "asOf": "2026-12-16",
+    "price": 147.21,
+    "chg1d": -1.37,
+    "chg1w": 6.69,
+    "chg1m": 7.17,
+    "rsi14": 57.4,
+    "sma50": 142.47,
     "sma200": null,
-    "ema8": 141.99,
-    "ema21": 139.21,
-    "emaGap": 2.0,
-    "vsSma50": 4.4,
+    "ema8": 143.15,
+    "ema21": 139.94,
+    "emaGap": 2.3,
+    "vsSma50": 3.3,
     "vsSma200": null,
-    "relVol": 1.04,
+    "relVol": 1.15,
     "vol1y": null,
     "high52w": 211.39,
     "low52w": 108.27,
-    "rangePos": 40.0,
+    "rangePos": 38.0,
     "series": [
       {
         "d": "2026-06-12",
@@ -140,8 +140,8 @@
         "c": 144.76
       },
       {
-        "d": "2026-12-15",
-        "c": 149.25
+        "d": "2026-12-16",
+        "c": 147.21
       }
     ],
     "signals": [],
@@ -176,22 +176,33 @@
     }
   },
   "summary": {
-    "trades": 10,
+    "trades": 11,
     "members": 7,
     "congress": 7,
     "executive": 0,
     "whoLabel": "7 members of Congress",
     "buys": 9,
-    "sells": 1,
+    "sells": 2,
     "other": 0,
     "firstTx": "2026-06-12",
-    "lastTx": "2026-09-24",
-    "lastFiling": "2026-10-07",
+    "lastTx": "2026-11-17",
+    "lastFiling": "2026-12-15",
     "estBuyLabel": "$255K",
-    "estSellLabel": "$8K",
+    "estSellLabel": "$83K",
     "pctLate": 0
   },
   "topMembers": [
+    {
+      "name": "William R. Timmons IV",
+      "slug": "william-r-timmons-iv",
+      "party": "R",
+      "chamber": "House",
+      "trades": 3,
+      "buys": 2,
+      "sells": 1,
+      "estLabel": "$225K",
+      "hasPage": false
+    },
     {
       "name": "Maria Elvira Salazar",
       "slug": "maria-elvira-salazar",
@@ -201,17 +212,6 @@
       "buys": 2,
       "sells": 1,
       "estLabel": "$24K",
-      "hasPage": false
-    },
-    {
-      "name": "William R. Timmons IV",
-      "slug": "william-r-timmons-iv",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 2,
-      "sells": 0,
-      "estLabel": "$150K",
       "hasPage": false
     },
     {
@@ -271,6 +271,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "William R. Timmons IV",
+      "memberSlug": "william-r-timmons-iv",
+      "hasPage": false,
+      "party": "R",
+      "side": "SELL",
+      "amountBucket": "$50K – $100K",
+      "txDate": "2026-11-17",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf"
+    },
     {
       "member": "Maria Elvira Salazar",
       "memberSlug": "maria-elvira-salazar",
@@ -392,19 +404,19 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034949.pdf"
     }
   ],
-  "tradesShown": 10,
+  "tradesShown": 11,
   "faq": [
     {
       "q": "Who in Congress has traded SPCX stock?",
-      "a": "7 members of Congress have disclosed 10 SPCX trades since June 2026. The most active is Maria Elvira Salazar, with 3 trades, followed by William R. Timmons IV and Daniel Meuser. Each trade on this page links to the official filing it came from."
+      "a": "7 members of Congress have disclosed 11 SPCX trades since June 2026. The most active is William R. Timmons IV, with 3 trades, followed by Maria Elvira Salazar and Daniel Meuser. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling SPCX?",
-      "a": "Of the 10 disclosed SPCX trades, 9 were buys and 1 were sells. By the midpoint of each filed amount bracket, the buying comes to about $255K and the selling to about $8K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 11 disclosed SPCX trades, 9 were buys and 2 were sells. By the midpoint of each filed amount bracket, the buying comes to about $255K and the selling to about $83K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are SPCX trades disclosed?",
-      "a": "None of the 10 disclosed SPCX trades was filed late: each arrived within the STOCK Act's 45-day legal maximum. The newest trade is dated Sep 24, 2026, and the newest filing arrived on Oct 7, 2026."
+      "a": "None of the 11 disclosed SPCX trades was filed late: each arrived within the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 17, 2026, and the newest filing arrived on Dec 15, 2026."
     }
   ]
 }

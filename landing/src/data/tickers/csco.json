@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-15",
-    "price": 118.44,
-    "chg1d": -0.48,
-    "chg1w": 1.22,
-    "chg1m": 23.84,
-    "rsi14": 66.1,
-    "sma50": 105.86,
-    "sma200": 104.89,
-    "ema8": 115.15,
-    "ema21": 108.81,
-    "emaGap": 5.82,
-    "vsSma50": 11.9,
-    "vsSma200": 12.9,
-    "relVol": 1.18,
+    "asOf": "2026-12-16",
+    "price": 120.15,
+    "chg1d": 1.44,
+    "chg1w": -0.35,
+    "chg1m": 27.12,
+    "rsi14": 67.8,
+    "sma50": 105.9,
+    "sma200": 105.09,
+    "ema8": 116.26,
+    "ema21": 109.84,
+    "emaGap": 5.84,
+    "vsSma50": 13.5,
+    "vsSma200": 14.3,
+    "relVol": 1.13,
     "vol1y": 39.5,
     "high52w": 130.0,
     "low52w": 73.35,
-    "rangePos": 80.0,
+    "rangePos": 83.0,
     "series": [
       {
         "d": "2025-12-26",
@@ -236,17 +236,17 @@
         "c": 117.58
       },
       {
-        "d": "2026-12-15",
-        "c": 118.44
+        "d": "2026-12-16",
+        "c": 120.15
       }
     ],
     "signals": [],
     "score": {
       "label": "Strong Buy",
-      "buys": 6,
-      "sells": 0,
+      "buys": 5,
+      "sells": 1,
       "holds": 1,
-      "ratio": 0.857
+      "ratio": 0.571
     },
     "votes": {
       "ema_cross": {
@@ -274,25 +274,25 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 38,
+    "trades": 39,
     "members": 19,
     "congress": 18,
     "executive": 1,
     "whoLabel": "18 members of Congress and 1 executive-branch filer",
     "buys": 16,
-    "sells": 22,
+    "sells": 23,
     "other": 0,
     "firstTx": "2023-03-15",
     "lastTx": "2026-11-24",
-    "lastFiling": "2026-12-03",
+    "lastFiling": "2026-12-15",
     "estBuyLabel": "$269K",
-    "estSellLabel": "$292K",
+    "estSellLabel": "$300K",
     "pctLate": 18
   },
   "topMembers": [
@@ -330,6 +330,17 @@
       "hasPage": false
     },
     {
+      "name": "Gilbert Ray Cisneros, Jr.",
+      "slug": "gilbert-ray-cisneros-jr",
+      "party": "D",
+      "chamber": "House",
+      "trades": 3,
+      "buys": 2,
+      "sells": 1,
+      "estLabel": "$24K",
+      "hasPage": true
+    },
+    {
       "name": "Harriet M. Hageman",
       "slug": "harriet-m-hageman",
       "party": "R",
@@ -339,17 +350,6 @@
       "sells": 3,
       "estLabel": "$24K",
       "hasPage": false
-    },
-    {
-      "name": "Gilbert Ray Cisneros, Jr.",
-      "slug": "gilbert-ray-cisneros-jr",
-      "party": "D",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 2,
-      "sells": 0,
-      "estLabel": "$16K",
-      "hasPage": true
     },
     {
       "name": "John Boozman",
@@ -419,6 +419,18 @@
       "filedDate": "2026-12-03",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
+    },
+    {
+      "member": "Gilbert Ray Cisneros, Jr.",
+      "memberSlug": "gilbert-ray-cisneros-jr",
+      "hasPage": true,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
     },
     {
       "member": "Maria Elvira Salazar",
@@ -695,33 +707,21 @@
       "filedDate": "2025-11-22",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033421.pdf"
-    },
-    {
-      "member": "Val T. Hoyle",
-      "memberSlug": "val-t-hoyle",
-      "hasPage": false,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-09-23",
-      "filedDate": "2025-10-10",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032211.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded CSCO stock?",
-      "a": "18 members of Congress and 1 executive-branch filer have disclosed 38 CSCO trades since March 2023. The most active is Maria Elvira Salazar, with 6 trades, followed by Richard McCormick and Jared Moskowitz. Each trade on this page links to the official filing it came from."
+      "a": "18 members of Congress and 1 executive-branch filer have disclosed 39 CSCO trades since March 2023. The most active is Maria Elvira Salazar, with 6 trades, followed by Richard McCormick and Jared Moskowitz. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling CSCO?",
-      "a": "Of the 38 disclosed CSCO trades, 16 were buys and 22 were sells. By the midpoint of each filed amount bracket, the buying comes to about $269K and the selling to about $292K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 39 disclosed CSCO trades, 16 were buys and 23 were sells. By the midpoint of each filed amount bracket, the buying comes to about $269K and the selling to about $300K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are CSCO trades disclosed?",
-      "a": "18% of the disclosed CSCO trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 24, 2026, and the newest filing arrived on Dec 3, 2026."
+      "a": "18% of the disclosed CSCO trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 24, 2026, and the newest filing arrived on Dec 15, 2026."
     }
   ]
 }

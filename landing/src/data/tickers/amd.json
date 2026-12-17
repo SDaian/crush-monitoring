@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-15",
-    "price": 415.79,
-    "chg1d": 1.78,
-    "chg1w": -0.76,
-    "chg1m": -22.15,
-    "rsi14": 43.0,
-    "sma50": 502.86,
-    "sma200": 447.94,
-    "ema8": 424.05,
-    "ema21": 447.38,
-    "emaGap": -5.22,
-    "vsSma50": -17.3,
-    "vsSma200": -7.2,
-    "relVol": 0.68,
-    "vol1y": 77.2,
+    "asOf": "2026-12-16",
+    "price": 454.45,
+    "chg1d": 9.3,
+    "chg1w": 3.79,
+    "chg1m": -9.88,
+    "rsi14": 49.6,
+    "sma50": 498.96,
+    "sma200": 449.25,
+    "ema8": 430.8,
+    "ema21": 448.02,
+    "emaGap": -3.84,
+    "vsSma50": -8.9,
+    "vsSma200": 1.2,
+    "relVol": 0.87,
+    "vol1y": 77.6,
     "high52w": 649.42,
     "low52w": 190.95,
-    "rangePos": 49.0,
+    "rangePos": 57.0,
     "series": [
       {
         "d": "2025-12-26",
@@ -236,29 +236,29 @@
         "c": 420.28
       },
       {
-        "d": "2026-12-15",
-        "c": 415.79
+        "d": "2026-12-16",
+        "c": 454.45
       }
     ],
     "signals": [],
     "score": {
-      "label": "Strong Sell",
-      "buys": 1,
-      "sells": 5,
-      "holds": 1,
-      "ratio": -0.571
+      "label": "Hold",
+      "buys": 3,
+      "sells": 2,
+      "holds": 2,
+      "ratio": 0.143
     },
     "votes": {
       "ema_cross": {
-        "vote": -1,
-        "muted": false
+        "vote": 0,
+        "muted": true
       },
       "vs_sma50": {
         "vote": -1,
         "muted": false
       },
       "vs_sma200": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "sma50_vs_200": {
@@ -274,24 +274,24 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 52,
+    "trades": 53,
     "members": 16,
     "congress": 16,
     "executive": 0,
     "whoLabel": "16 members of Congress",
-    "buys": 38,
+    "buys": 39,
     "sells": 14,
     "other": 0,
     "firstTx": "2024-03-11",
-    "lastTx": "2026-10-14",
-    "lastFiling": "2026-11-23",
-    "estBuyLabel": "$683K",
+    "lastTx": "2026-11-20",
+    "lastFiling": "2026-12-15",
+    "estBuyLabel": "$691K",
     "estSellLabel": "$387K",
     "pctLate": 13
   },
@@ -301,10 +301,10 @@
       "slug": "gilbert-ray-cisneros-jr",
       "party": "D",
       "chamber": "House",
-      "trades": 10,
-      "buys": 7,
+      "trades": 11,
+      "buys": 8,
       "sells": 3,
-      "estLabel": "$154K",
+      "estLabel": "$162K",
       "hasPage": true
     },
     {
@@ -408,6 +408,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "Gilbert Ray Cisneros, Jr.",
+      "memberSlug": "gilbert-ray-cisneros-jr",
+      "hasPage": true,
+      "party": "D",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
     {
       "member": "Harriet M. Hageman",
       "memberSlug": "harriet-m-hageman",
@@ -695,33 +707,21 @@
       "filedDate": "2025-09-17",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032091.pdf"
-    },
-    {
-      "member": "Cleo Fields",
-      "memberSlug": "cleo-fields",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-08-15",
-      "filedDate": "2025-09-03",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031017.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded AMD stock?",
-      "a": "16 members of Congress have disclosed 52 AMD trades since March 2024. The most active is Gilbert Ray Cisneros, Jr., with 10 trades, followed by Marjorie Taylor Greene and Lisa C. McClain. Each trade on this page links to the official filing it came from."
+      "a": "16 members of Congress have disclosed 53 AMD trades since March 2024. The most active is Gilbert Ray Cisneros, Jr., with 11 trades, followed by Marjorie Taylor Greene and Lisa C. McClain. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling AMD?",
-      "a": "Of the 52 disclosed AMD trades, 38 were buys and 14 were sells. By the midpoint of each filed amount bracket, the buying comes to about $683K and the selling to about $387K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 53 disclosed AMD trades, 39 were buys and 14 were sells. By the midpoint of each filed amount bracket, the buying comes to about $691K and the selling to about $387K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are AMD trades disclosed?",
-      "a": "13% of the disclosed AMD trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 14, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "13% of the disclosed AMD trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 15, 2026."
     }
   ]
 }

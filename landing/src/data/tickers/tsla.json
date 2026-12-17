@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-15",
-    "price": 366.18,
-    "chg1d": 1.0,
-    "chg1w": 0.41,
-    "chg1m": -6.16,
-    "rsi14": 45.4,
-    "sma50": 381.62,
-    "sma200": 379.43,
-    "ema8": 367.31,
-    "ema21": 377.55,
-    "emaGap": -2.71,
-    "vsSma50": -4.0,
-    "vsSma200": -3.5,
-    "relVol": 0.86,
-    "vol1y": 49.0,
+    "asOf": "2026-12-16",
+    "price": 363.56,
+    "chg1d": -0.72,
+    "chg1w": 4.17,
+    "chg1m": -4.26,
+    "rsi14": 44.5,
+    "sma50": 381.28,
+    "sma200": 379.28,
+    "ema8": 366.48,
+    "ema21": 376.28,
+    "emaGap": -2.6,
+    "vsSma50": -4.6,
+    "vsSma200": -4.1,
+    "relVol": 0.75,
+    "vol1y": 48.9,
     "high52w": 489.88,
     "low52w": 298.32,
-    "rangePos": 35.0,
+    "rangePos": 34.0,
     "series": [
       {
         "d": "2025-12-26",
@@ -236,8 +236,8 @@
         "c": 349.17
       },
       {
-        "d": "2026-12-15",
-        "c": 366.18
+        "d": "2026-12-16",
+        "c": 363.56
       }
     ],
     "signals": [],
@@ -280,18 +280,18 @@
     }
   },
   "summary": {
-    "trades": 62,
+    "trades": 63,
     "members": 15,
     "congress": 14,
     "executive": 1,
     "whoLabel": "14 members of Congress and 1 executive-branch filer",
-    "buys": 38,
+    "buys": 39,
     "sells": 24,
     "other": 0,
     "firstTx": "2024-10-29",
-    "lastTx": "2026-10-02",
-    "lastFiling": "2026-11-23",
-    "estBuyLabel": "$353K",
+    "lastTx": "2026-11-20",
+    "lastFiling": "2026-12-15",
+    "estBuyLabel": "$361K",
     "estSellLabel": "$433K",
     "pctLate": 11
   },
@@ -312,10 +312,10 @@
       "slug": "gilbert-ray-cisneros-jr",
       "party": "D",
       "chamber": "House",
-      "trades": 10,
-      "buys": 7,
+      "trades": 11,
+      "buys": 8,
       "sells": 3,
-      "estLabel": "$105K",
+      "estLabel": "$113K",
       "hasPage": true
     },
     {
@@ -408,6 +408,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "Gilbert Ray Cisneros, Jr.",
+      "memberSlug": "gilbert-ray-cisneros-jr",
+      "hasPage": true,
+      "party": "D",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
     {
       "member": "Pete Sessions",
       "memberSlug": "pete-sessions",
@@ -695,33 +707,21 @@
       "filedDate": "2025-07-16",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030621.pdf"
-    },
-    {
-      "member": "Robert P. Bresnahan, Jr.",
-      "memberSlug": "robert-p-bresnahan-jr",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-06-05",
-      "filedDate": "2025-07-08",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030635.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded TSLA stock?",
-      "a": "14 members of Congress and 1 executive-branch filer have disclosed 62 TSLA trades since October 2024. The most active is Josh Gottheimer, with 13 trades, followed by Gilbert Ray Cisneros, Jr. and Robert P. Bresnahan, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "14 members of Congress and 1 executive-branch filer have disclosed 63 TSLA trades since October 2024. The most active is Josh Gottheimer, with 13 trades, followed by Gilbert Ray Cisneros, Jr. and Robert P. Bresnahan, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling TSLA?",
-      "a": "Of the 62 disclosed TSLA trades, 38 were buys and 24 were sells. By the midpoint of each filed amount bracket, the buying comes to about $353K and the selling to about $433K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 63 disclosed TSLA trades, 39 were buys and 24 were sells. By the midpoint of each filed amount bracket, the buying comes to about $361K and the selling to about $433K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are TSLA trades disclosed?",
-      "a": "11% of the disclosed TSLA trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 2, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "11% of the disclosed TSLA trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 15, 2026."
     }
   ]
 }

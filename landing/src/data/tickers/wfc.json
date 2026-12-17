@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-15",
-    "price": 73.23,
-    "chg1d": -0.96,
-    "chg1w": -7.77,
-    "chg1m": -14.9,
-    "rsi14": 23.3,
-    "sma50": 82.02,
-    "sma200": 82.54,
-    "ema8": 76.65,
-    "ema21": 79.34,
-    "emaGap": -3.39,
-    "vsSma50": -10.7,
-    "vsSma200": -11.3,
-    "relVol": 1.42,
-    "vol1y": 26.2,
+    "asOf": "2026-12-16",
+    "price": 74.24,
+    "chg1d": 1.38,
+    "chg1w": -6.46,
+    "chg1m": -12.49,
+    "rsi14": 29.0,
+    "sma50": 81.88,
+    "sma200": 82.5,
+    "ema8": 76.12,
+    "ema21": 78.88,
+    "emaGap": -3.51,
+    "vsSma50": -9.3,
+    "vsSma200": -10.0,
+    "relVol": 1.82,
+    "vol1y": 26.3,
     "high52w": 96.39,
     "low52w": 73.23,
-    "rangePos": 0.0,
+    "rangePos": 4.0,
     "series": [
       {
         "d": "2025-12-26",
@@ -236,18 +236,11 @@
         "c": 75.61
       },
       {
-        "d": "2026-12-15",
-        "c": 73.23
+        "d": "2026-12-16",
+        "c": 74.24
       }
     ],
-    "signals": [
-      {
-        "type": "new_52w_low",
-        "asof": "2026-12-15",
-        "label": "New 52-week low",
-        "dir": "bear"
-      }
-    ],
+    "signals": [],
     "score": {
       "label": "Strong Sell",
       "buys": 1,
@@ -287,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 30,
+    "trades": 31,
     "members": 14,
     "congress": 14,
     "executive": 0,
     "whoLabel": "14 members of Congress",
     "buys": 19,
-    "sells": 11,
+    "sells": 12,
     "other": 0,
     "firstTx": "2024-10-23",
     "lastTx": "2026-12-01",
     "lastFiling": "2026-12-15",
     "estBuyLabel": "$250K",
-    "estSellLabel": "$204K",
-    "pctLate": 17
+    "estSellLabel": "$212K",
+    "pctLate": 16
   },
   "topMembers": [
     {
@@ -315,6 +308,17 @@
       "hasPage": false
     },
     {
+      "name": "Gilbert Ray Cisneros, Jr.",
+      "slug": "gilbert-ray-cisneros-jr",
+      "party": "D",
+      "chamber": "House",
+      "trades": 4,
+      "buys": 2,
+      "sells": 2,
+      "estLabel": "$32K",
+      "hasPage": true
+    },
+    {
       "name": "Julie Johnson",
       "slug": "julie-johnson",
       "party": "D",
@@ -324,17 +328,6 @@
       "sells": 3,
       "estLabel": "$32K",
       "hasPage": false
-    },
-    {
-      "name": "Gilbert Ray Cisneros, Jr.",
-      "slug": "gilbert-ray-cisneros-jr",
-      "party": "D",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 2,
-      "sells": 1,
-      "estLabel": "$24K",
-      "hasPage": true
     },
     {
       "name": "Val T. Hoyle",
@@ -426,6 +419,18 @@
       "filedDate": "2026-12-15",
       "daysLate": 0,
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/"
+    },
+    {
+      "member": "Gilbert Ray Cisneros, Jr.",
+      "memberSlug": "gilbert-ray-cisneros-jr",
+      "hasPage": true,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
     },
     {
       "member": "Gilbert Ray Cisneros, Jr.",
@@ -702,33 +707,21 @@
       "filedDate": "2025-03-12",
       "daysLate": 0,
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/07155f69-e46a-49db-8341-66a2fab74c3c/"
-    },
-    {
-      "member": "Julie Johnson",
-      "memberSlug": "julie-johnson",
-      "hasPage": false,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-02-12",
-      "filedDate": "2025-03-12",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027936.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded WFC stock?",
-      "a": "14 members of Congress have disclosed 30 WFC trades since October 2024. The most active is Mitch McConnell, with 9 trades, followed by Julie Johnson and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "14 members of Congress have disclosed 31 WFC trades since October 2024. The most active is Mitch McConnell, with 9 trades, followed by Gilbert Ray Cisneros, Jr. and Julie Johnson. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling WFC?",
-      "a": "Of the 30 disclosed WFC trades, 19 were buys and 11 were sells. By the midpoint of each filed amount bracket, the buying comes to about $250K and the selling to about $204K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 31 disclosed WFC trades, 19 were buys and 12 were sells. By the midpoint of each filed amount bracket, the buying comes to about $250K and the selling to about $212K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are WFC trades disclosed?",
-      "a": "17% of the disclosed WFC trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 1, 2026, and the newest filing arrived on Dec 15, 2026."
+      "a": "16% of the disclosed WFC trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 1, 2026, and the newest filing arrived on Dec 15, 2026."
     }
   ]
 }
