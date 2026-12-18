@@ -14,24 +14,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-16",
-    "price": 266.0,
-    "chg1d": 1.31,
-    "chg1w": -5.85,
-    "chg1m": -6.25,
-    "rsi14": 37.1,
-    "sma50": 300.22,
-    "sma200": 334.4,
-    "ema8": 271.94,
-    "ema21": 280.26,
-    "emaGap": -2.97,
-    "vsSma50": -11.4,
-    "vsSma200": -20.5,
-    "relVol": 0.92,
-    "vol1y": 34.7,
+    "asOf": "2026-12-17",
+    "price": 279.92,
+    "chg1d": 5.23,
+    "chg1w": 2.92,
+    "chg1m": -0.1,
+    "rsi14": 47.7,
+    "sma50": 298.81,
+    "sma200": 334.28,
+    "ema8": 273.71,
+    "ema21": 280.23,
+    "emaGap": -2.33,
+    "vsSma50": -6.3,
+    "vsSma200": -16.3,
+    "relVol": 0.95,
+    "vol1y": 35.1,
     "high52w": 402.62,
     "low52w": 262.57,
-    "rangePos": 2.0,
+    "rangePos": 12.0,
     "series": [
       {
         "d": "2025-12-26",
@@ -238,17 +238,17 @@
         "c": 268.85
       },
       {
-        "d": "2026-12-16",
-        "c": 266.0
+        "d": "2026-12-17",
+        "c": 279.92
       }
     ],
     "signals": [],
     "score": {
       "label": "Strong Sell",
-      "buys": 0,
-      "sells": 6,
+      "buys": 1,
+      "sells": 5,
       "holds": 1,
-      "ratio": -0.857
+      "ratio": -0.571
     },
     "votes": {
       "ema_cross": {
@@ -276,26 +276,26 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 172,
-    "members": 44,
-    "congress": 43,
+    "trades": 174,
+    "members": 45,
+    "congress": 44,
     "executive": 1,
-    "whoLabel": "43 members of Congress and 1 executive-branch filer",
-    "buys": 92,
+    "whoLabel": "44 members of Congress and 1 executive-branch filer",
+    "buys": 94,
     "sells": 80,
     "other": 0,
     "firstTx": "2024-08-07",
-    "lastTx": "2026-11-06",
-    "lastFiling": "2026-12-01",
+    "lastTx": "2026-11-20",
+    "lastFiling": "2026-12-16",
     "estBuyLabel": "$4.6M",
     "estSellLabel": "$8.4M",
-    "pctLate": 15
+    "pctLate": 14
   },
   "topMembers": [
     {
@@ -410,6 +410,30 @@
     }
   ],
   "trades": [
+    {
+      "member": "Grace Meng",
+      "memberSlug": "grace-meng",
+      "hasPage": false,
+      "party": "D",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-16",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+    },
+    {
+      "member": "Grace Meng",
+      "memberSlug": "grace-meng",
+      "hasPage": false,
+      "party": "D",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-20",
+      "filedDate": "2026-12-16",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+    },
     {
       "member": "William R. Keating",
       "memberSlug": "william-r-keating",
@@ -685,45 +709,21 @@
       "filedDate": "2026-06-17",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034807.pdf"
-    },
-    {
-      "member": "Cleo Fields",
-      "memberSlug": "cleo-fields",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-06-15",
-      "filedDate": "2026-06-26",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034800.pdf"
-    },
-    {
-      "member": "David J. Taylor",
-      "memberSlug": "david-j-taylor",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-06-05",
-      "filedDate": "2026-06-12",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034780.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded GOOGL and GOOG stock?",
-      "a": "43 members of Congress and 1 executive-branch filer have disclosed 172 GOOGL and GOOG trades since August 2024. The most active is Cleo Fields, with 28 trades, followed by David J. Taylor and Lisa C. McClain. Each trade on this page links to the official filing it came from."
+      "a": "44 members of Congress and 1 executive-branch filer have disclosed 174 GOOGL and GOOG trades since August 2024. The most active is Cleo Fields, with 28 trades, followed by David J. Taylor and Lisa C. McClain. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling GOOGL and GOOG?",
-      "a": "Of the 172 disclosed GOOGL and GOOG trades, 92 were buys and 80 were sells. By the midpoint of each filed amount bracket, the buying comes to about $4.6M and the selling to about $8.4M. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 174 disclosed GOOGL and GOOG trades, 94 were buys and 80 were sells. By the midpoint of each filed amount bracket, the buying comes to about $4.6M and the selling to about $8.4M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are GOOGL and GOOG trades disclosed?",
-      "a": "15% of the disclosed GOOGL and GOOG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
+      "a": "14% of the disclosed GOOGL and GOOG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 16, 2026."
     }
   ]
 }

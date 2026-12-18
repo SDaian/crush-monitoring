@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-16",
-    "price": 792.94,
-    "chg1d": 2.48,
-    "chg1w": -2.85,
-    "chg1m": -11.06,
-    "rsi14": 40.3,
-    "sma50": 863.65,
-    "sma200": 945.51,
-    "ema8": 795.37,
-    "ema21": 820.13,
-    "emaGap": -3.02,
-    "vsSma50": -8.2,
-    "vsSma200": -16.1,
-    "relVol": 0.99,
-    "vol1y": 33.9,
+    "asOf": "2026-12-17",
+    "price": 814.51,
+    "chg1d": 2.72,
+    "chg1w": 3.02,
+    "chg1m": -7.18,
+    "rsi14": 46.4,
+    "sma50": 862.2,
+    "sma200": 945.25,
+    "ema8": 799.62,
+    "ema21": 819.62,
+    "emaGap": -2.44,
+    "vsSma50": -5.5,
+    "vsSma200": -13.8,
+    "relVol": 0.76,
+    "vol1y": 34.0,
     "high52w": 1152.07,
     "low52w": 773.76,
-    "rangePos": 5.0,
+    "rangePos": 11.0,
     "series": [
       {
         "d": "2025-12-26",
@@ -236,17 +236,17 @@
         "c": 792.53
       },
       {
-        "d": "2026-12-16",
-        "c": 792.94
+        "d": "2026-12-17",
+        "c": 814.51
       }
     ],
     "signals": [],
     "score": {
       "label": "Strong Sell",
-      "buys": 0,
-      "sells": 6,
+      "buys": 1,
+      "sells": 5,
       "holds": 1,
-      "ratio": -0.857
+      "ratio": -0.571
     },
     "votes": {
       "ema_cross": {
@@ -274,7 +274,7 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       }
     }

@@ -1,10 +1,10 @@
 {
   "_comment": "Generated from real official disclosures by congress/landing_data.py (daily Action). Do not edit by hand. 'filedDaysLate' counts days past the STOCK Act's 45-day statutory maximum; 0 = on time.",
   "windowDays": 45,
-  "from": "2026-10-31",
-  "to": "2026-12-15",
-  "members": 17,
-  "buys": 219,
+  "from": "2026-11-01",
+  "to": "2026-12-16",
+  "members": 18,
+  "buys": 218,
   "options": 3,
   "companies": 132,
   "rows": [
@@ -95,6 +95,32 @@
       "lastFiling": "2026-12-04"
     },
     {
+      "ticker": "GOOGL",
+      "tickerLabel": "GOOGL and GOOG",
+      "slug": "googl",
+      "company": "Alphabet Inc.",
+      "members": 3,
+      "buyers": [
+        {
+          "name": "David J. Taylor",
+          "slug": null
+        },
+        {
+          "name": "Grace Meng",
+          "slug": null
+        },
+        {
+          "name": "Harriet M. Hageman",
+          "slug": null
+        }
+      ],
+      "buys": 5,
+      "options": 0,
+      "estLabel": "$40K",
+      "est": 40002,
+      "lastFiling": "2026-12-16"
+    },
+    {
       "ticker": "AVGO",
       "tickerLabel": "AVGO",
       "slug": "avgo",
@@ -165,28 +191,6 @@
       "lastFiling": "2026-12-15"
     },
     {
-      "ticker": "MU",
-      "tickerLabel": "MU",
-      "slug": "mu",
-      "company": "Micron Technology, Inc.",
-      "members": 2,
-      "buyers": [
-        {
-          "name": "John J. McGuire III",
-          "slug": "john-j-mcguire-iii"
-        },
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        }
-      ],
-      "buys": 5,
-      "options": 0,
-      "estLabel": "$40K",
-      "est": 40002,
-      "lastFiling": "2026-12-08"
-    },
-    {
       "ticker": "AAPL",
       "tickerLabel": "AAPL",
       "slug": "aapl",
@@ -229,28 +233,6 @@
       "estLabel": "$24K",
       "est": 24002,
       "lastFiling": "2026-12-08"
-    },
-    {
-      "ticker": "GOOGL",
-      "tickerLabel": "GOOGL and GOOG",
-      "slug": "googl",
-      "company": "Alphabet Inc.",
-      "members": 2,
-      "buyers": [
-        {
-          "name": "David J. Taylor",
-          "slug": null
-        },
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        }
-      ],
-      "buys": 3,
-      "options": 0,
-      "estLabel": "$24K",
-      "est": 24002,
-      "lastFiling": "2026-11-23"
     },
     {
       "ticker": "META",
@@ -429,6 +411,28 @@
       "lastFiling": "2026-12-08"
     },
     {
+      "ticker": "MU",
+      "tickerLabel": "MU",
+      "slug": "mu",
+      "company": "Micron Technology, Inc.",
+      "members": 2,
+      "buyers": [
+        {
+          "name": "Harriet M. Hageman",
+          "slug": null
+        },
+        {
+          "name": "John J. McGuire III",
+          "slug": "john-j-mcguire-iii"
+        }
+      ],
+      "buys": 2,
+      "options": 0,
+      "estLabel": "$16K",
+      "est": 16001,
+      "lastFiling": "2026-12-08"
+    },
+    {
       "ticker": "NOW",
       "tickerLabel": "NOW",
       "slug": "now",
@@ -490,7 +494,7 @@
   "faq": [
     {
       "q": "What stocks is Congress buying?",
-      "a": "In filings from the last 45 days, to Dec 15, 2026, 17 members of Congress disclosed 219 purchases, 3 of them options, across 132 companies. The stocks bought by the most members were MSFT (5 members), NVDA (3 members) and PG (3 members). Filings arrive up to 45 days after the trade: this is recent disclosure, not live trading."
+      "a": "In filings from the last 45 days, to Dec 16, 2026, 18 members of Congress disclosed 218 purchases, 3 of them options, across 132 companies. The stocks bought by the most members were MSFT (5 members), NVDA (3 members) and PG (3 members). Filings arrive up to 45 days after the trade: this is recent disclosure, not live trading."
     },
     {
       "q": "What is the largest stock purchase Congress disclosed recently?",
