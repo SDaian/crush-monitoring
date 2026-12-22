@@ -12,29 +12,25 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-18",
-    "price": 302.22,
-    "chg1d": 1.38,
-    "chg1w": 0.57,
-    "chg1m": -4.18,
-    "rsi14": 45.1,
-    "sma50": 313.66,
-    "sma200": 320.7,
-    "ema8": 299.79,
-    "ema21": 305.71,
-    "emaGap": -1.94,
-    "vsSma50": -3.6,
-    "vsSma200": -5.8,
-    "relVol": 1.94,
+    "asOf": "2026-12-21",
+    "price": 299.53,
+    "chg1d": -0.89,
+    "chg1w": -0.19,
+    "chg1m": -3.72,
+    "rsi14": 42.9,
+    "sma50": 313.49,
+    "sma200": 320.69,
+    "ema8": 299.73,
+    "ema21": 305.15,
+    "emaGap": -1.78,
+    "vsSma50": -4.5,
+    "vsSma200": -6.6,
+    "relVol": 1.32,
     "vol1y": 26.1,
     "high52w": 383.56,
     "low52w": 289.07,
-    "rangePos": 14.0,
+    "rangePos": 11.0,
     "series": [
-      {
-        "d": "2025-12-26",
-        "c": 381.05
-      },
       {
         "d": "2026-01-02",
         "c": 372.73
@@ -238,15 +234,19 @@
       {
         "d": "2026-12-18",
         "c": 302.22
+      },
+      {
+        "d": "2026-12-21",
+        "c": 299.53
       }
     ],
     "signals": [],
     "score": {
       "label": "Strong Sell",
-      "buys": 1,
-      "sells": 5,
+      "buys": 0,
+      "sells": 6,
       "holds": 1,
-      "ratio": -0.571
+      "ratio": -0.857
     },
     "votes": {
       "ema_cross": {
@@ -274,24 +274,24 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 27,
-    "members": 12,
-    "congress": 12,
+    "trades": 28,
+    "members": 13,
+    "congress": 13,
     "executive": 0,
-    "whoLabel": "12 members of Congress",
-    "buys": 17,
+    "whoLabel": "13 members of Congress",
+    "buys": 18,
     "sells": 10,
     "other": 0,
     "firstTx": "2025-02-05",
-    "lastTx": "2026-05-08",
-    "lastFiling": "2026-07-21",
-    "estBuyLabel": "$210K",
+    "lastTx": "2026-12-11",
+    "lastFiling": "2026-12-18",
+    "estBuyLabel": "$218K",
     "estSellLabel": "$154K",
     "pctLate": 7
   },
@@ -396,18 +396,30 @@
       "hasPage": true
     },
     {
-      "name": "Marjorie Taylor Greene",
-      "slug": "marjorie-taylor-greene",
+      "name": "Dan Newhouse",
+      "slug": "dan-newhouse",
       "party": "R",
       "chamber": "House",
       "trades": 1,
       "buys": 1,
       "sells": 0,
       "estLabel": "$8K",
-      "hasPage": true
+      "hasPage": false
     }
   ],
   "trades": [
+    {
+      "member": "Dan Newhouse",
+      "memberSlug": "dan-newhouse",
+      "hasPage": false,
+      "party": "R",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-12-11",
+      "filedDate": "2026-12-18",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+    },
     {
       "member": "Rick W. Allen",
       "memberSlug": "rick-w-allen",
@@ -695,33 +707,21 @@
       "filedDate": "2025-04-11",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029038.pdf"
-    },
-    {
-      "member": "Bruce Westerman",
-      "memberSlug": "bruce-westerman",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-03-03",
-      "filedDate": "2025-04-16",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030146.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded AXP stock?",
-      "a": "12 members of Congress have disclosed 27 AXP trades since February 2025. The most active is Jefferson Shreve, with 4 trades, followed by Jared Moskowitz and Lisa C. McClain. Each trade on this page links to the official filing it came from."
+      "a": "13 members of Congress have disclosed 28 AXP trades since February 2025. The most active is Jefferson Shreve, with 4 trades, followed by Jared Moskowitz and Lisa C. McClain. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling AXP?",
-      "a": "Of the 27 disclosed AXP trades, 17 were buys and 10 were sells. By the midpoint of each filed amount bracket, the buying comes to about $210K and the selling to about $154K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 28 disclosed AXP trades, 18 were buys and 10 were sells. By the midpoint of each filed amount bracket, the buying comes to about $218K and the selling to about $154K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are AXP trades disclosed?",
-      "a": "7% of the disclosed AXP trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated May 8, 2026, and the newest filing arrived on Jul 21, 2026."
+      "a": "7% of the disclosed AXP trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 18, 2026."
     }
   ]
 }

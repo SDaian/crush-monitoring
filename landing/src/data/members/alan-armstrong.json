@@ -8264,7 +8264,7 @@
         "expiration": null,
         "contracts": null,
         "firstBuy": null,
-        "tickerSlug": null
+        "tickerSlug": "cat"
       },
       {
         "kind": "stock",
@@ -8482,10 +8482,10 @@
   "performance": {
     "available": true,
     "benchLabel": "S&P 500",
-    "asofDate": "2026-12-18",
+    "asofDate": "2026-12-21",
     "kpis": {
-      "medianPct": 10.8,
-      "medianBenchPct": 14.7,
+      "medianPct": 12.2,
+      "medianBenchPct": 15.4,
       "beat": 32,
       "beatOf": 72,
       "priced": 72,
@@ -8531,48 +8531,50 @@
         "2026-11-27",
         "2026-12-04",
         "2026-12-11",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ],
       "member": [
         100.0,
         103.5,
         105.8,
-        112.0,
-        112.7,
-        113.6,
-        117.5,
-        116.8,
-        119.8,
-        124.8,
-        120.3,
-        122.7,
-        123.9,
-        122.4,
-        124.4,
-        125.3,
-        121.8,
-        120.9,
+        112.1,
+        112.9,
+        114.1,
+        118.5,
+        117.7,
         121.1,
-        126.4,
-        128.2,
-        126.4,
-        126.6,
-        127.2,
-        126.4,
-        126.4,
-        128.1,
-        127.9,
-        128.3,
-        123.4,
+        126.3,
+        121.3,
         123.8,
-        122.4,
-        118.4,
-        122.2,
-        110.4,
-        117.1,
+        125.1,
+        123.2,
+        125.1,
+        126.2,
+        122.6,
+        121.7,
+        121.6,
+        127.0,
+        128.8,
+        127.0,
+        127.3,
+        127.9,
+        127.2,
+        127.1,
+        129.1,
+        128.7,
+        128.9,
+        124.0,
+        124.3,
+        122.8,
         118.8,
-        114.9,
-        120.0
+        122.7,
+        110.8,
+        117.7,
+        119.3,
+        115.3,
+        120.5,
+        120.9
       ],
       "bench": [
         100.0,
@@ -8613,7 +8615,8 @@
         114.9,
         114.8,
         111.2,
-        114.7
+        114.7,
+        115.4
       ],
       "buys": 72
     },
@@ -8621,86 +8624,86 @@
       {
         "ticker": "ASML",
         "txDate": "2026-03-31",
-        "pct": 8.6,
-        "benchPct": 11.8,
-        "excess": -3.2
+        "pct": 6.6,
+        "benchPct": 12.5,
+        "excess": -5.9
       },
       {
         "ticker": "TSLA",
         "txDate": "2026-03-30",
-        "pct": 10.7,
-        "benchPct": 15.1,
-        "excess": -4.4
+        "pct": 10.2,
+        "benchPct": 15.7,
+        "excess": -5.5
       },
       {
         "ticker": "UBER",
         "txDate": "2026-03-30",
-        "pct": -14.4,
-        "benchPct": 15.1,
-        "excess": -29.5
+        "pct": -13.6,
+        "benchPct": 15.7,
+        "excess": -29.3
       },
       {
         "ticker": "GOOG",
         "txDate": "2026-03-30",
-        "pct": 2.0,
-        "benchPct": 15.1,
-        "excess": -13.1
+        "pct": 4.7,
+        "benchPct": 15.7,
+        "excess": -11.0
       },
       {
         "ticker": "AAPL",
         "txDate": "2026-03-30",
-        "pct": 37.0,
-        "benchPct": 15.1,
-        "excess": 21.9
+        "pct": 38.7,
+        "benchPct": 15.7,
+        "excess": 23.0
       },
       {
         "ticker": "ASML",
         "txDate": "2026-03-30",
-        "pct": 14.4,
-        "benchPct": 15.1,
-        "excess": -0.7
+        "pct": 12.3,
+        "benchPct": 15.7,
+        "excess": -3.4
       },
       {
         "ticker": "GS",
         "txDate": "2026-03-30",
-        "pct": 1.9,
-        "benchPct": 15.1,
-        "excess": -13.2
+        "pct": 1.6,
+        "benchPct": 15.7,
+        "excess": -14.1
       },
       {
         "ticker": "JNJ",
         "txDate": "2026-03-30",
-        "pct": 4.8,
-        "benchPct": 15.1,
-        "excess": -10.3
+        "pct": 4.9,
+        "benchPct": 15.7,
+        "excess": -10.8
       },
       {
         "ticker": "MSFT",
         "txDate": "2026-03-30",
-        "pct": 26.0,
-        "benchPct": 15.1,
-        "excess": 10.9
+        "pct": 27.8,
+        "benchPct": 15.7,
+        "excess": 12.1
       },
       {
         "ticker": "NVO",
         "txDate": "2026-03-30",
-        "pct": 9.1,
-        "benchPct": 15.1,
-        "excess": -6.0
+        "pct": 8.1,
+        "benchPct": 15.7,
+        "excess": -7.6
       },
       {
         "ticker": "NVDA",
         "txDate": "2026-03-30",
-        "pct": -14.5,
-        "benchPct": 15.1,
-        "excess": -29.6
+        "pct": -14.4,
+        "benchPct": 15.7,
+        "excess": -30.1
       },
       {
         "ticker": "MMM",
         "txDate": "2026-03-27",
-        "pct": 29.6,
-        "benchPct": 14.7,
-        "excess": 14.9
+        "pct": 29.5,
+        "benchPct": 15.4,
+        "excess": 14.1
       }
     ],
     "rowsOf": 72

@@ -12,29 +12,25 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-18",
-    "price": 491.71,
-    "chg1d": 9.25,
-    "chg1w": 9.63,
-    "chg1m": 25.79,
-    "rsi14": 72.2,
-    "sma50": 352.98,
-    "sma200": 403.94,
-    "ema8": 448.55,
-    "ema21": 419.44,
-    "emaGap": 6.94,
-    "vsSma50": 39.3,
-    "vsSma200": 21.7,
-    "relVol": 2.35,
-    "vol1y": 81.4,
+    "asOf": "2026-12-21",
+    "price": 496.16,
+    "chg1d": 0.91,
+    "chg1w": 14.87,
+    "chg1m": 30.91,
+    "rsi14": 72.9,
+    "sma50": 357.36,
+    "sma200": 403.91,
+    "ema8": 459.13,
+    "ema21": 426.42,
+    "emaGap": 7.67,
+    "vsSma50": 38.8,
+    "vsSma200": 22.8,
+    "relVol": 0.87,
+    "vol1y": 81.2,
     "high52w": 733.6,
     "low52w": 228.5,
-    "rangePos": 52.0,
+    "rangePos": 53.0,
     "series": [
-      {
-        "d": "2025-12-26",
-        "c": 714.23
-      },
       {
         "d": "2026-01-02",
         "c": 618.32
@@ -238,16 +234,13 @@
       {
         "d": "2026-12-18",
         "c": 491.71
-      }
-    ],
-    "signals": [
+      },
       {
-        "type": "rsi_overbought",
-        "asof": "2026-12-18",
-        "label": "RSI crossed above 70 (overbought)",
-        "dir": "neutral"
+        "d": "2026-12-21",
+        "c": 496.16
       }
     ],
+    "signals": [],
     "score": {
       "label": "Buy",
       "buys": 5,
