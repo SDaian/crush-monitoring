@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-21",
-    "price": 399.79,
-    "chg1d": 2.24,
-    "chg1w": 14.84,
-    "chg1m": 15.33,
-    "rsi14": 69.4,
-    "sma50": 335.54,
-    "sma200": 368.59,
-    "ema8": 369.42,
-    "ema21": 348.57,
-    "emaGap": 5.98,
-    "vsSma50": 19.1,
-    "vsSma200": 8.5,
-    "relVol": 0.79,
+    "asOf": "2026-12-22",
+    "price": 388.94,
+    "chg1d": -2.71,
+    "chg1w": 11.14,
+    "chg1m": 27.77,
+    "rsi14": 64.4,
+    "sma50": 336.22,
+    "sma200": 368.81,
+    "ema8": 373.75,
+    "ema21": 352.24,
+    "emaGap": 6.11,
+    "vsSma50": 15.7,
+    "vsSma200": 5.5,
+    "relVol": 0.69,
     "vol1y": 50.0,
     "high52w": 481.57,
     "low52w": 291.53,
-    "rangePos": 57.0,
+    "rangePos": 51.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 391.05
       },
       {
-        "d": "2026-12-21",
-        "c": 399.79
+        "d": "2026-12-22",
+        "c": 388.94
       }
     ],
     "signals": [],
@@ -280,19 +280,19 @@
     }
   },
   "summary": {
-    "trades": 97,
+    "trades": 98,
     "members": 26,
     "congress": 25,
     "executive": 1,
     "whoLabel": "25 members of Congress and 1 executive-branch filer",
     "buys": 55,
-    "sells": 42,
+    "sells": 43,
     "other": 0,
     "firstTx": "2024-09-26",
     "lastTx": "2026-12-11",
-    "lastFiling": "2026-12-18",
+    "lastFiling": "2026-12-21",
     "estBuyLabel": "$3.8M",
-    "estSellLabel": "$968K",
+    "estSellLabel": "$1.0M",
     "pctLate": 16
   },
   "topMembers": [
@@ -312,10 +312,10 @@
       "slug": "jared-moskowitz",
       "party": "D",
       "chamber": "House",
-      "trades": 7,
+      "trades": 8,
       "buys": 4,
-      "sells": 3,
-      "estLabel": "$105K",
+      "sells": 4,
+      "estLabel": "$138K",
       "hasPage": false
     },
     {
@@ -431,6 +431,18 @@
       "filedDate": "2026-12-08",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
+    },
+    {
+      "member": "Jared Moskowitz",
+      "memberSlug": "jared-moskowitz",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-06",
+      "filedDate": "2026-12-21",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf"
     },
     {
       "member": "David J. Taylor",
@@ -695,33 +707,21 @@
       "filedDate": "2026-03-04",
       "daysLate": 0,
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/29828a0d-22e7-4acf-b0e4-2a340947b79e/"
-    },
-    {
-      "member": "David J. Taylor",
-      "memberSlug": "david-j-taylor",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-01-29",
-      "filedDate": "2026-02-02",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033916.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded AVGO stock?",
-      "a": "25 members of Congress and 1 executive-branch filer have disclosed 97 AVGO trades since September 2024. The most active is David J. Taylor, with 12 trades, followed by Jared Moskowitz and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "25 members of Congress and 1 executive-branch filer have disclosed 98 AVGO trades since September 2024. The most active is David J. Taylor, with 12 trades, followed by Jared Moskowitz and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling AVGO?",
-      "a": "Of the 97 disclosed AVGO trades, 55 were buys and 42 were sells. By the midpoint of each filed amount bracket, the buying comes to about $3.8M and the selling to about $968K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 98 disclosed AVGO trades, 55 were buys and 43 were sells. By the midpoint of each filed amount bracket, the buying comes to about $3.8M and the selling to about $1.0M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are AVGO trades disclosed?",
-      "a": "16% of the disclosed AVGO trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 18, 2026."
+      "a": "16% of the disclosed AVGO trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 21, 2026."
     }
   ]
 }

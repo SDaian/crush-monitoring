@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-21",
-    "price": 287.33,
-    "chg1d": 0.76,
-    "chg1w": 0.26,
-    "chg1m": 1.34,
-    "rsi14": 49.5,
-    "sma50": 288.42,
-    "sma200": 248.5,
-    "ema8": 286.45,
-    "ema21": 287.75,
-    "emaGap": -0.45,
-    "vsSma50": -0.4,
-    "vsSma200": 15.6,
-    "relVol": 0.84,
-    "vol1y": 25.2,
+    "asOf": "2026-12-22",
+    "price": 288.17,
+    "chg1d": 0.29,
+    "chg1w": 2.72,
+    "chg1m": 0.69,
+    "rsi14": 50.8,
+    "sma50": 288.56,
+    "sma200": 248.8,
+    "ema8": 286.84,
+    "ema21": 287.79,
+    "emaGap": -0.33,
+    "vsSma50": -0.1,
+    "vsSma200": 15.8,
+    "relVol": 0.63,
+    "vol1y": 25.1,
     "high52w": 300.28,
     "low52w": 197.38,
-    "rangePos": 87.0,
+    "rangePos": 88.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 285.17
       },
       {
-        "d": "2026-12-21",
-        "c": 287.33
+        "d": "2026-12-22",
+        "c": 288.17
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 38,
+    "trades": 39,
     "members": 15,
     "congress": 14,
     "executive": 1,
     "whoLabel": "14 members of Congress and 1 executive-branch filer",
     "buys": 20,
-    "sells": 18,
+    "sells": 19,
     "other": 0,
     "firstTx": "2024-09-26",
-    "lastTx": "2026-09-14",
-    "lastFiling": "2026-09-18",
+    "lastTx": "2026-11-05",
+    "lastFiling": "2026-12-22",
     "estBuyLabel": "$252K",
-    "estSellLabel": "$236K",
-    "pctLate": 16
+    "estSellLabel": "$244K",
+    "pctLate": 18
   },
   "topMembers": [
     {
@@ -337,6 +337,17 @@
       "trades": 3,
       "buys": 3,
       "sells": 0,
+      "estLabel": "$24K",
+      "hasPage": false
+    },
+    {
+      "name": "John Boozman",
+      "slug": "john-boozman",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 3,
+      "buys": 0,
+      "sells": 3,
       "estLabel": "$24K",
       "hasPage": false
     },
@@ -385,17 +396,6 @@
       "hasPage": false
     },
     {
-      "name": "John Boozman",
-      "slug": "john-boozman",
-      "party": "R",
-      "chamber": "Senate",
-      "trades": 2,
-      "buys": 0,
-      "sells": 2,
-      "estLabel": "$16K",
-      "hasPage": false
-    },
-    {
       "name": "Ritchie Torres",
       "slug": "ritchie-torres",
       "party": "D",
@@ -408,6 +408,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "John Boozman",
+      "memberSlug": "john-boozman",
+      "hasPage": false,
+      "party": "R",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-05",
+      "filedDate": "2026-12-22",
+      "daysLate": 2,
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
+    },
     {
       "member": "Pete Sessions",
       "memberSlug": "pete-sessions",
@@ -695,33 +707,21 @@
       "filedDate": "2025-05-08",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf"
-    },
-    {
-      "member": "Robert P. Bresnahan, Jr.",
-      "memberSlug": "robert-p-bresnahan-jr",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-08",
-      "filedDate": "2025-05-08",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030291.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded ABBV stock?",
-      "a": "14 members of Congress and 1 executive-branch filer have disclosed 38 ABBV trades since September 2024. The most active is Lisa C. McClain, with 6 trades, followed by Josh Gottheimer and Julia Letlow. Each trade on this page links to the official filing it came from."
+      "a": "14 members of Congress and 1 executive-branch filer have disclosed 39 ABBV trades since September 2024. The most active is Lisa C. McClain, with 6 trades, followed by Josh Gottheimer and Julia Letlow. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling ABBV?",
-      "a": "Of the 38 disclosed ABBV trades, 20 were buys and 18 were sells. By the midpoint of each filed amount bracket, the buying comes to about $252K and the selling to about $236K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 39 disclosed ABBV trades, 20 were buys and 19 were sells. By the midpoint of each filed amount bracket, the buying comes to about $252K and the selling to about $244K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are ABBV trades disclosed?",
-      "a": "16% of the disclosed ABBV trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Sep 14, 2026, and the newest filing arrived on Sep 18, 2026."
+      "a": "18% of the disclosed ABBV trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 5, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

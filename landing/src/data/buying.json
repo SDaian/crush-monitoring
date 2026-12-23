@@ -1,13 +1,47 @@
 {
   "_comment": "Generated from real official disclosures by congress/landing_data.py (daily Action). Do not edit by hand. 'filedDaysLate' counts days past the STOCK Act's 45-day statutory maximum; 0 = on time.",
   "windowDays": 45,
-  "from": "2026-11-03",
-  "to": "2026-12-18",
-  "members": 20,
-  "buys": 240,
+  "from": "2026-11-07",
+  "to": "2026-12-22",
+  "members": 21,
+  "buys": 275,
   "options": 3,
-  "companies": 148,
+  "companies": 167,
   "rows": [
+    {
+      "ticker": "NVDA",
+      "tickerLabel": "NVDA",
+      "slug": "nvda",
+      "company": "NVIDIA Corporation",
+      "members": 5,
+      "buyers": [
+        {
+          "name": "Maria Elvira Salazar",
+          "slug": null
+        },
+        {
+          "name": "Rand Paul",
+          "slug": null
+        },
+        {
+          "name": "Dan Newhouse",
+          "slug": null
+        },
+        {
+          "name": "Harriet M. Hageman",
+          "slug": null
+        },
+        {
+          "name": "John Boozman",
+          "slug": null
+        }
+      ],
+      "buys": 9,
+      "options": 0,
+      "estLabel": "$72K",
+      "est": 72004,
+      "lastFiling": "2026-12-22"
+    },
     {
       "ticker": "MSFT",
       "tickerLabel": "MSFT",
@@ -43,34 +77,38 @@
       "lastFiling": "2026-12-15"
     },
     {
-      "ticker": "NVDA",
-      "tickerLabel": "NVDA",
-      "slug": "nvda",
-      "company": "NVIDIA Corporation",
-      "members": 4,
+      "ticker": "GOOGL",
+      "tickerLabel": "GOOGL and GOOG",
+      "slug": "googl",
+      "company": "Alphabet Inc.",
+      "members": 5,
       "buyers": [
         {
-          "name": "Maria Elvira Salazar",
+          "name": "David J. Taylor",
           "slug": null
         },
         {
-          "name": "Rand Paul",
-          "slug": null
-        },
-        {
-          "name": "Dan Newhouse",
+          "name": "Grace Meng",
           "slug": null
         },
         {
           "name": "Harriet M. Hageman",
           "slug": null
+        },
+        {
+          "name": "Jared Moskowitz",
+          "slug": null
+        },
+        {
+          "name": "John Boozman",
+          "slug": null
         }
       ],
-      "buys": 10,
+      "buys": 7,
       "options": 0,
-      "estLabel": "$80K",
-      "est": 80005,
-      "lastFiling": "2026-12-18"
+      "estLabel": "$56K",
+      "est": 56004,
+      "lastFiling": "2026-12-22"
     },
     {
       "ticker": "AVGO",
@@ -101,58 +139,6 @@
       "estLabel": "$32K",
       "est": 32002,
       "lastFiling": "2026-12-18"
-    },
-    {
-      "ticker": "PG",
-      "tickerLabel": "PG",
-      "slug": "pg",
-      "company": "Procter & Gamble Company",
-      "members": 3,
-      "buyers": [
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        },
-        {
-          "name": "Maria Elvira Salazar",
-          "slug": null
-        },
-        {
-          "name": "Lloyd Doggett",
-          "slug": null
-        }
-      ],
-      "buys": 7,
-      "options": 0,
-      "estLabel": "$56K",
-      "est": 56004,
-      "lastFiling": "2026-12-04"
-    },
-    {
-      "ticker": "GOOGL",
-      "tickerLabel": "GOOGL and GOOG",
-      "slug": "googl",
-      "company": "Alphabet Inc.",
-      "members": 3,
-      "buyers": [
-        {
-          "name": "David J. Taylor",
-          "slug": null
-        },
-        {
-          "name": "Grace Meng",
-          "slug": null
-        },
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        }
-      ],
-      "buys": 5,
-      "options": 0,
-      "estLabel": "$40K",
-      "est": 40002,
-      "lastFiling": "2026-12-16"
     },
     {
       "ticker": "GIS",
@@ -197,6 +183,72 @@
       "estLabel": "$40K",
       "est": 40002,
       "lastFiling": "2026-12-15"
+    },
+    {
+      "ticker": "PG",
+      "tickerLabel": "PG",
+      "slug": "pg",
+      "company": "Procter & Gamble Company",
+      "members": 2,
+      "buyers": [
+        {
+          "name": "Harriet M. Hageman",
+          "slug": null
+        },
+        {
+          "name": "Lloyd Doggett",
+          "slug": null
+        }
+      ],
+      "buys": 5,
+      "options": 0,
+      "estLabel": "$40K",
+      "est": 40002,
+      "lastFiling": "2026-12-04"
+    },
+    {
+      "ticker": "PANW",
+      "tickerLabel": "PANW",
+      "slug": "panw",
+      "company": "Palo Alto Networks, Inc.",
+      "members": 2,
+      "buyers": [
+        {
+          "name": "Jared Moskowitz",
+          "slug": null
+        },
+        {
+          "name": "Jonathan L. Jackson",
+          "slug": null
+        }
+      ],
+      "buys": 4,
+      "options": 0,
+      "estLabel": "$124K",
+      "est": 123502,
+      "lastFiling": "2026-12-21"
+    },
+    {
+      "ticker": "ANT",
+      "tickerLabel": "ANT",
+      "slug": null,
+      "company": "Anthropic, PBC",
+      "members": 2,
+      "buyers": [
+        {
+          "name": "Jared Moskowitz",
+          "slug": null
+        },
+        {
+          "name": "John James",
+          "slug": null
+        }
+      ],
+      "buys": 4,
+      "options": 0,
+      "estLabel": "$32K",
+      "est": 32002,
+      "lastFiling": "2026-12-21"
     },
     {
       "ticker": "AAPL",
@@ -263,6 +315,28 @@
       "estLabel": "$24K",
       "est": 24002,
       "lastFiling": "2026-12-18"
+    },
+    {
+      "ticker": "KO",
+      "tickerLabel": "KO",
+      "slug": "ko",
+      "company": "Coca-Cola Company",
+      "members": 2,
+      "buyers": [
+        {
+          "name": "Jared Moskowitz",
+          "slug": null
+        },
+        {
+          "name": "Lloyd Doggett",
+          "slug": null
+        }
+      ],
+      "buys": 3,
+      "options": 0,
+      "estLabel": "$24K",
+      "est": 24002,
+      "lastFiling": "2026-12-21"
     },
     {
       "ticker": "META",
@@ -353,28 +427,6 @@
       "lastFiling": "2026-12-15"
     },
     {
-      "ticker": "AMAT",
-      "tickerLabel": "AMAT",
-      "slug": "amat",
-      "company": "Applied Materials, Inc.",
-      "members": 2,
-      "buyers": [
-        {
-          "name": "Dan Newhouse",
-          "slug": null
-        },
-        {
-          "name": "Josh Gottheimer",
-          "slug": "josh-gottheimer"
-        }
-      ],
-      "buys": 2,
-      "options": 0,
-      "estLabel": "$16K",
-      "est": 16001,
-      "lastFiling": "2026-12-18"
-    },
-    {
       "ticker": "AMD",
       "tickerLabel": "AMD",
       "slug": "amd",
@@ -397,6 +449,28 @@
       "lastFiling": "2026-12-18"
     },
     {
+      "ticker": "AXP",
+      "tickerLabel": "AXP",
+      "slug": "axp",
+      "company": "American Express Company",
+      "members": 2,
+      "buyers": [
+        {
+          "name": "Dan Newhouse",
+          "slug": null
+        },
+        {
+          "name": "Jared Moskowitz",
+          "slug": null
+        }
+      ],
+      "buys": 2,
+      "options": 0,
+      "estLabel": "$16K",
+      "est": 16001,
+      "lastFiling": "2026-12-21"
+    },
+    {
       "ticker": "COST",
       "tickerLabel": "COST",
       "slug": "cost",
@@ -417,72 +491,6 @@
       "estLabel": "$16K",
       "est": 16001,
       "lastFiling": "2026-12-15"
-    },
-    {
-      "ticker": "DELL",
-      "tickerLabel": "DELL",
-      "slug": "dell",
-      "company": "Dell Technologies Inc.",
-      "members": 2,
-      "buyers": [
-        {
-          "name": "Dan Newhouse",
-          "slug": null
-        },
-        {
-          "name": "Gilbert Ray Cisneros, Jr.",
-          "slug": "gilbert-ray-cisneros-jr"
-        }
-      ],
-      "buys": 2,
-      "options": 0,
-      "estLabel": "$16K",
-      "est": 16001,
-      "lastFiling": "2026-12-18"
-    },
-    {
-      "ticker": "KLAC",
-      "tickerLabel": "KLAC",
-      "slug": "klac",
-      "company": "KLA Corporation",
-      "members": 2,
-      "buyers": [
-        {
-          "name": "Gilbert Ray Cisneros, Jr.",
-          "slug": "gilbert-ray-cisneros-jr"
-        },
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        }
-      ],
-      "buys": 2,
-      "options": 0,
-      "estLabel": "$16K",
-      "est": 16001,
-      "lastFiling": "2026-12-15"
-    },
-    {
-      "ticker": "LLY",
-      "tickerLabel": "LLY",
-      "slug": "lly",
-      "company": "Eli Lilly and Company",
-      "members": 2,
-      "buyers": [
-        {
-          "name": "Gilbert Ray Cisneros, Jr.",
-          "slug": "gilbert-ray-cisneros-jr"
-        },
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        }
-      ],
-      "buys": 2,
-      "options": 0,
-      "estLabel": "$16K",
-      "est": 16001,
-      "lastFiling": "2026-12-03"
     }
   ],
   "largest": {
@@ -502,7 +510,7 @@
   "faq": [
     {
       "q": "What stocks is Congress buying?",
-      "a": "In filings from the last 45 days, to Dec 18, 2026, 20 members of Congress disclosed 240 purchases, 3 of them options, across 148 companies. The stocks bought by the most members were MSFT (5 members), NVDA (4 members) and AVGO (4 members). Filings arrive up to 45 days after the trade: this is recent disclosure, not live trading."
+      "a": "In filings from the last 45 days, to Dec 22, 2026, 21 members of Congress disclosed 275 purchases, 3 of them options, across 167 companies. The stocks bought by the most members were NVDA (5 members), MSFT (5 members) and GOOGL and GOOG (5 members). Filings arrive up to 45 days after the trade: this is recent disclosure, not live trading."
     },
     {
       "q": "What is the largest stock purchase Congress disclosed recently?",

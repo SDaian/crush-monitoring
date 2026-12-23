@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-21",
-    "price": 155.35,
-    "chg1d": -1.47,
-    "chg1w": -5.56,
-    "chg1m": -15.25,
-    "rsi14": 22.8,
-    "sma50": 206.26,
-    "sma200": 196.4,
-    "ema8": 162.27,
-    "ema21": 176.27,
-    "emaGap": -7.94,
-    "vsSma50": -24.7,
-    "vsSma200": -20.9,
-    "relVol": 0.89,
+    "asOf": "2026-12-22",
+    "price": 154.69,
+    "chg1d": -0.42,
+    "chg1w": -3.98,
+    "chg1m": -14.36,
+    "rsi14": 22.5,
+    "sma50": 204.68,
+    "sma200": 196.18,
+    "ema8": 160.59,
+    "ema21": 174.31,
+    "emaGap": -7.87,
+    "vsSma50": -24.4,
+    "vsSma200": -21.1,
+    "relVol": 0.82,
     "vol1y": 47.8,
     "high52w": 266.23,
     "low52w": 150.12,
-    "rangePos": 5.0,
+    "rangePos": 4.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 157.66
       },
       {
-        "d": "2026-12-21",
-        "c": 155.35
+        "d": "2026-12-22",
+        "c": 154.69
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 53,
-    "members": 20,
-    "congress": 19,
+    "trades": 54,
+    "members": 21,
+    "congress": 20,
     "executive": 1,
-    "whoLabel": "19 members of Congress and 1 executive-branch filer",
+    "whoLabel": "20 members of Congress and 1 executive-branch filer",
     "buys": 24,
-    "sells": 29,
+    "sells": 30,
     "other": 0,
     "firstTx": "2024-09-26",
-    "lastTx": "2026-09-24",
-    "lastFiling": "2026-11-23",
+    "lastTx": "2026-11-06",
+    "lastFiling": "2026-12-21",
     "estBuyLabel": "$290K",
-    "estSellLabel": "$379K",
-    "pctLate": 21
+    "estSellLabel": "$387K",
+    "pctLate": 20
   },
   "topMembers": [
     {
@@ -408,6 +408,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "Jared Moskowitz",
+      "memberSlug": "jared-moskowitz",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-06",
+      "filedDate": "2026-12-21",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf"
+    },
     {
       "member": "Maria Elvira Salazar",
       "memberSlug": "maria-elvira-salazar",
@@ -696,33 +708,21 @@
       "filedDate": "2025-08-11",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030716.pdf"
-    },
-    {
-      "member": "Val T. Hoyle",
-      "memberSlug": "val-t-hoyle",
-      "hasPage": false,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-06-26",
-      "filedDate": "2025-09-12",
-      "daysLate": 33,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032070.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded CRM stock?",
-      "a": "19 members of Congress and 1 executive-branch filer have disclosed 53 CRM trades since September 2024. The most active is David J. Taylor, with 8 trades, followed by Julia Letlow and Josh Gottheimer. Each trade on this page links to the official filing it came from."
+      "a": "20 members of Congress and 1 executive-branch filer have disclosed 54 CRM trades since September 2024. The most active is David J. Taylor, with 8 trades, followed by Julia Letlow and Josh Gottheimer. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling CRM?",
-      "a": "Of the 53 disclosed CRM trades, 24 were buys and 29 were sells. By the midpoint of each filed amount bracket, the buying comes to about $290K and the selling to about $379K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 54 disclosed CRM trades, 24 were buys and 30 were sells. By the midpoint of each filed amount bracket, the buying comes to about $290K and the selling to about $387K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are CRM trades disclosed?",
-      "a": "21% of the disclosed CRM trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Sep 24, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "20% of the disclosed CRM trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 21, 2026."
     }
   ]
 }

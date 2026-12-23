@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-21",
-    "price": 577.74,
-    "chg1d": 0.27,
-    "chg1w": 2.91,
-    "chg1m": 1.0,
-    "rsi14": 57.9,
-    "sma50": 562.68,
-    "sma200": 510.04,
-    "ema8": 569.35,
-    "ema21": 569.47,
-    "emaGap": -0.02,
-    "vsSma50": 2.7,
-    "vsSma200": 13.3,
-    "relVol": 0.79,
+    "asOf": "2026-12-22",
+    "price": 584.17,
+    "chg1d": 1.11,
+    "chg1w": 5.4,
+    "chg1m": 2.49,
+    "rsi14": 61.9,
+    "sma50": 564.01,
+    "sma200": 510.47,
+    "ema8": 572.64,
+    "ema21": 570.81,
+    "emaGap": 0.32,
+    "vsSma50": 3.6,
+    "vsSma200": 14.4,
+    "relVol": 0.69,
     "vol1y": 15.2,
     "high52w": 592.94,
     "low52w": 465.4,
-    "rangePos": 88.0,
+    "rangePos": 93.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,22 +236,22 @@
         "c": 576.17
       },
       {
-        "d": "2026-12-21",
-        "c": 577.74
+        "d": "2026-12-22",
+        "c": 584.17
       }
     ],
     "signals": [],
     "score": {
       "label": "Strong Buy",
-      "buys": 5,
+      "buys": 6,
       "sells": 0,
-      "holds": 2,
-      "ratio": 0.714
+      "holds": 1,
+      "ratio": 0.857
     },
     "votes": {
       "ema_cross": {
-        "vote": 0,
-        "muted": true
+        "vote": 1,
+        "muted": false
       },
       "vs_sma50": {
         "vote": 1,
@@ -280,18 +280,18 @@
     }
   },
   "summary": {
-    "trades": 71,
-    "members": 23,
-    "congress": 22,
+    "trades": 72,
+    "members": 24,
+    "congress": 23,
     "executive": 1,
-    "whoLabel": "22 members of Congress and 1 executive-branch filer",
-    "buys": 35,
+    "whoLabel": "23 members of Congress and 1 executive-branch filer",
+    "buys": 36,
     "sells": 36,
     "other": 0,
     "firstTx": "2024-01-30",
-    "lastTx": "2026-10-15",
-    "lastFiling": "2026-10-27",
-    "estBuyLabel": "$537K",
+    "lastTx": "2026-11-06",
+    "lastFiling": "2026-12-21",
+    "estBuyLabel": "$545K",
     "estSellLabel": "$1.1M",
     "pctLate": 17
   },
@@ -408,6 +408,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "Jared Moskowitz",
+      "memberSlug": "jared-moskowitz",
+      "hasPage": false,
+      "party": "D",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-06",
+      "filedDate": "2026-12-21",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf"
+    },
     {
       "member": "Pete Sessions",
       "memberSlug": "pete-sessions",
@@ -695,33 +707,21 @@
       "filedDate": "2026-06-01",
       "daysLate": 66,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034099.pdf"
-    },
-    {
-      "member": "Tina Smith",
-      "memberSlug": "tina-smith",
-      "hasPage": false,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$100K – $250K",
-      "txDate": "2026-01-27",
-      "filedDate": "2026-01-30",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/a8f2bab8-0feb-49cf-b80f-9826cb4a7a4c/"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded BRK.B stock?",
-      "a": "22 members of Congress and 1 executive-branch filer have disclosed 71 BRK.B trades since January 2024. The most active is Robert P. Bresnahan, Jr., with 9 trades, followed by Jerry Moran and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "23 members of Congress and 1 executive-branch filer have disclosed 72 BRK.B trades since January 2024. The most active is Robert P. Bresnahan, Jr., with 9 trades, followed by Jerry Moran and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling BRK.B?",
-      "a": "Of the 71 disclosed BRK.B trades, 35 were buys and 36 were sells. By the midpoint of each filed amount bracket, the buying comes to about $537K and the selling to about $1.1M. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 72 disclosed BRK.B trades, 36 were buys and 36 were sells. By the midpoint of each filed amount bracket, the buying comes to about $545K and the selling to about $1.1M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are BRK.B trades disclosed?",
-      "a": "17% of the disclosed BRK.B trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 15, 2026, and the newest filing arrived on Oct 27, 2026."
+      "a": "17% of the disclosed BRK.B trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 21, 2026."
     }
   ]
 }

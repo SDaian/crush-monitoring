@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-21",
-    "price": 368.22,
-    "chg1d": 0.29,
-    "chg1w": 12.66,
-    "chg1m": -2.44,
-    "rsi14": 53.3,
-    "sma50": 377.71,
-    "sma200": 378.7,
-    "ema8": 352.37,
-    "ema21": 354.09,
-    "emaGap": -0.49,
-    "vsSma50": -2.5,
-    "vsSma200": -2.8,
-    "relVol": 0.52,
-    "vol1y": 47.7,
+    "asOf": "2026-12-22",
+    "price": 356.59,
+    "chg1d": -3.16,
+    "chg1w": 10.33,
+    "chg1m": 3.08,
+    "rsi14": 49.7,
+    "sma50": 376.72,
+    "sma200": 378.88,
+    "ema8": 353.31,
+    "ema21": 354.32,
+    "emaGap": -0.28,
+    "vsSma50": -5.3,
+    "vsSma200": -5.9,
+    "relVol": 0.63,
+    "vol1y": 47.8,
     "high52w": 445.48,
     "low52w": 271.2,
-    "rangePos": 56.0,
+    "rangePos": 49.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,24 +236,17 @@
         "c": 367.15
       },
       {
-        "d": "2026-12-21",
-        "c": 368.22
+        "d": "2026-12-22",
+        "c": 356.59
       }
     ],
-    "signals": [
-      {
-        "type": "death_cross",
-        "asof": "2026-12-21",
-        "label": "Death cross (50-day below 200-day)",
-        "dir": "bear"
-      }
-    ],
+    "signals": [],
     "score": {
-      "label": "Strong Sell",
-      "buys": 1,
-      "sells": 5,
+      "label": "Sell",
+      "buys": 2,
+      "sells": 4,
       "holds": 1,
-      "ratio": -0.571
+      "ratio": -0.286
     },
     "votes": {
       "ema_cross": {
@@ -277,7 +270,7 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "chg_1w": {

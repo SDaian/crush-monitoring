@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-21",
-    "price": 348.73,
-    "chg1d": 0.42,
-    "chg1w": 2.62,
-    "chg1m": 5.52,
-    "rsi14": 43.3,
-    "sma50": 378.63,
-    "sma200": 374.96,
-    "ema8": 346.97,
-    "ema21": 354.21,
-    "emaGap": -2.04,
-    "vsSma50": -7.9,
-    "vsSma200": -7.0,
-    "relVol": 0.84,
+    "asOf": "2026-12-22",
+    "price": 344.11,
+    "chg1d": -1.32,
+    "chg1w": 1.88,
+    "chg1m": 1.25,
+    "rsi14": 40.5,
+    "sma50": 377.94,
+    "sma200": 375.25,
+    "ema8": 346.34,
+    "ema21": 353.29,
+    "emaGap": -1.97,
+    "vsSma50": -9.0,
+    "vsSma200": -8.3,
+    "relVol": 0.73,
     "vol1y": 37.6,
     "high52w": 436.35,
     "low52w": 259.02,
-    "rangePos": 51.0,
+    "rangePos": 48.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 347.28
       },
       {
-        "d": "2026-12-21",
-        "c": 348.73
+        "d": "2026-12-22",
+        "c": 344.11
       }
     ],
     "signals": [],
@@ -280,17 +280,17 @@
     }
   },
   "summary": {
-    "trades": 95,
+    "trades": 96,
     "members": 30,
     "congress": 30,
     "executive": 0,
     "whoLabel": "30 members of Congress",
     "buys": 44,
-    "sells": 51,
+    "sells": 52,
     "other": 0,
     "firstTx": "2023-03-15",
     "lastTx": "2026-11-06",
-    "lastFiling": "2026-12-01",
+    "lastFiling": "2026-12-21",
     "estBuyLabel": "$689K",
     "estSellLabel": "$1.2M",
     "pctLate": 17
@@ -396,18 +396,30 @@
       "hasPage": true
     },
     {
-      "name": "Maria Elvira Salazar",
-      "slug": "maria-elvira-salazar",
-      "party": "R",
+      "name": "Jared Moskowitz",
+      "slug": "jared-moskowitz",
+      "party": "D",
       "chamber": "House",
       "trades": 4,
-      "buys": 2,
-      "sells": 2,
+      "buys": 0,
+      "sells": 4,
       "estLabel": "$32K",
       "hasPage": false
     }
   ],
   "trades": [
+    {
+      "member": "Jared Moskowitz",
+      "memberSlug": "jared-moskowitz",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-06",
+      "filedDate": "2026-12-21",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf"
+    },
     {
       "member": "William R. Keating",
       "memberSlug": "william-r-keating",
@@ -695,33 +707,21 @@
       "filedDate": "2025-12-11",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033611.pdf"
-    },
-    {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-11-12",
-      "filedDate": "2025-12-15",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033619.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded UNH stock?",
-      "a": "30 members of Congress have disclosed 95 UNH trades since March 2023. The most active is Gilbert Ray Cisneros, Jr., with 13 trades, followed by Richard McCormick and Lisa C. McClain. Each trade on this page links to the official filing it came from."
+      "a": "30 members of Congress have disclosed 96 UNH trades since March 2023. The most active is Gilbert Ray Cisneros, Jr., with 13 trades, followed by Richard McCormick and Lisa C. McClain. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling UNH?",
-      "a": "Of the 95 disclosed UNH trades, 44 were buys and 51 were sells. By the midpoint of each filed amount bracket, the buying comes to about $689K and the selling to about $1.2M. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 96 disclosed UNH trades, 44 were buys and 52 were sells. By the midpoint of each filed amount bracket, the buying comes to about $689K and the selling to about $1.2M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are UNH trades disclosed?",
-      "a": "17% of the disclosed UNH trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
+      "a": "17% of the disclosed UNH trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 21, 2026."
     }
   ]
 }
