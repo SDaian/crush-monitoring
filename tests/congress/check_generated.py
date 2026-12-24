@@ -9,8 +9,8 @@ its fallback both stopped before they fetched anything.
 
 A rule about OUR CODE belongs in the gate, with data the test builds itself
 (``TestBuying.test_the_longest_answers_stay_within_the_length``). A rule about
-the PUBLISHED DATA belongs here, where a failure prints a warning and the
-refreshed data is already pushed.
+the PUBLISHED DATA belongs here, where the refreshed data is already pushed: a
+failure turns the run red and stops nothing.
 
     python3 -m unittest discover -s tests/congress -p 'check_*.py'
 """

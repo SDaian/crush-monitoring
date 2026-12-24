@@ -165,6 +165,13 @@ cron run's first job: it asks the Actions API whether the Pi's dispatch (the
 run named "Daily refresh") already succeeded in the last 20 hours, and when
 it did, the refresh job is skipped. Any error answers "run".
 
+## When an optional step fails (`scripts/optional.sh`)
+
+The run carries on and pushes its data, and its last step turns it red. Open
+the run in the Actions tab: the errors at the top name each failed command,
+the time and the reason, and the summary below shows the end of its output.
+The afternoon fallback then tries again: what worked in the morning is skipped.
+
 ## Social drafts (`social.py`, `typefully.py`)
 
 `congress social` turns notable new filings (a featured member, a bracket

@@ -285,16 +285,25 @@ sites, published on the Vercel site (`landing/`). Full details in
   and a post-push workflow step fails the run if anything under `docs/data`,
   `landing/src/data` or `congress/` is left uncommitted. When you add a
   generator output, add its path to `FILES`.
-- **An optional step that fails must say so.** The daily Action's non-fatal
-  steps end in `|| echo "::warning::…"`, and until 24 December 2026 that line
-  could not run: the output goes through `tee`, GitHub's default shell has no
-  pipefail, so the exit code was tee's. A failed holdings, prices or report
-  step would have shown green while the site kept old data (the 40 runs before
-  the fix had none). `defaults: run: shell: bash` at the top of the workflow
-  turns pipefail on for every step, so every piped command in an optional step
-  needs its own `||`, or it stops the run.
-  `test_workflow_paths.py` runs the real step scripts with every command
-  failing and holds both halves: a warning per failure, and exit 0.
+- **An optional command that fails turns the run red, at the end.** Every
+  optional command of the daily Action goes through `scripts/optional.sh
+  "<what the failure means>" <command>`. It always exits 0, so the run carries
+  on; it notes the time, the meaning and the reason, and the workflow's last
+  step prints those notes and exits 1. By then the data is pushed, GitHub
+  emails the owner, and the run's page says when and why (owner's call, 24 Dec
+  2026: until that day a failed step could end green with no warning, because
+  the output went through `tee` in a shell without pipefail).
+  - **The exit code must be honest.** A command returns 1 when it did not do
+    its job, even if it kept the published file: no price arrived, no annual
+    report could be read, the benchmark is missing, or an email that is
+    configured did not go out. An unset key is a choice, not a failure
+    (`send` returns None, not False). One source down out of several stays a
+    warning: `track_sources` reports that outage to readers.
+  - **State first, then the exit code.** `daily_report.main` records what was
+    delivered before it returns 1, so the retry never emails a subscriber
+    twice.
+  - `test_workflow_paths.py` runs the real step scripts with every command
+    failing. A bare command in an optional step fails that test.
 - **Real holdings vs. trades:** PTRs disclose *trades*; a member's actual
   positions come from their **annual** report. `congress/holdings.py` parses the
   individual **stocks and options** from each featured member's latest annual FD
@@ -637,9 +646,12 @@ sites, published on the Vercel site (`landing/`). Full details in
     the morning's run instead of sending tomorrow's report at 2am. The gate
     **fails open twice** — an API error answers "run", and `refresh` runs
     unless the gate said `run=false` in so many words — because a needless
-    second run is harmless and a missing fallback is not. The price of this:
-    a green morning run with a degraded step is retried the next morning, not
-    that afternoon. **`scheduled` is not `report`**: it enables
+    second run is harmless and a missing fallback is not. A morning run that
+    ended red because an optional command failed is retried that afternoon:
+    what worked is skipped (`--skip-if-fresh`, the report's own date), what
+    failed runs again. One side effect is accepted: after a red QUIET morning
+    the retry sends the owner's traffic email twice, and it sends the report
+    if a filing arrived in between. **`scheduled` is not `report`**: it enables
     the report exactly as a cron does and deliberately leaves `REPORT_FORCE`
     unset, so the per-day and quiet-day guards still hold. `report` is the
     on-demand test flag and *does* force delivery — never wire a scheduler to
@@ -869,8 +881,8 @@ sites, published on the Vercel site (`landing/`). Full details in
   stopped, no report went out, and every later run would have failed too. A
   rule about our code belongs in `test_*.py`, with the worst case built in the
   test. A rule about the published data belongs in
-  `tests/congress/check_generated.py`, which the Action runs after the push
-  and which only warns. `test_workflow_paths.py` fails if a gate test reads
+  `tests/congress/check_generated.py`, which the Action runs after the push:
+  a failure turns the run red but never stops it. `test_workflow_paths.py` fails if a gate test reads
   `landing/src/data`, or if either file pattern matches nothing (unittest
   finds no tests and still exits 0).
 - **The tracker is now a native page** at `landing/src/pages/tracker.astro`

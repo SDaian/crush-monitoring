@@ -284,8 +284,8 @@ class TestTrafficSchedule(unittest.TestCase):
         with mock.patch.object(daily_report.analytics, "period_summary",
                                return_value=None), \
              mock.patch.object(daily_report, "send_email") as send:
-            sent = daily_report.send_traffic_emails("2026-07-27")
-        self.assertEqual(sent, 0)
+            failed = daily_report.send_traffic_emails("2026-07-27")
+        self.assertEqual(failed, 0)
         send.assert_not_called()
 
     def test_monday_sends_two_emails_when_both_have_data(self):
@@ -293,9 +293,12 @@ class TestTrafficSchedule(unittest.TestCase):
                                side_effect=lambda k, d: {**self.SUMMARY,
                                                          "kind": k}), \
              mock.patch.object(daily_report, "send_email") as send:
-            sent = daily_report.send_traffic_emails("2026-07-27")
-        self.assertEqual(sent, 2)
-        self.assertEqual(send.call_count, 2)
+            for outcome, failed in ((True, 0), (None, 0), (False, 2)):
+                send.reset_mock()
+                send.return_value = outcome
+                self.assertEqual(
+                    daily_report.send_traffic_emails("2026-07-27"), failed)
+                self.assertEqual(send.call_count, 2)
 
     SUMMARY = {"windowDays": 7, "total": 10, "pages": [], "memberPages": [],
                "previous": None}
@@ -383,26 +386,45 @@ class TestMainDelivery(unittest.TestCase):
     def test_a_broadcast_alone_counts_as_delivered(self):
         # The owner's email is down and the subscribers got theirs. If that
         # day is not recorded, the next run sends it to every one of them
-        # again.
+        # again. The exit code still says that one copy failed.
         self.email_ok = False
-        self.assertEqual(daily_report.main(), 0)
+        self.assertEqual(daily_report.main(), 1)
         self.assertEqual(json.loads(self.state.read_text())["date"], self._today())
         self.assertEqual(daily_report.main(), 0)
         self.assertEqual(len(self.broadcasts), 1)        # not sent twice
 
     def test_the_owner_copy_alone_counts_as_delivered(self):
         self.broadcast_ok = False
-        self.assertEqual(daily_report.main(), 0)
+        self.assertEqual(daily_report.main(), 1)
         self.assertEqual(json.loads(self.state.read_text())["date"], self._today())
         self.assertTrue(self.report_json.exists())
 
+    def test_a_copy_that_is_not_configured_is_not_a_failure(self):
+        self.broadcast_ok = None                         # no Buttondown key
+        self.assertEqual(daily_report.main(), 0)
+        self.assertTrue(self.report_json.exists())
+        self.state.unlink()
+        self.email_ok = None                             # and no SMTP either
+        self.assertEqual(daily_report.main(), 0)
+        self.assertFalse(self.state.exists())
+
+    def test_a_failed_traffic_email_reaches_the_exit_code(self):
+        # Also on a quiet day, when the traffic email is the only one due.
+        with mock.patch.object(daily_report, "send_traffic_emails", return_value=1):
+            self.assertEqual(daily_report.main(), 1)
+            self.state.write_text(json.dumps(
+                {**json.loads(self.state.read_text()), "date": "2026-01-01"}))
+            with mock.patch.object(daily_report, "whats_new", return_value=[]):
+                self.assertEqual(daily_report.main(), 1)
+        self.assertEqual(len(self.sent), 1)              # the digest, once
+
     def test_nothing_delivered_records_nothing_and_the_next_run_retries(self):
         self.email_ok = self.broadcast_ok = False
-        self.assertEqual(daily_report.main(), 0)         # never fails the run
+        self.assertEqual(daily_report.main(), 1)
         self.assertFalse(self.state.exists())
         self.assertFalse(self.report_json.exists())      # /report: last SENT
         self.assertFalse((self.reports_dir / f"{self._today()}.json").exists())
-        self.email_ok = True
+        self.email_ok = self.broadcast_ok = True
         self.assertEqual(daily_report.main(), 0)
         self.assertEqual(len(self.sent), 2)              # tried again
         self.assertEqual(json.loads(self.state.read_text())["date"], self._today())
@@ -525,7 +547,8 @@ class TestButtondown(unittest.TestCase):
 
     def test_skips_without_key(self):
         self.assertFalse(self.bd.configured())
-        self.assertFalse(self.bd.send("Subj", "<p>hi</p>"))
+        # None, not False: the exit code must tell "no key" from "refused".
+        self.assertIsNone(self.bd.send("Subj", "<p>hi</p>"))
 
     def test_payload_shape(self):
         p = self.bd.build_payload("Morning report", "<p>hi</p>")

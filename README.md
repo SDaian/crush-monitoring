@@ -33,8 +33,9 @@ succeeded ([`congress/fallback.py`](congress/fallback.py)). The Action
 commits the regenerated data, and Vercel rebuilds the site from the commit.
 
 The optional steps (holdings, prices, indicators, the emails, social drafts,
-IndexNow) are non-fatal: a missing key or an outage skips the step and keeps
-the previous file. One failing source does not stop the others, and a source
+IndexNow) never stop the run: a missing key or an outage skips the step and
+keeps the previous file. If one of them fails, the run still saves its data and
+then ends red, and its page says when and why. One failing source does not stop the others, and a source
 that keeps failing is named on the site and at the top of the morning email.
 
 ## What it looks like
