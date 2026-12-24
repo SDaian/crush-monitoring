@@ -75,6 +75,14 @@ concurrency:
   group: congress-trades
   cancel-in-progress: false
 
+# `shell: bash` turns on pipefail; GitHub's default shell leaves it off. The
+# steps send their output through `tee` to fetch.log, and without pipefail the
+# exit code is tee's: a failed command looked like a success, and none of the
+# `|| echo "::warning::..."` lines below could ever run.
+defaults:
+  run:
+    shell: bash
+
 jobs:
   # Cron only: is this run needed? When the Pi's dispatch already succeeded,
   # it answers run=false and the refresh job below is skipped. On a dispatch
@@ -140,7 +148,6 @@ jobs:
       - name: Fetch new filings
         if: github.event.inputs.report_only != 'true'
         run: |
-          set -o pipefail # tee must not mask the fetcher's exit code
           if [ -n "${{ github.event.inputs.limit }}" ]; then
             EXTRA="--limit ${{ github.event.inputs.limit }} --debug-dump debug-dump"
           else
@@ -201,7 +208,8 @@ jobs:
       - name: Render Open Graph cards for new pages (non-fatal)
         if: github.event.inputs.report_only != 'true'
         run: |
-          npm ci --ignore-scripts --no-audit --no-fund 2>&1 | tail -1
+          npm ci --ignore-scripts --no-audit --no-fund 2>&1 | tail -1 \
+            || echo "::warning::npm ci failed; new Open Graph cards cannot render"
           node scripts/make_og.mjs 2>&1 | tee -a fetch.log \
             || echo "::warning::OG card render failed; pages keep the sitewide og.png"
 
@@ -219,7 +227,8 @@ jobs:
         run: |
           # Card rendering needs the playwright lib (browser = the runner's
           # preinstalled Chrome, no download). npm ci is cached by setup-node.
-          npm ci --ignore-scripts --no-audit --no-fund 2>&1 | tail -1
+          npm ci --ignore-scripts --no-audit --no-fund 2>&1 | tail -1 \
+            || echo "::warning::npm ci failed; social cards cannot render"
           DRY=""
           if [ "${{ github.event.inputs.social_dry_run }}" = "true" ]; then
             DRY="--dry-run"
@@ -390,7 +399,6 @@ jobs:
       - name: Check the generated site data (non-fatal)
         if: github.event.inputs.report_only != 'true'
         run: |
-          set -o pipefail # tee must not mask a failed check
           python3 -m unittest discover -s tests/congress -p 'check_*.py' 2>&1 | tee -a fetch.log \
             || echo "::warning::generated site data broke a rule (non-fatal); this step's log names it"
 

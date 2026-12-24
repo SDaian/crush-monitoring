@@ -15,7 +15,10 @@ workflow lists it.
 
 import argparse
 import importlib.util
+import os
 import re
+import subprocess
+import textwrap
 import unittest
 from datetime import date
 from pathlib import Path
@@ -137,7 +140,6 @@ class TestStagedPathsNotGitignored(unittest.TestCase):
     """
 
     def test_no_git_add_path_is_ignored(self):
-        import subprocess
         staged = sorted(staged_paths())
         result = subprocess.run(
             ["git", "check-ignore", "--no-index", *staged],
@@ -202,6 +204,66 @@ class TestWorkflowCommands(unittest.TestCase):
         guilty = [f.name for f in sorted(Path(__file__).parent.glob("test_*.py"))
                   if reads.search(f.read_text(encoding="utf-8"))]
         self.assertEqual(guilty, [])
+
+
+def refresh_scripts() -> dict[str, str]:
+    """Every ``run`` script of the refresh job, by step name."""
+    job = WORKFLOW.read_text(encoding="utf-8").split("\n  refresh:\n")[1]
+    out = {}
+    for step in re.split(r"\n      - ", job)[1:]:
+        name = re.match(r"name: (.+)", step)
+        run = re.search(r"\n        run: (?:\|\n((?:          .*\n|\n)+)|(.+))", step + "\n")
+        if name and run:
+            out[name[1]] = textwrap.dedent(run[1] or run[2])
+    return out
+
+
+class TestStepsReportFailure(unittest.TestCase):
+    """Runs the real step scripts with every command failing.
+
+    The steps used to pipe into ``tee`` in GitHub's default shell, which has
+    no pipefail, so the exit code was tee's. Ten steps could fail with a green
+    run, no warning, and yesterday's data still on the site.
+    """
+
+    def run_step(self, script: str) -> tuple[int, int, str]:
+        """(exit code, commands that failed, output) of one step."""
+        # The flags GitHub uses: with `shell: bash` in the defaults, without it.
+        strict = re.search(r"^defaults:\n  run:\n    shell: bash$",
+                           WORKFLOW.read_text(encoding="utf-8"), re.M)
+        flags = ["-e", "-o", "pipefail"] if strict else ["-e"]
+        with TemporaryDirectory() as tmp:
+            bin_dir = Path(tmp) / "bin"
+            bin_dir.mkdir()
+            for name, code in (("python3", 1), ("node", 1), ("npm", 1), ("git", 0)):
+                stub = bin_dir / name
+                stub.write_text(f"#!/bin/sh\n[ {code} = 0 ] || echo {name} >> '{tmp}/failed'\n"
+                                f"exit {code}\n")
+                stub.chmod(0o755)
+            step = Path(tmp) / "step.sh"
+            step.write_text(re.sub(r"\$\{\{.*?\}\}", "", script), encoding="utf-8")
+            r = subprocess.run(
+                ["bash", "--noprofile", "--norc", *flags, str(step)], cwd=tmp,
+                capture_output=True, text=True,
+                env={**os.environ, "PATH": f"{bin_dir}:{os.environ['PATH']}"})
+            failed = Path(tmp) / "failed"
+            count = len(failed.read_text().split()) if failed.exists() else 0
+        return r.returncode, count, r.stdout + r.stderr
+
+    def test_a_non_fatal_step_warns_and_carries_on(self):
+        steps = {n: s for n, s in refresh_scripts().items() if "non-fatal" in n}
+        self.assertGreater(len(steps), 8)               # the parser works
+        for name, script in steps.items():
+            with self.subTest(step=name):
+                code, failed, out = self.run_step(script)
+                self.assertEqual(code, 0, f"an optional step stopped the run\n{out}")
+                self.assertGreater(failed, 0)
+                self.assertEqual(out.count("::warning::"), failed,
+                                 f"a command failed without a warning\n{out}")
+
+    def test_the_fetch_step_stops_the_run(self):
+        code, _, _ = self.run_step(refresh_scripts()["Fetch new filings"])
+        self.assertNotEqual(code, 0)
 
 
 if __name__ == "__main__":
