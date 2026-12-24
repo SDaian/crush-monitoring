@@ -75,10 +75,12 @@ concurrency:
   group: congress-trades
   cancel-in-progress: false
 
-# `shell: bash` turns on pipefail; GitHub's default shell leaves it off. The
-# steps send their output through `tee` to fetch.log, and without pipefail the
-# exit code is tee's: a failed command looked like a success, and none of the
-# `|| echo "::warning::..."` lines below could ever run.
+# `shell: bash` turns on pipefail; GitHub's default shell leaves it off, and a
+# command piped into `tee` then reports tee's exit code: a failure looks like a
+# success.
+#
+# An optional command goes through scripts/optional.sh. It never stops the run;
+# it notes when and why the command failed, and the last step turns the run red.
 defaults:
   run:
     shell: bash
@@ -133,8 +135,8 @@ jobs:
       - name: Refresh member roster (non-fatal)
         if: github.event.inputs.report_only != 'true'
         run: |
-          python3 -m congress roster \
-            || echo "::warning::roster refresh failed; using committed members.json"
+          scripts/optional.sh "roster refresh failed; using committed members.json" \
+            python3 -m congress roster
 
       # Where each member sits. Runs AFTER the roster because the join key
       # (bioguide) comes from it. A source outage must not fail the run —
@@ -142,8 +144,8 @@ jobs:
       - name: Refresh committee seats (non-fatal)
         if: github.event.inputs.report_only != 'true'
         run: |
-          python3 -m congress committees 2>&1 | tee -a fetch.log \
-            || echo "::warning::committee refresh failed; keeping prior committees.json"
+          scripts/optional.sh "committee refresh failed; keeping prior committees.json" \
+            python3 -m congress committees
 
       - name: Fetch new filings
         if: github.event.inputs.report_only != 'true'
@@ -159,7 +161,7 @@ jobs:
           # actually reaches data that was published before it. state.json
           # gates by filing_id, so without this a bad row stays live forever.
           # Normally zero rows match and the flag is a no-op.
-          python3 -m congress fetch --reparse-invalid $EXTRA 2>&1 | tee fetch.log
+          python3 -m congress fetch --reparse-invalid $EXTRA 2>&1 | tee -a fetch.log
 
       - name: Refresh featured-member holdings (non-fatal)
         if: github.event.inputs.report_only != 'true'
@@ -169,8 +171,8 @@ jobs:
           # re-check. A source outage must not fail the whole refresh. The
           # file carries no timestamp and an outage leaves it untouched, so
           # the commit below happens only when a report really changed.
-          python3 -m congress holdings 2>&1 | tee -a fetch.log \
-            || echo "::warning::holdings refresh failed; keeping prior holdings.json"
+          scripts/optional.sh "holdings refresh failed; the published holdings stay" \
+            python3 -m congress holdings
           # Commit holdings here (not in the final step) so it lands even if the
           # slow price step below stalls on a rate limit. Stage first, then test
           # the *staged* diff — holdings.json may be a brand-new untracked file
@@ -196,8 +198,8 @@ jobs:
           # show the estimated portfolio). Runs AFTER holdings so member pages
           # reflect the freshest annual data. Committed with the trades in the
           # final step; the push triggers Vercel's rebuild.
-          python3 -m congress landing 2>&1 | tee -a fetch.log \
-            || echo "::warning::landing data refresh failed; keeping prior files"
+          scripts/optional.sh "landing data refresh failed; keeping prior files" \
+            python3 -m congress landing
 
       # Open Graph cards, one per ticker and member page. The generator SKIPS
       # a card that already exists, so a normal day renders nothing and the
@@ -208,10 +210,10 @@ jobs:
       - name: Render Open Graph cards for new pages (non-fatal)
         if: github.event.inputs.report_only != 'true'
         run: |
-          npm ci --ignore-scripts --no-audit --no-fund 2>&1 | tail -1 \
-            || echo "::warning::npm ci failed; new Open Graph cards cannot render"
-          node scripts/make_og.mjs 2>&1 | tee -a fetch.log \
-            || echo "::warning::OG card render failed; pages keep the sitewide og.png"
+          scripts/optional.sh "npm ci failed; new Open Graph cards cannot render" \
+            npm ci --ignore-scripts --no-audit --no-fund
+          scripts/optional.sh "OG card render failed; pages keep the sitewide og.png" \
+            node scripts/make_og.mjs
 
       - name: Draft social posts for notable new filings (non-fatal)
         if: github.event.inputs.report_only != 'true'
@@ -227,8 +229,8 @@ jobs:
         run: |
           # Card rendering needs the playwright lib (browser = the runner's
           # preinstalled Chrome, no download). npm ci is cached by setup-node.
-          npm ci --ignore-scripts --no-audit --no-fund 2>&1 | tail -1 \
-            || echo "::warning::npm ci failed; social cards cannot render"
+          scripts/optional.sh "npm ci failed; social cards cannot render" \
+            npm ci --ignore-scripts --no-audit --no-fund
           DRY=""
           if [ "${{ github.event.inputs.social_dry_run }}" = "true" ]; then
             DRY="--dry-run"
@@ -242,8 +244,8 @@ jobs:
               PICK="$PICK --focus ${{ github.event.inputs.social_focus }}"
             fi
           fi
-          python3 -m congress social $DRY $PICK --out-dir social-cards 2>&1 | tee -a fetch.log \
-            || echo "::warning::social drafting failed (non-fatal)"
+          scripts/optional.sh "social drafting failed" \
+            python3 -m congress social $DRY $PICK --out-dir social-cards
 
       - name: Upload rendered social cards (inspection artifact)
         if: github.event.inputs.report_only != 'true'
@@ -262,8 +264,8 @@ jobs:
           # Daily mechanical indicators (RSI / moving averages / volume / 52w)
           # for the AI universe + named signals. Reuses the Twelve Data key.
           # A source outage must not fail the whole refresh.
-          python3 -m congress ai --skip-if-fresh --skip-if-closed 2>&1 | tee -a fetch.log \
-            || echo "::warning::AI indicators refresh failed; keeping prior ai-indicators.json"
+          scripts/optional.sh "AI indicators refresh failed; keeping prior ai-indicators.json" \
+            python3 -m congress ai --skip-if-fresh --skip-if-closed
           # Commit here (not in the final step) so it lands even if the slow
           # price step below stalls. Stage first, then test the staged diff —
           # ai-indicators.json may be brand-new/untracked.
@@ -332,8 +334,8 @@ jobs:
           # via SMTP, the subscribers' copy via Buttondown.
           # Runs before the slow price step so it lands on time; reads the
           # fresh working-tree trades/AI files. A failure must not fail the run.
-          python3 -m congress.daily_report 2>&1 | tee -a fetch.log \
-            || echo "::warning::morning report failed (non-fatal)"
+          scripts/optional.sh "the morning report failed, or one of its emails did not go out" \
+            python3 -m congress.daily_report
           # report_state.json = tomorrow's flip diff; report.json = the web
           # edition rendered by /report; reports/ = the dated archive
           # (/report/<date> + /report/archive). Commit all so the site rebuilds.
@@ -358,14 +360,14 @@ jobs:
           # it a no-op otherwise (Sunday and the pre-close Monday run both
           # see Friday's close), which is where ~29 min of paced sleeping
           # went. A price-source outage must not fail the whole refresh.
-          python3 -m congress prices --skip-if-fresh --skip-if-closed 2>&1 | tee -a fetch.log \
-            || echo "::warning::price refresh failed; keeping prior returns.json"
+          scripts/optional.sh "price refresh failed or is incomplete" \
+            python3 -m congress prices --skip-if-fresh --skip-if-closed
           # The landing step above ran before prices, so the member pages'
           # performance section was built from YESTERDAY's returns. Re-run the
           # (cheap, pure-local) landing generation now that today's returns
           # and performance series exist, so the pages ship today's numbers.
-          python3 -m congress landing 2>&1 | tee -a fetch.log \
-            || echo "::warning::landing re-run after prices failed; pages keep the earlier data"
+          scripts/optional.sh "landing re-run after prices failed; pages keep the earlier data" \
+            python3 -m congress landing
 
       - name: Commit refreshed data
         if: github.event.inputs.report_only != 'true'
@@ -399,8 +401,8 @@ jobs:
       - name: Check the generated site data (non-fatal)
         if: github.event.inputs.report_only != 'true'
         run: |
-          python3 -m unittest discover -s tests/congress -p 'check_*.py' 2>&1 | tee -a fetch.log \
-            || echo "::warning::generated site data broke a rule (non-fatal); this step's log names it"
+          scripts/optional.sh "the generated site data broke a rule" \
+            python3 -m unittest discover -s tests/congress -p 'check_*.py'
 
       # Push half of search indexing: tell the Bing/Yandex family which pages
       # today's refresh changed (Google ignores IndexNow; the sitemap covers
@@ -409,8 +411,8 @@ jobs:
       - name: Ping IndexNow with refreshed pages (non-fatal)
         if: github.event.inputs.report_only != 'true'
         run: |
-          python3 -m congress indexnow 2>&1 | tee -a fetch.log \
-            || echo "::warning::IndexNow ping failed (non-fatal)"
+          scripts/optional.sh "IndexNow ping failed" \
+            python3 -m congress indexnow
 
       # Catch-all for the failure mode a drifting FILES list causes: a
       # generator wrote something no step stages, so it is discarded at the
@@ -446,3 +448,10 @@ jobs:
             debug-dump/
           if-no-files-found: ignore
           retention-days: 7
+
+      # Last, so the data is already pushed: a failed optional command turns
+      # the run red, with the time and the reason. A red morning run also makes
+      # the cron fallback try again in the afternoon (congress/fallback.py).
+      - name: Turn the run red if an optional command failed
+        if: ${{ !cancelled() }}
+        run: scripts/optional.sh --report

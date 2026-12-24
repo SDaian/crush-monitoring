@@ -83,11 +83,11 @@ class TestHoldingsFile(unittest.TestCase):
         self.addCleanup(self._d.cleanup)
         _Clock.moment = datetime(2026, 11, 9, 8, 0, 0, tzinfo=timezone.utc)
 
-    def _run(self):
+    def _run(self, expect=0):
         log = io.StringIO()
         with contextlib.redirect_stdout(log):
             code = cli._cmd_holdings(types.SimpleNamespace(output=str(self.out)))
-        self.assertEqual(code, 0)
+        self.assertEqual(code, expect)
         return log.getvalue()
 
     def test_a_later_run_writes_the_same_bytes(self):
@@ -114,6 +114,19 @@ class TestHoldingsFile(unittest.TestCase):
         self.assertIn("Bob Senate: fetch failed; kept the published holdings", log2)
         self.assertIn("error: eFD disclaimer POST refused: HTTP 403", log2)
         self.assertIn("::warning::holdings unavailable for Bob Senate", log2)
+
+    def test_only_a_run_that_read_nothing_is_a_failed_run(self):
+        # One source down: a gap in the log, exit 0 (the test above). Every
+        # source down: the kept file still looks complete, so the exit code
+        # is the only thing that can say the refresh failed.
+        self._run()
+        first = self.out.read_bytes()
+        self.senate_down = True
+        with mock.patch.object(holdings, "house_latest_annual",
+                               side_effect=OSError("no route")):
+            log = self._run(expect=1)
+        self.assertEqual(self.out.read_bytes(), first)
+        self.assertIn("every fetch failed", log)
 
     def test_a_failure_with_nothing_to_keep_publishes_no_error_text(self):
         self.senate_down = True

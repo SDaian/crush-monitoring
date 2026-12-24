@@ -82,14 +82,14 @@ def _post(payload: dict, key: str) -> tuple[int, str]:
         return resp.status, resp.read().decode("utf-8", "replace")
 
 
-def send(subject: str, html: str) -> bool:
-    """Broadcast the digest to confirmed subscribers. Best-effort: returns
-    False and warns on any failure so a newsletter problem never fails the
-    refresh or blocks the owner's own copy."""
+def send(subject: str, html: str) -> bool | None:
+    """Broadcast the digest to confirmed subscribers. Best-effort: warns and
+    returns False on any failure, so a newsletter problem never blocks the
+    owner's own copy. None means no key: skipped by choice, not a failure."""
     key = os.environ.get(ENV_KEY, "").strip()
     if not key:
         print("BUTTONDOWN_API_KEY not set — skipping subscriber broadcast")
-        return False
+        return None
     try:
         status, body = _post(build_payload(subject, html), key)
     except urllib.error.HTTPError as exc:

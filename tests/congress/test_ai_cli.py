@@ -238,6 +238,57 @@ class TestAiCommand(unittest.TestCase):
             self.assertEqual(cli._cmd_ai(args), 0)
             self.assertFalse(out.exists())  # no key → wrote nothing
 
+    def test_an_outage_is_a_failure_and_keeps_the_file(self):
+        with TemporaryDirectory() as d:
+            out = Path(d) / "ai-indicators.json"
+            args = types.SimpleNamespace(output=str(out),
+                                         index=str(Path(d) / "absent.json"))
+            self.assertEqual(cli._cmd_ai(args), 0)
+            first = out.read_bytes()
+            prices.fetch_raw = lambda session, tk, key: '{"status": "error"}'
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(cli._cmd_ai(args), 1)
+            self.assertEqual(out.read_bytes(), first)
+
+
+class TestPricesCommand(unittest.TestCase):
+    """`congress prices`: the exit code says whether prices arrived."""
+
+    setUp, tearDown = TestAiCommand.setUp, TestAiCommand.tearDown
+
+    def _prices(self, d, down=()):
+        trades = Path(d) / "trades.json"
+        trades.write_text(json.dumps({"trades": [{
+            "id": "t1", "member": "Nancy Pelosi", "ticker": "NVDA",
+            "type": "buy", "asset_type": "Stock", "tx_date": "2025-03-03",
+            "filing_date": "2025-03-20", "chamber": "house",
+            "amount_lo": 1001, "amount_hi": 15000}]}), encoding="utf-8")
+        prices.fetch_raw = lambda session, tk, key: (
+            '{"status": "error"}' if tk in down or "*" in down
+            else _ascending_body(20))
+        with contextlib.redirect_stdout(io.StringIO()) as log:
+            code = cli._cmd_prices(types.SimpleNamespace(
+                trades=str(trades), output=str(Path(d) / "returns.json"),
+                perf_output=str(Path(d) / "performance.json"), top=0, limit=0))
+        return code, log.getvalue()
+
+    def test_exit_codes(self):
+        with TemporaryDirectory() as d:
+            out = Path(d) / "returns.json"
+            code, log = self._prices(d)
+            self.assertEqual(code, 0, log)
+            first = out.read_bytes()
+            # The source is down: nothing is written over the good file.
+            code, log = self._prices(d, down={"*"})
+            self.assertEqual((code, out.read_bytes()), (1, first))
+            self.assertIn("::warning::priced 0/1 buys", log)
+            # Only the benchmark is missing: the returns are written, and the
+            # run still says that every member page loses its comparison.
+            code, log = self._prices(d, down={"SPY"})
+            self.assertEqual(code, 1)
+            self.assertIn("::warning::benchmark fetch failed", log)
+            self.assertNotIn("bench_pct", json.loads(out.read_text())["returns"]["t1"])
+
 
 if __name__ == "__main__":
     unittest.main()

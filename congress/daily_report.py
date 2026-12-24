@@ -545,27 +545,27 @@ def traffic_periods(today_iso: str) -> list[str]:
 
 
 def send_traffic_emails(today_iso: str, member_names: dict | None = None) -> int:
-    """Send today's traffic emails; return how many went out.
+    """Send today's traffic emails; return how many FAILED to go out.
 
     Deliberately OUTSIDE the quiet-day gate. Site traffic changes whether or
     not the market opened, and the gate skips Sunday and the pre-close Monday
     run — which is exactly when the weekly report is due, so gating it would
     have made the weekly email the one that rarely arrives.
     """
-    sent = 0
+    failed = 0
     for kind in traffic_periods(today_iso):
         traffic = analytics.period_summary(kind, today_iso)
         if not traffic:
             continue
         tr = build_traffic_email(traffic, today_iso, member_names)
-        send_email(tr["subject"], tr["markdown"], tr["html"])
-        sent += 1
-    return sent
+        if send_email(tr["subject"], tr["markdown"], tr["html"]) is False:
+            failed += 1
+    return failed
 
 
 # --- Email (SMTP, stdlib) ------------------------------------------------
 
-def send_email(subject: str, text_body: str, html_body: str) -> bool:
+def send_email(subject: str, text_body: str, html_body: str) -> bool | None:
     """Send the report by SMTP if creds are configured, else no-op.
 
     Reads SMTP_USER / SMTP_PASS (required), SMTP_HOST (default smtp.gmail.com),
@@ -573,15 +573,16 @@ def send_email(subject: str, text_body: str, html_body: str) -> bool:
     (default = SMTP_USER) and REPORT_EMAIL_FROM (default = SMTP_USER — set it
     to send as a verified brand address while logging in as another account;
     it must be an address the SMTP host is authorised to send for, or SPF/DKIM
-    alignment fails and the mail lands in spam). Best-effort: returns False and warns on any failure
-    so a mail outage never fails the refresh. Credentials come only from env
-    (GitHub secrets) and are never logged.
+    alignment fails and the mail lands in spam). Best-effort: warns and returns
+    False on any failure, so a mail outage never blocks the other emails. None
+    means no credentials: skipped by choice, not a failure. Credentials come
+    only from env (GitHub secrets) and are never logged.
     """
     user = os.environ.get("SMTP_USER", "").strip()
     password = os.environ.get("SMTP_PASS", "").strip()
     if not user or not password:
         print("SMTP_USER/SMTP_PASS not set — skipping the owner's email")
-        return False
+        return None
     # GitHub renders undefined `vars.*` as empty strings, so fall back with `or`.
     host = os.environ.get("SMTP_HOST", "").strip() or "smtp.gmail.com"
     port = int(os.environ.get("SMTP_PORT", "").strip() or "587")
@@ -671,6 +672,9 @@ def archive_report(payload: dict, counts: dict, today_iso: str) -> None:
 
 
 def main() -> int:
+    """Send today's emails. Returns 1 when one that is configured did not go
+    out, so the run can say so (scripts/optional.sh); what WAS delivered is
+    recorded first, so a retry never sends it twice."""
     state = _load(STATE_JSON, {})
     today_iso = datetime.now(timezone.utc).date().isoformat()
     force = os.environ.get("REPORT_FORCE", "").strip().lower() in ("1", "true", "yes")
@@ -726,7 +730,7 @@ def main() -> int:
     # changes whether or not the market opened. Non-fatal: None unless
     # VERCEL_TOKEN + VERCEL_PROJECT_ID are set, so the run never fails on
     # analytics. Real names for the member-page breakdown (slug → display).
-    send_traffic_emails(today_iso, {
+    failed = send_traffic_emails(today_iso, {
         m["slug"]: m["name"]
         for m in _load(MEMBER_INDEX_JSON, {}).get("members", [])
     })
@@ -735,7 +739,7 @@ def main() -> int:
     if not news and not force:
         print("nothing new since the last report (market closed, no new "
               "filings) — skipping the send")
-        return 0
+        return 1 if failed else 0
     print("sending: " + ("; ".join(news) if news else "forced"))
 
     # The owner's copy, over SMTP. Best-effort: a no-op without credentials.
@@ -746,14 +750,16 @@ def main() -> int:
     # non-fatal — the owner's copy above must land either way. Runs inside the
     # per-day idempotency gate, so subscribers can't be double-sent.
     broadcast_ok = buttondown.send(title, report["html_embed"])
+    failed += (email_ok is False) + (broadcast_ok is False)
 
     if not (email_ok or broadcast_ok):
         # Nothing was delivered — don't record today as done, so the next run
         # retries rather than the idempotency gate skipping it. Either copy
         # counts: a broadcast that went out with the owner's email down must
         # be recorded, or the next run sends it to every subscriber again.
-        print("::warning::no email was delivered — not recording state")
-        return 0
+        print("no email was delivered — not recording state, so the next run "
+              "tries again")
+        return 1 if failed else 0
     print(f"report delivered ({report['counts']})")
     # Publish the web version of this report for /report and archive the dated
     # copy (both committed by the Action). Best-effort: a write failure must
@@ -774,7 +780,7 @@ def main() -> int:
                    separators=(",", ":"), ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
-    return 0
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":

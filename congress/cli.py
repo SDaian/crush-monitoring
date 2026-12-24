@@ -455,7 +455,7 @@ def _cmd_holdings(args: argparse.Namespace) -> int:
         print(
             "::warning::no member holdings parsed — keeping existing holdings.json"
         )
-        return 0
+        return 1
     payload = {
         "meta": {
             "_comment": (
@@ -511,6 +511,12 @@ def _cmd_holdings(args: argparse.Namespace) -> int:
             # Surfaces in the Action log's annotations, so a new gap is visible
             # without reading the whole run output.
             print(f"::warning::holdings unavailable for {name} — {why}")
+    # One source refusing us is a gap to list above. Not reading a single
+    # report is a refresh that failed, whatever the kept file still holds.
+    if errors and not any(name not in errors and rec.get("source_url")
+                          for name, rec in out.items()):
+        print("::warning::no annual report could be read — every fetch failed")
+        return 1
     return 0
 
 
@@ -891,7 +897,7 @@ def _cmd_prices(args: argparse.Namespace) -> int:
             f"::warning::priced 0/{stats['total_buys']} buys — price source "
             "unreachable or key invalid; keeping existing returns.json"
         )
-        return 0
+        return 1
     payload = {
         "meta": {
             "_comment": (
@@ -957,7 +963,8 @@ def _cmd_prices(args: argparse.Namespace) -> int:
             f"performance series for {len(perf['members'])} member(s) "
             f"→ {perf_out}"
         )
-    return 0
+    # Without the benchmark, every member page loses its performance section.
+    return 0 if bench else 1
 
 
 def _load_prev_emitted(path: Path) -> set[str]:
@@ -1113,7 +1120,7 @@ def _cmd_ai(args: argparse.Namespace) -> int:
             "::warning::computed 0 AI tickers — price source unreachable or "
             "key invalid; keeping existing ai-indicators.json"
         )
-        return 0
+        return 1
 
     # Market-wide context (one line, the same on every surface). Fetched after
     # the universe so a volatility outage can never cost us the readings.

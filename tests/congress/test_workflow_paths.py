@@ -17,6 +17,7 @@ import argparse
 import importlib.util
 import os
 import re
+import shutil
 import subprocess
 import textwrap
 import unittest
@@ -218,52 +219,127 @@ def refresh_scripts() -> dict[str, str]:
     return out
 
 
-class TestStepsReportFailure(unittest.TestCase):
+class TestOptionalCommands(unittest.TestCase):
     """Runs the real step scripts with every command failing.
 
-    The steps used to pipe into ``tee`` in GitHub's default shell, which has
-    no pipefail, so the exit code was tee's. Ten steps could fail with a green
-    run, no warning, and yesterday's data still on the site.
+    An optional command must not stop the run, and must not fail unseen. Both
+    rules were once broken in silence: the steps piped into ``tee`` in
+    GitHub's default shell, which has no pipefail, so the exit code was tee's
+    and no warning could print.
     """
 
-    def run_step(self, script: str) -> tuple[int, int, str]:
-        """(exit code, commands that failed, output) of one step."""
+    REPORT = "Turn the run red if an optional command failed"
+
+    def setUp(self):
+        self._d = TemporaryDirectory()
+        self.addCleanup(self._d.cleanup)
+        self.dir = Path(self._d.name)
+        (self.dir / "scripts").mkdir()
+        shutil.copy2(REPO_ROOT / "scripts" / "optional.sh", self.dir / "scripts")
+        (self.dir / "bin").mkdir()
+        for name in ("python3", "node", "npm"):
+            self.stub(name, f"echo {name} >> '{self.dir}/failed'; "
+                            f"echo 'OSError: {name} is 100% down'; exit 1")
+        self.stub("git", "exit 0")
+        # Set here, or a test inside the Action would write to the real ones.
+        self.env = {**os.environ, "RUNNER_TEMP": str(self.dir),
+                    "GITHUB_STEP_SUMMARY": str(self.dir / "summary.md"),
+                    "PATH": f"{self.dir / 'bin'}:{os.environ['PATH']}"}
+
+    def stub(self, name: str, body: str) -> None:
+        path = self.dir / "bin" / name
+        path.write_text(f"#!/bin/sh\n{body}\n", encoding="utf-8")
+        path.chmod(0o755)
+
+    def run_script(self, script: str) -> tuple[int, str]:
         # The flags GitHub uses: with `shell: bash` in the defaults, without it.
         strict = re.search(r"^defaults:\n  run:\n    shell: bash$",
                            WORKFLOW.read_text(encoding="utf-8"), re.M)
-        flags = ["-e", "-o", "pipefail"] if strict else ["-e"]
-        with TemporaryDirectory() as tmp:
-            bin_dir = Path(tmp) / "bin"
-            bin_dir.mkdir()
-            for name, code in (("python3", 1), ("node", 1), ("npm", 1), ("git", 0)):
-                stub = bin_dir / name
-                stub.write_text(f"#!/bin/sh\n[ {code} = 0 ] || echo {name} >> '{tmp}/failed'\n"
-                                f"exit {code}\n")
-                stub.chmod(0o755)
-            step = Path(tmp) / "step.sh"
-            step.write_text(re.sub(r"\$\{\{.*?\}\}", "", script), encoding="utf-8")
-            r = subprocess.run(
-                ["bash", "--noprofile", "--norc", *flags, str(step)], cwd=tmp,
-                capture_output=True, text=True,
-                env={**os.environ, "PATH": f"{bin_dir}:{os.environ['PATH']}"})
-            failed = Path(tmp) / "failed"
-            count = len(failed.read_text().split()) if failed.exists() else 0
-        return r.returncode, count, r.stdout + r.stderr
+        step = self.dir / "step.sh"
+        step.write_text(re.sub(r"\$\{\{.*?\}\}", "", script), encoding="utf-8")
+        r = subprocess.run(
+            ["bash", "--noprofile", "--norc", "-e",
+             *(["-o", "pipefail"] if strict else []), str(step)],
+            cwd=self.dir, capture_output=True, text=True, env=self.env)
+        return r.returncode, r.stdout + r.stderr
 
-    def test_a_non_fatal_step_warns_and_carries_on(self):
+    def reason(self, output: str, code: int = 1) -> str:
+        """The reason optional.sh gives for a command that prints this."""
+        (self.dir / "output").write_text(output, encoding="utf-8")
+        self.stub("boom", f"cat '{self.dir}/output'; exit {code}")
+        _, out = self.run_script('scripts/optional.sh "x failed" boom')
+        return re.findall(r"^::warning::.*? Why: (.*)$", out, re.M)[-1]
+
+    def test_every_optional_step_carries_on_and_the_run_ends_red(self):
         steps = {n: s for n, s in refresh_scripts().items() if "non-fatal" in n}
         self.assertGreater(len(steps), 8)               # the parser works
         for name, script in steps.items():
             with self.subTest(step=name):
-                code, failed, out = self.run_step(script)
+                (self.dir / "failed").unlink(missing_ok=True)
+                code, out = self.run_script(script)
                 self.assertEqual(code, 0, f"an optional step stopped the run\n{out}")
-                self.assertGreater(failed, 0)
-                self.assertEqual(out.count("::warning::"), failed,
+                failed = (self.dir / "failed").read_text().split()
+                self.assertEqual(out.count("::warning::"), len(failed),
                                  f"a command failed without a warning\n{out}")
+        commands = sum(s.count("scripts/optional.sh") for s in steps.values())
+        code, out = self.run_script(refresh_scripts()[self.REPORT])
+        self.assertEqual(code, 1)
+        errors = re.findall(r"^::error::(.*)$", out, re.M)
+        self.assertEqual(len(errors), commands)
+        for line in errors:                             # when, what and why
+            self.assertRegex(line, r"^\d\d \w{3}, \d\d:\d\d UTC: \w.*\. "
+                                   r"Why: OSError: \w+ is 100%25 down$")
+        summary = (self.dir / "summary.md").read_text(encoding="utf-8")
+        self.assertEqual(summary.count("\n**Why:** OSError"), commands)
+        self.assertIn("python3 -m congress holdings", summary)
+
+    def test_a_good_run_stays_green(self):
+        for name in ("python3", "node", "npm"):
+            self.stub(name, "echo fine")
+        for script in refresh_scripts().values():
+            if "optional.sh" in script:
+                code, out = self.run_script(script)
+                self.assertEqual((code, out.count("::")), (0, 0), out)
+        self.assertFalse((self.dir / "summary.md").exists())
+
+    def test_the_last_step_reports_even_after_a_hard_failure(self):
+        text = WORKFLOW.read_text(encoding="utf-8")
+        self.assertEqual(list(refresh_scripts())[-1], self.REPORT)
+        self.assertRegex(text, re.escape(self.REPORT)
+                         + r"\n        if: \$\{\{ !cancelled\(\) \}\}\n")
 
     def test_the_fetch_step_stops_the_run(self):
-        code, _, _ = self.run_step(refresh_scripts()["Fetch new filings"])
+        code, _ = self.run_script(refresh_scripts()["Fetch new filings"])
         self.assertNotEqual(code, 0)
+
+    def test_the_reason_is_the_line_that_states_one(self):
+        # A crash: the exception, not the frames above it.
+        self.assertEqual(self.reason(
+            "wrote 3 files\nTraceback (most recent call last):\n"
+            '  File "x.py", line 3, in <module>\n'
+            "requests.exceptions.ConnectionError: no route to host\n"),
+            "requests.exceptions.ConnectionError: no route to host")
+        # Our own warning, even when ordinary lines follow it.
+        self.assertEqual(self.reason(
+            "::warning::Buttondown broadcast failed: HTTP 500\n"
+            "report delivered (12 disclosures)\n"),
+            "Buttondown broadcast failed: HTTP 500")
+        # npm ends with the path of its log; node ends with its version.
+        self.assertEqual(self.reason(
+            "npm error code ENOTFOUND\nnpm error network request failed\n"
+            "npm error A complete log of this run can be found in: /x.log\n"),
+            "npm error network request failed")
+        self.assertEqual(self.reason(
+            "Error: no #card element in og_template.html\n    at file:///x.mjs:1\n"
+            "\nNode.js v20.1.0\n"), "Error: no #card element in og_template.html")
+        self.assertEqual(self.reason(
+            "### Social drafts (LIVE)\n- ❌ house:1: TypefullyError: HTTP 422\n"
+            "- done: 0 drafted, 1 failed, 0 deferred\n"),
+            "- ❌ house:1: TypefullyError: HTTP 422")
+        # Nothing that looks like a reason: the last line. Nothing at all: say so.
+        self.assertEqual(self.reason("indexnow: submitted 130 URLs → HTTP 429\n\n"),
+                         "indexnow: submitted 130 URLs → HTTP 429")
+        self.assertEqual(self.reason("", code=137), "no output")
 
 
 if __name__ == "__main__":
