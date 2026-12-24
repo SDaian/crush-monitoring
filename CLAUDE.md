@@ -285,6 +285,16 @@ sites, published on the Vercel site (`landing/`). Full details in
   and a post-push workflow step fails the run if anything under `docs/data`,
   `landing/src/data` or `congress/` is left uncommitted. When you add a
   generator output, add its path to `FILES`.
+- **An optional step that fails must say so.** The daily Action's non-fatal
+  steps end in `|| echo "::warning::…"`, and until 24 December 2026 that line
+  could not run: the output goes through `tee`, GitHub's default shell has no
+  pipefail, so the exit code was tee's. A failed holdings, prices or report
+  step would have shown green while the site kept old data (the 40 runs before
+  the fix had none). `defaults: run: shell: bash` at the top of the workflow
+  turns pipefail on for every step, so every piped command in an optional step
+  needs its own `||`, or it stops the run.
+  `test_workflow_paths.py` runs the real step scripts with every command
+  failing and holds both halves: a warning per failure, and exit 0.
 - **Real holdings vs. trades:** PTRs disclose *trades*; a member's actual
   positions come from their **annual** report. `congress/holdings.py` parses the
   individual **stocks and options** from each featured member's latest annual FD
@@ -1034,8 +1044,8 @@ Conventions:
   member's trades table and holdings list, and on `/late`, links its page
   through `landing_data.page_link`, which returns a slug only when the page
   exists — `check_generated.py` reports any generated link to a missing page),
-  and deep-linked from the morning email via `daily_report.ticker_links` at the page's clean
-  address. **No link carries a tracking tag** (removed Nov 2026, with
+  and deep-linked from the morning email via `daily_report.ticker_links` at the
+  page's clean address. **No link carries a tracking tag** (removed Nov 2026, with
   Buttondown's "UTM information" add-on switched off in its Email settings):
   the tagged addresses leaked onto public pages, Google indexed them as
   separate pages (14% of impressions in three months, and the clean `/tracker`
@@ -1101,9 +1111,10 @@ Conventions:
   Nancy Pelosi disclose trades on time?") answered from the page's own
   numbers, the entity named in full, ≤60 words (the gate tests each builder's
   longest case; `check_generated.py` reads every published answer).
-  `Faq.astro` renders the list and `faqSchema()` builds the FAQPage markup from the SAME list, so what an answer engine quotes is what a
-  reader sees; `/how-it-works` uses the same pair. Two rules: a question with
-  no data behind it is **omitted**, never answered with a zero ("What does
+  `Faq.astro` renders the list and `faqSchema()` builds the FAQPage markup from
+  the SAME list, so what an answer engine quotes is what a reader sees;
+  `/how-it-works` uses the same pair. Two rules: a question with no data behind
+  it is **omitted**, never answered with a zero ("What does
   she own?" needs parsed holdings), and a yes/no question opens with the word
   that answers it — a first draft opened a clean filing record with "No."
   Google shows FAQ rich results only for government and health sites since
