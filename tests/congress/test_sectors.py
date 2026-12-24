@@ -9,9 +9,6 @@ from tempfile import TemporaryDirectory
 
 from congress import sectors
 
-INDEX_PATH = (Path(__file__).resolve().parents[2]
-              / "landing" / "src" / "data" / "tickers" / "_index.json")
-
 
 class TestLoad(unittest.TestCase):
     def test_the_shipped_file_parses(self):
@@ -73,18 +70,6 @@ class TestShippedMaps(unittest.TestCase):
         keys = re.findall(r'^\s*"([A-Z0-9.]+)":\s*"\w+",?$', raw, re.M)
         dupes = [k for k, n in Counter(keys).items() if n > 1]
         self.assertEqual(dupes, [])
-
-    def test_every_ticker_page_carries_an_industry(self):
-        # The badge and the /tickers filter both assume full coverage of the
-        # generated page set. A new page arriving unclassified must fail here,
-        # not ship a blank badge.
-        try:
-            index = json.loads(INDEX_PATH.read_text(encoding="utf-8"))
-        except OSError:
-            self.skipTest("ticker index not generated")
-        missing = [t["ticker"] for t in index["tickers"]
-                   if not sectors.ticker_sector(t["ticker"], self.DATA)]
-        self.assertEqual(missing, [])
 
     def test_labels_fit_the_industry_select(self):
         # The <select> on /tickers takes its width from its longest option, so

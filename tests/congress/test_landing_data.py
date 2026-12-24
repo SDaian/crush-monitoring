@@ -724,22 +724,6 @@ class TestTableTickerLinks(unittest.TestCase):
         self.assertEqual(by["NVDA"]["tickerSlug"], "nvda")
         self.assertNotIn("tickerSlug", by["ZZZQ"])
 
-    def test_generated_links_all_point_at_generated_pages(self):
-        data = Path(__file__).resolve().parents[2] / "landing" / "src" / "data"
-        pages = {f.stem for f in (data / "tickers").glob("*.json")
-                 if not f.name.startswith("_")}
-        dead = set()
-        for f in (data / "members").glob("*.json"):
-            if f.name.startswith("_"):
-                continue
-            m = json.loads(f.read_text())
-            rows = m["trades"] + ((m.get("holdings") or {}).get("ranked") or [])
-            dead |= {r["tickerSlug"] for r in rows
-                     if r.get("tickerSlug") and r["tickerSlug"] not in pages}
-        late = json.loads((data / "late.json").read_text())
-        dead |= {r["tickerSlug"] for r in late["worst"]
-                 if r.get("tickerSlug") and r["tickerSlug"] not in pages}
-        self.assertEqual(dead, set())
 
 
 class TestLastFiling(unittest.TestCase):
@@ -867,15 +851,6 @@ class TestFaq(unittest.TestCase):
             self.assertIn("NVDA", x["a"])          # self-contained, never "it"
             self.assertLessEqual(len(x["a"].split()), 60)
 
-    def test_real_pages_stay_within_the_answer_length(self):
-        data = Path(__file__).resolve().parents[2] / "landing" / "src" / "data"
-        files = list(data.glob("members/*.json")) + list(data.glob("tickers/*.json"))
-        self.assertTrue(files)
-        for f in files:
-            if f.name.startswith("_"):
-                continue
-            for x in json.loads(f.read_text()).get("faq", []):
-                self.assertLessEqual(len(x["a"].split()), 60, (f.name, x["q"]))
 
 
 class TestSameCompany(unittest.TestCase):
@@ -1033,10 +1008,26 @@ class TestBuying(unittest.TestCase):
         p = ld.buying_payload([])
         self.assertEqual((p["rows"], p["faq"]), ([], []))
 
-    def test_real_answers_stay_within_the_length(self):
-        data = Path(__file__).resolve().parents[2] / "landing" / "src" / "data" / "buying.json"
-        for x in json.loads(data.read_text())["faq"]:
-            self.assertLessEqual(len(x["a"].split()), 60, x["q"])
+    def test_the_longest_answers_stay_within_the_length(self):
+        # Every clause at once: options bought, a two-class label among the
+        # top three (GOOGL and GOOG), long names, more than two buyers. Built
+        # here and not read from buying.json: the gate must not depend on what
+        # yesterday's run published (see check_generated.py).
+        buyers = ["Gilbert Ray Cisneros, Jr.", "John J. McGuire III",
+                  "Marjorie Taylor Greene"]
+        ts = [self._t(m, tk, "2026-09-20") for m in buyers for tk in ("GOOGL", "GOOG", "MSFT")]
+        ts += [{**self._t(m, "TSM", "2026-09-20", asset_type=kind, hi=5_000_000, lo=1_000_001),
+                "asset": "Taiwan Semiconductor Manufacturing Company Ltd. American Shares"}
+               for m in buyers for kind in ("Option", "Stock")]
+        p = ld.buying_payload(ts)
+        answers = {x["q"]: x["a"] for x in p["faq"]}
+        what = answers["What stocks is Congress buying?"]
+        self.assertIn("of them options", what)
+        self.assertIn("GOOGL and GOOG (3 members)", what)
+        self.assertIn("and others", answers[
+            "What is the largest stock purchase Congress disclosed recently?"])
+        for q, a in answers.items():
+            self.assertLessEqual(len(a.split()), 60, q)
 
 
 class TestMemberIndexPerf(unittest.TestCase):

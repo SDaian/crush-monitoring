@@ -383,6 +383,17 @@ jobs:
           git pull --rebase --autostash -X theirs origin "${GITHUB_REF_NAME}"
           git push
 
+      # The rules about published data (answer length, links, an industry per
+      # stock page). They read what this run just wrote, so they run here and
+      # not in the test gate at the top: in the gate, one bad committed file
+      # stopped every later run, and only a run can rewrite the file.
+      - name: Check the generated site data (non-fatal)
+        if: github.event.inputs.report_only != 'true'
+        run: |
+          set -o pipefail # tee must not mask a failed check
+          python3 -m unittest discover -s tests/congress -p 'check_*.py' 2>&1 | tee -a fetch.log \
+            || echo "::warning::generated site data broke a rule (non-fatal); this step's log names it"
+
       # Push half of search indexing: tell the Bing/Yandex family which pages
       # today's refresh changed (Google ignores IndexNow; the sitemap covers
       # it). After the data push so the deploy is underway; non-fatal — a
