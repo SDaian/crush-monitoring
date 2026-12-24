@@ -352,12 +352,14 @@ sites, published on the Vercel site (`landing/`). Full details in
   business) map to **no committee at all** — they exist to classify stocks, and
   adding one to a committee would silently widen the member-page flag. The
   `committees` map stays deliberately partial (above). Three guards:
-  `tests/congress/test_sectors.py` fails if any generated ticker page lacks an
-  industry, if a symbol is listed twice (`json.loads` keeps the last duplicate
-  silently), or if a label exceeds **21 characters** — the industry `<select>`
-  takes its width from its longest option and a longer label pushes the control
-  off a 320px screen. `write_ticker_files` also emits a `::warning::` per
-  unclassified page, because the page universe is re-picked every run.
+  `tests/congress/test_sectors.py` fails if a symbol is listed twice
+  (`json.loads` keeps the last duplicate silently), or if a label exceeds
+  **21 characters** — the industry `<select>` takes its width from its longest
+  option and a longer label pushes the control off a 320px screen. The third,
+  an industry for every generated ticker page, is a rule about published data,
+  so `tests/congress/check_generated.py` holds it after the refresh (below).
+  `write_ticker_files` also emits a `::warning::` per unclassified page,
+  because the page universe is re-picked every run.
 - **Trading performance vs the S&P 500 (member pages):** the prices run also
   fetches one benchmark series (SPY) and (a) stamps each priced buy in
   `returns.json` with `bench_pct` — the index's move over the *same* window —
@@ -846,7 +848,21 @@ sites, published on the Vercel site (`landing/`). Full details in
   (with the filer-name spellings as `aliases`).
 - **Run both test suites before committing:**
   `python3 -m unittest discover -s tests/predictor -p 'test_*.py'` and
-  `python3 -m unittest discover -s tests/congress -p 'test_*.py'`.
+  `python3 -m unittest discover -s tests/congress -p 'test_*.py'`. After a
+  change to a generator, also run its data checks: the same command with
+  `-p 'check_*.py'`.
+- **The test gate never reads what the pipeline published.** `test_*.py` runs
+  at the top of the daily Action, before the fetch, so a rule it checks
+  against a committed page is a trap: a page that breaks it stops the run, and
+  only a run can rewrite the page. On 24 December 2026 one FAQ answer grew to
+  61 words overnight (the limit is 60). The refresh and its fallback both
+  stopped, no report went out, and every later run would have failed too. A
+  rule about our code belongs in `test_*.py`, with the worst case built in the
+  test. A rule about the published data belongs in
+  `tests/congress/check_generated.py`, which the Action runs after the push
+  and which only warns. `test_workflow_paths.py` fails if a gate test reads
+  `landing/src/data`, or if either file pattern matches nothing (unittest
+  finds no tests and still exits 0).
 - **The tracker is now a native page** at `landing/src/pages/tracker.astro`
   (`/tracker`), rebuilt in the Capitol Ledger design system rather than the
   standalone `docs/trades.html`. It is deliberately **trimmed to two tabs** —
@@ -1017,8 +1033,8 @@ Conventions:
   in both directions (member chips carry `hasPage`/`slug`; every ticker in a
   member's trades table and holdings list, and on `/late`, links its page
   through `landing_data.page_link`, which returns a slug only when the page
-  exists — a test fails on any generated link to a missing page), and deep-linked from
-  the morning email via `daily_report.ticker_links` at the page's clean
+  exists — `check_generated.py` reports any generated link to a missing page),
+  and deep-linked from the morning email via `daily_report.ticker_links` at the page's clean
   address. **No link carries a tracking tag** (removed Nov 2026, with
   Buttondown's "UTM information" add-on switched off in its Email settings):
   the tagged addresses leaked onto public pages, Google indexed them as
@@ -1083,9 +1099,9 @@ Conventions:
   `ticker_faq` / `member_faq` build a Q&A list into each payload — the
   questions people type ("Who in Congress has traded NVDA stock?", "Does
   Nancy Pelosi disclose trades on time?") answered from the page's own
-  numbers, the entity named in full, ≤60 words (a test holds every generated
-  answer to it). `Faq.astro` renders the list and `faqSchema()` builds the
-  FAQPage markup from the SAME list, so what an answer engine quotes is what a
+  numbers, the entity named in full, ≤60 words (the gate tests each builder's
+  longest case; `check_generated.py` reads every published answer).
+  `Faq.astro` renders the list and `faqSchema()` builds the FAQPage markup from the SAME list, so what an answer engine quotes is what a
   reader sees; `/how-it-works` uses the same pair. Two rules: a question with
   no data behind it is **omitted**, never answered with a zero ("What does
   she own?" needs parsed holdings), and a yes/no question opens with the word

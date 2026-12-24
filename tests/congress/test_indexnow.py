@@ -44,23 +44,10 @@ class TestDailyUrls(unittest.TestCase):
         self.assertIn("https://capitolledger.io/tickers/tsm", urls)
         self.assertNotIn("https://capitolledger.io/tickers/vst", urls)
 
-    def test_real_repo_data_matches_the_sitemap_rule(self):
-        ix = json.loads((indexnow.LANDING_DATA / "tickers" / "_index.json")
-                        .read_text())["tickers"]
-        hidden = {f"{indexnow.SITE}/tickers/{t['slug']}" for t in ix
-                  if t.get("indexable") is False}
-        self.assertFalse(hidden & set(indexnow.daily_urls()))
-
     def test_missing_indexes_still_submit_sections(self):
         with TemporaryDirectory() as d:
             urls = indexnow.daily_urls(Path(d))
         self.assertEqual(len(urls), len(indexnow.DAILY_PAGES))
-
-    def test_real_repo_data(self):
-        # Against the committed landing data: every generated page is present.
-        urls = indexnow.daily_urls()
-        self.assertGreater(len(urls), 20)
-        self.assertIn("https://capitolledger.io/members/nancy-pelosi", urls)
 
 
 class TestPayloadAndKey(unittest.TestCase):

@@ -206,6 +206,8 @@ offline.
 ```bash
 # offline tests: no network, no third-party packages
 python3 -m unittest discover -s tests/congress -p 'test_*.py'
+# the published pages against their rules; the Action runs it after a refresh
+python3 -m unittest discover -s tests/congress -p 'check_*.py'
 
 # live commands (pip install -r congress/requirements.txt first)
 python3 -m congress fetch --dry-run          # list what would be fetched

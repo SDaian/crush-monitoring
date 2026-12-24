@@ -184,6 +184,25 @@ class TestWorkflowCommands(unittest.TestCase):
                 f"the workflow runs `python3 -m congress {name}`, "
                 "which is not a registered command")
 
+    def test_every_suite_the_workflow_runs_has_files(self):
+        # unittest discovers nothing and still exits 0, so a renamed file
+        # would switch the generated-data checks off in silence.
+        here = Path(__file__).parent
+        patterns = re.findall(r"unittest discover -s tests/congress -p '([^']+)'",
+                              self.text)
+        self.assertEqual(patterns, ["test_*.py", "check_*.py"])
+        for pattern in patterns:
+            self.assertTrue(list(here.glob(pattern)), pattern)
+
+    def test_the_gate_reads_no_generated_page(self):
+        # The gate runs before the refresh. A rule it checks against
+        # yesterday's pages locks the pipeline when a page breaks it, because
+        # only a run can rewrite the page. Such a rule goes in check_*.py.
+        reads = re.compile(r'"src"\s*/\s*"data"')
+        guilty = [f.name for f in sorted(Path(__file__).parent.glob("test_*.py"))
+                  if reads.search(f.read_text(encoding="utf-8"))]
+        self.assertEqual(guilty, [])
+
 
 if __name__ == "__main__":
     unittest.main()

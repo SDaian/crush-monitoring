@@ -568,8 +568,8 @@ def buying_faq(p: dict) -> list[dict]:
               f"{_day(p['to'])}, {filers_label(p['members'], 0)} disclosed "
               f"{p['buys']:,} purchases"
               + (f", {p['options']:,} of them options," if p.get("options") else "")
-              + f" across {p['companies']:,} companies. The stocks bought by the "
-              f"most members were {listed}. "
+              + f" across {p['companies']:,} companies. The most widely "
+              f"bought stocks were {listed}. "
               f"Filings arrive up to 45 days after the trade: this is recent "
               f"disclosure, not live trading."),
     }]
