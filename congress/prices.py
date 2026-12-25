@@ -27,6 +27,11 @@ import json
 import os
 import re
 import time
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import quote
+
+from . import market
 
 TD_HOST = "https://api.twelvedata.com"
 # Cover the current + previous calendar year window (plus a margin so a buy
@@ -38,6 +43,9 @@ TD_MIN_INTERVAL = 8.0
 BROWSER_UA = "crush-monitoring congress-trades bot (+https://github.com/SDaian/crush-monitoring)"
 
 ENV_KEY = "CONGRESS_PRICES_KEY"
+# A folder where fetched histories are kept, so that `ai` and `prices` ask for
+# each symbol once between them. Unset → every call goes to the network.
+ENV_CACHE = "PRICE_CACHE_DIR"
 
 _last_request = 0.0
 
@@ -78,13 +86,58 @@ def _pace() -> None:
     _last_request = time.monotonic()
 
 
+def _cache_file(ticker: str) -> Path | None:
+    folder = os.environ.get(ENV_CACHE, "").strip()
+    return Path(folder) / f"{quote(td_symbol(ticker), safe='')}.json" if folder else None
+
+
+def cached_raw(ticker: str, now: datetime) -> str | None:
+    """The kept history of ``ticker``, or None when it may be out of date.
+
+    A daily history changes when a session closes, not when the clock moves.
+    So a kept one is current while no session has closed since it was fetched.
+    """
+    path = _cache_file(ticker)
+    try:
+        fetched_at, body = path.read_text(encoding="utf-8").split("\n", 1)
+        fetched = datetime.fromisoformat(fetched_at)
+    except (AttributeError, OSError, ValueError):
+        return None     # no folder, no file, or not one of ours
+    if market.last_closed_session(fetched) != market.last_closed_session(now):
+        return None
+    return body
+
+
+def count_cached(tickers) -> int:
+    """How many of ``tickers`` need no call to the source."""
+    now = datetime.now(timezone.utc)
+    return sum(cached_raw(tk, now) is not None for tk in tickers)
+
+
+def _keep_raw(ticker: str, body: str, now: datetime) -> None:
+    """Keep a history for the next command. Only a real one: an error (a rate
+    limit, an unknown symbol) must be asked again, not remembered."""
+    path = _cache_file(ticker)
+    if path is None or not parse_history(body):
+        return
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(f"{now.isoformat()}\n{body}", encoding="utf-8")
+
+
 def fetch_raw(session, ticker: str, key: str) -> str:
-    """Download a ticker's raw Twelve Data time_series JSON (network).
+    """A ticker's raw Twelve Data time_series JSON: kept, or downloaded.
+
+    A download waits its turn (8 calls a minute on the free tier), and that
+    wait is nearly all of the daily run. A kept history costs nothing.
 
     The key is sent as a query param; callers must never print the request
     URL (it would leak the key). Errors are surfaced by the caller with the
     key redacted.
     """
+    now = datetime.now(timezone.utc)
+    kept = cached_raw(ticker, now)
+    if kept is not None:
+        return kept
     _pace()
     params = {
         "symbol": td_symbol(ticker),
@@ -98,6 +151,7 @@ def fetch_raw(session, ticker: str, key: str) -> str:
     }
     resp = session.get(f"{TD_HOST}/time_series", params=params, timeout=30)
     resp.raise_for_status()
+    _keep_raw(ticker, resp.text, now)
     return resp.text
 
 

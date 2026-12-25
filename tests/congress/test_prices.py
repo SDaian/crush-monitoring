@@ -1,8 +1,14 @@
 """Offline tests for congress.prices (fixtures, no network)."""
 
+import os
+import types
 import unittest
+from datetime import datetime, timezone
 from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest import mock
 
+from congress import prices
 from congress.prices import (
     PriceSeries,
     buy_return,
@@ -137,6 +143,96 @@ class TestComputeReturns(unittest.TestCase):
         self.assertIn("GME", got)      # most-traded
         self.assertIn("AAPL", got)     # featured, even with no trades
         self.assertNotIn("XYZ", got)   # long tail dropped
+
+
+class TestKeptHistories(unittest.TestCase):
+    """One symbol, one call: `ai` and `prices` share what either fetched."""
+
+    def setUp(self):
+        d = TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        self.calls = []
+        self.body = AAPL
+        for p in (mock.patch.dict(os.environ, {prices.ENV_CACHE: f"{d.name}/kept"}),
+                  mock.patch.object(prices, "_pace", lambda: None),
+                  mock.patch.object(prices, "datetime", self._clock())):
+            p.start()
+            self.addCleanup(p.stop)
+        self.at("2026-12-23T08:01")          # a Wednesday, before the close
+
+    def _clock(self):
+        test = self
+
+        class Clock(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return test.moment
+        return Clock
+
+    def at(self, iso):
+        self.moment = datetime.fromisoformat(iso).replace(tzinfo=timezone.utc)
+
+    def get(self, url, params, timeout):
+        self.calls.append(params["symbol"])
+        return types.SimpleNamespace(text=self.body, raise_for_status=lambda: None)
+
+    def fetch(self, ticker="AAPL"):
+        return prices.fetch_raw(self, ticker, "SECRETKEY")
+
+    def test_the_second_ask_costs_no_call(self):
+        self.assertEqual((self.fetch(), self.fetch(" aapl ")), (AAPL, AAPL))
+        self.assertEqual(self.calls, ["AAPL"])
+        self.assertEqual(prices.count_cached(["AAPL", "BRK/B"]), 1)
+        self.fetch("BRK/B")                  # a slash is not a folder
+        self.fetch("BRK/B")
+        self.assertEqual(self.calls, ["AAPL", "BRK/B"])
+
+    def test_a_closed_session_ends_it(self):
+        self.fetch()
+        self.at("2026-12-23T21:59")          # the bar has not settled yet
+        self.fetch()
+        self.assertEqual(len(self.calls), 1)
+        self.at("2026-12-23T22:00")          # now it has
+        self.fetch()
+        self.assertEqual(len(self.calls), 2)
+        self.at("2026-12-24T08:00")          # no session closed overnight
+        self.fetch()
+        self.assertEqual(len(self.calls), 2)
+
+    def test_a_weekend_keeps_fridays_history(self):
+        self.at("2026-12-18T23:30")          # Friday night
+        self.fetch()
+        self.at("2026-12-21T08:00")          # Monday, before the close
+        self.fetch()
+        self.assertEqual(len(self.calls), 1)
+
+    def test_an_error_is_asked_again(self):
+        # A rate limit answers 200 with an error body. Kept, it would drop the
+        # stock from both outputs.
+        self.body = '{"code": 429, "status": "error"}'
+        self.fetch()
+        self.body = AAPL
+        self.assertEqual(self.fetch(), AAPL)
+        self.assertEqual(len(self.calls), 2)
+
+    def test_the_key_is_never_written(self):
+        self.fetch()
+        folder = Path(os.environ[prices.ENV_CACHE])
+        kept = "".join(f.name + f.read_text() for f in folder.iterdir())
+        self.assertIn("AAPL", kept)
+        self.assertNotIn("SECRETKEY", kept)
+
+    def test_without_the_folder_every_ask_is_a_call(self):
+        with mock.patch.dict(os.environ, {prices.ENV_CACHE: ""}):
+            self.fetch()
+            self.fetch()
+        self.assertEqual(len(self.calls), 2)
+
+    def test_a_damaged_file_is_fetched_again(self):
+        self.fetch()
+        next(Path(os.environ[prices.ENV_CACHE]).iterdir()).write_text("half a fi")
+        self.assertEqual(self.fetch(), AAPL)
+        self.assertEqual(len(self.calls), 2)
 
 
 if __name__ == "__main__":
