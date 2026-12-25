@@ -29,7 +29,9 @@ runs the whole chain once a day. A Raspberry Pi starts it at 09:00
 Europe/Madrid ([`scripts/capitol-ledger-dispatch.sh`](scripts/capitol-ledger-dispatch.sh));
 a GitHub cron is the fallback for the day the Pi is off. GitHub starts that
 cron hours late, and it skips the whole refresh when the Pi's run already
-succeeded ([`congress/fallback.py`](congress/fallback.py)). The Action
+succeeded ([`congress/fallback.py`](congress/fallback.py)). At night the Pi
+also starts [`warm-prices.yml`](.github/workflows/warm-prices.yml), which
+fetches the closing prices ahead of the morning run. The Action
 commits the regenerated data, and Vercel rebuilds the site from the commit.
 
 The optional steps (holdings, prices, indicators, the emails, social drafts,
