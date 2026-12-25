@@ -103,7 +103,9 @@ are unknown, and the entry is the trade date's close, not the fill price.
 
 Data comes from Twelve Data (`CONGRESS_PRICES_KEY`, 800 calls/day, 8/min).
 Only `prices.fetch_raw` touches the network. A total miss keeps the previous
-files.
+files. Each history is fetched once and kept in `PRICE_CACHE_DIR` for the
+technical readings, which need the same symbols; `congress warm-prices` fills
+that folder the night before (`.github/workflows/warm-prices.yml`).
 
 ## Technical readings (`indicators.py`, `market.py` → `ai-indicators.json`)
 

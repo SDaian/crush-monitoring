@@ -540,6 +540,17 @@ sites, published on the Vercel site (`landing/`). Full details in
   want mostly the same symbols (87 of 104 on 25 Dec 2026), and until then the
   second step fetched them all again, 11 of the run's 31 minutes. An error
   body is never kept, and neither is the key.
+- **The waiting happens at night.** `warm-prices.yml` (`congress warm-prices`)
+  fetches those histories after the US close into the Actions cache, and the
+  daily run restores them: its price steps then take seconds, and the report
+  leaves about 16 minutes earlier. It writes nothing else, so a night without
+  it costs time, never data. The Pi starts it (00:30 Madrid, Tuesday to
+  Saturday), and it has **no cron on purpose**: GitHub starts this repository's
+  cron 10 hours late at the median. It shares the daily run's concurrency
+  group because both use one key with one limit. `ai`, `prices` and
+  `warm-prices` must want the same symbols (`_reading_universe`,
+  `select_tickers`, `PRICED_TOP`); `TestWarmPrices` fails when a warm night
+  leaves the morning a single call.
 - **A paced fetch that cannot return new numbers must not run.** The two
   Twelve Data steps sleep 8s between ~140 calls, so a run spends ~19 minutes
   waiting. `congress prices` and `congress ai` take **`--skip-if-closed`**,

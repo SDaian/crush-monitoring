@@ -1,0 +1,67 @@
+name: Warm prices
+
+# Does the daily run's waiting at night. The price source allows 8 calls a
+# minute, so the ~140 histories the daily run reads take ~19 minutes, whatever
+# the machine. The closes are final at 22:00 UTC, ten hours before that run.
+# This one fetches them into the Actions cache and changes nothing else: no
+# commit, no email, no deploy. congress-trades.yml restores the cache, and
+# fetches for itself whatever is missing or out of date, as it always did. A
+# night this does not run costs time, never data.
+#
+# Started by the Raspberry Pi, like the daily run (scripts/
+# capitol-ledger-dispatch.sh). There is no cron on purpose: GitHub starts this
+# repository's cron 10 hours late (the median of 30 runs), which is after the
+# morning run it is meant to help.
+on:
+  workflow_dispatch:
+    inputs:
+      scheduled:
+        description: "Sent by the Pi's dispatch script; changes nothing here"
+        required: false
+        default: "true"
+
+permissions:
+  contents: read
+
+# The daily run's own group: both use one API key, and together they would go
+# over its limit. If this one is late, the daily run waits for it, and then
+# has nothing left to fetch.
+concurrency:
+  group: congress-trades
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  warm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PRICE_CACHE_DIR: /tmp/price-histories
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: congress/requirements.txt
+
+      - run: pip install --quiet -r congress/requirements.txt
+
+      - name: Fetch the price histories
+        id: fetch
+        env:
+          CONGRESS_PRICES_KEY: ${{ secrets.CONGRESS_PRICES_KEY || vars.CONGRESS_PRICES_KEY }}
+        run: |
+          python3 -m congress warm-prices
+          if [ -d "$PRICE_CACHE_DIR" ]; then echo "any=true" >> "$GITHUB_OUTPUT"; fi
+
+      # One entry per night. GitHub drops an entry nobody read for 7 days.
+      - uses: actions/cache/save@v4
+        if: steps.fetch.outputs.any == 'true'
+        with:
+          path: /tmp/price-histories
+          key: price-histories-${{ github.run_id }}

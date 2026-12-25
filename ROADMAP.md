@@ -200,6 +200,8 @@ Not commitments — things to test when their stage approaches.
   is now a single point of failure for on-time delivery; the `20 8 * * *`
   fallback cron covers a missed day, but a silent Pi is invisible until the
   email is late.
+  Since 25 Dec 2026 a second line on the Pi starts `warm-prices.yml` after the
+  US close, so the paced price fetch no longer delays the morning report.
 - **PDF extraction**: OpenDataLoader PDF (Apache 2.0, Java 11+ engine with a
   Python wrapper; layout analysis + built-in OCR) — evaluated 2026-08-17 and
   parked. It would recover only the scanned-no-text annual FDs (Khanna,

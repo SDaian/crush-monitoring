@@ -14,6 +14,7 @@ import types
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from unittest import mock
 
 from congress import cli, indicators, prices
 
@@ -288,6 +289,100 @@ class TestPricesCommand(unittest.TestCase):
             self.assertEqual(code, 1)
             self.assertIn("::warning::benchmark fetch failed", log)
             self.assertNotIn("bench_pct", json.loads(out.read_text())["returns"]["t1"])
+
+
+class TestWarmPrices(unittest.TestCase):
+    """The night run fetches; the morning run must find it all there."""
+
+    def setUp(self):
+        d = TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        self.dir = Path(d.name)
+        self.calls, self.down = [], False
+        trades = [{"id": f"t{i}", "member": "Nancy Pelosi", "ticker": tk,
+                   "type": "buy", "asset_type": "Stock", "tx_date": "2025-03-03",
+                   "filing_date": "2025-03-20", "chamber": "house",
+                   "amount_lo": 1001, "amount_hi": 15000}
+                  for i, tk in enumerate(["NVDA", "CHRW", "CRWD"])]
+        self.trades = self.dir / "trades.json"
+        self.trades.write_text(json.dumps({"trades": trades}), encoding="utf-8")
+        self.index = TestAiCommand._index(self.dir, ["AAPL", "NVDA", "UNH"])
+        for p in (mock.patch.dict(os.environ, {
+                      prices.ENV_KEY: "TESTKEY",
+                      prices.ENV_CACHE: str(self.dir / "kept")}),
+                  mock.patch.object(prices, "make_session", lambda: self),
+                  mock.patch.object(prices, "_pace", lambda: None)):
+            p.start()
+            self.addCleanup(p.stop)
+
+    def get(self, url, params, timeout):
+        self.calls.append(params["symbol"])
+        if self.down:
+            raise OSError("no route, key TESTKEY")
+        return types.SimpleNamespace(text=_ascending_body(20),
+                                     raise_for_status=lambda: None)
+
+    def run_cmd(self, *argv):
+        args = cli.build_parser().parse_args(argv)
+        with contextlib.redirect_stdout(io.StringIO()) as log:
+            code = args.func(args)
+        return code, log.getvalue()
+
+    def warm(self):
+        return self.run_cmd(
+            "warm-prices", "--trades", str(self.trades), "--index", str(self.index),
+            "--output", str(self.dir / "returns.json"),
+            "--ai-output", str(self.dir / "ai.json"))
+
+    def morning(self):
+        ai = self.run_cmd("ai", "--output", str(self.dir / "ai.json"),
+                          "--index", str(self.index), "--skip-if-closed")
+        pr = self.run_cmd("prices", "--trades", str(self.trades),
+                          "--output", str(self.dir / "returns.json"),
+                          "--perf-output", str(self.dir / "perf.json"),
+                          "--skip-if-closed")
+        return ai[0], pr[0]
+
+    def test_a_warm_night_leaves_the_morning_no_call(self):
+        code, log = self.warm()
+        self.assertEqual(code, 0, log)
+        self.assertEqual(len(self.calls), len(set(self.calls)))   # each once
+        self.assertEqual({p.name for p in self.dir.iterdir()},
+                         {"trades.json", "_index.json", "kept"})  # no output
+        self.calls.clear()
+        self.assertEqual(self.morning(), (0, 0))
+        self.assertEqual(self.calls, [])
+
+    def test_warm_or_cold_the_outputs_are_the_same(self):
+        def outputs():
+            self.assertEqual(self.morning(), (0, 0))
+            out = {}
+            for name in ("ai.json", "returns.json", "perf.json"):
+                doc = json.loads((self.dir / name).read_text())
+                doc["meta"].pop("generated_at")
+                out[name] = doc
+                (self.dir / name).unlink()
+            return out
+        self.warm()
+        warm = outputs()
+        for f in (self.dir / "kept").iterdir():
+            f.unlink()
+        self.calls.clear()
+        self.assertEqual(outputs(), warm)
+        self.assertTrue(self.calls)                               # it did fetch
+
+    def test_an_outage_keeps_nothing_fails_and_hides_the_key(self):
+        self.down = True
+        code, log = self.warm()
+        self.assertEqual(code, 1)
+        self.assertIn("no history arrived", log)
+        self.assertNotIn("TESTKEY", log)
+        self.assertFalse((self.dir / "kept").exists())
+
+    def test_a_night_with_nothing_new_makes_no_call(self):
+        with mock.patch.object(cli, "market_shut", lambda *p: True):
+            code, log = self.warm()
+        self.assertEqual((code, self.calls), (0, []))
 
 
 if __name__ == "__main__":

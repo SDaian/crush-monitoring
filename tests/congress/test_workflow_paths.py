@@ -207,6 +207,31 @@ class TestWorkflowCommands(unittest.TestCase):
         self.assertEqual(guilty, [])
 
 
+class TestWarmPricesWorkflow(unittest.TestCase):
+    """The night workflow and the daily one meet only through a cache entry.
+
+    Nothing fails when they stop agreeing: the daily run finds no entry, and
+    waits for the price source again.
+    """
+
+    def test_the_two_workflows_agree(self):
+        night = (WORKFLOW.parent / "warm-prices.yml").read_text(encoding="utf-8")
+        daily = WORKFLOW.read_text(encoding="utf-8")
+        folder = "/tmp/price-histories"
+        for text in (night, daily):
+            self.assertIn(f"PRICE_CACHE_DIR: {folder}\n", text)
+            self.assertIn(f"path: {folder}\n", text)
+            # One API key, one limit: never both at once.
+            self.assertIn("concurrency:\n  group: congress-trades\n"
+                          "  cancel-in-progress: false\n", text)
+        self.assertIn("actions/cache/save@", night)
+        self.assertIn("key: price-histories-${{", night)
+        self.assertIn("restore-keys: price-histories-\n", daily)
+        # The Pi's script sends `scheduled`; GitHub refuses an unknown input.
+        self.assertRegex(night, r"inputs:\n      scheduled:")
+        self.assertIn("python3 -m congress warm-prices", night)
+
+
 def refresh_scripts() -> dict[str, str]:
     """Every ``run`` script of the refresh job, by step name."""
     job = WORKFLOW.read_text(encoding="utf-8").split("\n  refresh:\n")[1]
