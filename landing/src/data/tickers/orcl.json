@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 118.06,
-    "chg1d": -2.41,
-    "chg1w": 8.99,
-    "chg1m": 16.67,
-    "rsi14": 56.4,
-    "sma50": 117.57,
-    "sma200": 148.41,
-    "ema8": 113.92,
-    "ema21": 110.98,
-    "emaGap": 2.65,
-    "vsSma50": 0.4,
-    "vsSma200": -20.4,
-    "relVol": 0.66,
-    "vol1y": 61.4,
+    "asOf": "2026-12-24",
+    "price": 120.04,
+    "chg1d": 1.88,
+    "chg1w": 0.02,
+    "chg1m": 9.63,
+    "rsi14": 58.1,
+    "sma50": 116.85,
+    "sma200": 148.03,
+    "ema8": 115.96,
+    "ema21": 112.37,
+    "emaGap": 3.19,
+    "vsSma50": 2.7,
+    "vsSma200": -18.9,
+    "relVol": 0.25,
+    "vol1y": 61.3,
     "high52w": 248.15,
     "low52w": 94.8,
-    "rangePos": 15.0,
+    "rangePos": 16.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 120.46
       },
       {
-        "d": "2026-12-22",
-        "c": 118.06
+        "d": "2026-12-24",
+        "c": 120.04
       }
     ],
     "signals": [],
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 49,
-    "members": 18,
-    "congress": 18,
+    "trades": 64,
+    "members": 19,
+    "congress": 19,
     "executive": 0,
-    "whoLabel": "18 members of Congress",
-    "buys": 19,
-    "sells": 30,
+    "whoLabel": "19 members of Congress",
+    "buys": 28,
+    "sells": 36,
     "other": 0,
-    "firstTx": "2024-09-26",
+    "firstTx": "2019-08-23",
     "lastTx": "2026-09-16",
-    "lastFiling": "2026-11-23",
-    "estBuyLabel": "$366K",
-    "estSellLabel": "$387K",
-    "pctLate": 16
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$438K",
+    "estSellLabel": "$435K",
+    "pctLate": 36
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 15,
+      "buys": 9,
+      "sells": 6,
+      "estLabel": "$120K",
+      "hasPage": false
+    },
     {
       "name": "Gilbert Ray Cisneros, Jr.",
       "slug": "gilbert-ray-cisneros-jr",
@@ -393,17 +404,6 @@
       "buys": 0,
       "sells": 2,
       "estLabel": "$41K",
-      "hasPage": false
-    },
-    {
-      "name": "Bruce Westerman",
-      "slug": "bruce-westerman",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
       "hasPage": false
     }
   ],
@@ -529,6 +529,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033762.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-12-19",
+      "filedDate": "2026-12-22",
+      "daysLate": 323,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Gilbert Ray Cisneros, Jr.",
       "memberSlug": "gilbert-ray-cisneros-jr",
       "hasPage": true,
@@ -563,6 +575,18 @@
       "filedDate": "2025-11-21",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-10-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 373,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Lisa C. McClain",
@@ -684,45 +708,21 @@
       "filedDate": "2025-10-14",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032269.pdf"
-    },
-    {
-      "member": "John Boozman",
-      "memberSlug": "john-boozman",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-09-12",
-      "filedDate": "2025-10-10",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f87f8a40-efa5-43df-ad71-56327f5a18ce/"
-    },
-    {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-08-05",
-      "filedDate": "2025-09-12",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031022.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded ORCL stock?",
-      "a": "18 members of Congress have disclosed 49 ORCL trades since September 2024. The most active is Gilbert Ray Cisneros, Jr., with 7 trades, followed by Jefferson Shreve and Jared Moskowitz. Each trade on this page links to the official filing it came from."
+      "a": "19 members of Congress have disclosed 64 ORCL trades since August 2019. The most active is Lucia Kay Ms McBath, with 15 trades, followed by Gilbert Ray Cisneros, Jr. and Jefferson Shreve. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling ORCL?",
-      "a": "Of the 49 disclosed ORCL trades, 19 were buys and 30 were sells. By the midpoint of each filed amount bracket, the buying comes to about $366K and the selling to about $387K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 64 disclosed ORCL trades, 28 were buys and 36 were sells. By the midpoint of each filed amount bracket, the buying comes to about $438K and the selling to about $435K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are ORCL trades disclosed?",
-      "a": "16% of the disclosed ORCL trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Sep 16, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "36% of the disclosed ORCL trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Sep 16, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

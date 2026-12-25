@@ -12,21 +12,21 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 86.34,
-    "chg1d": -6.0,
-    "chg1w": 4.97,
-    "chg1m": -8.53,
-    "rsi14": 40.8,
-    "sma50": 119.22,
-    "sma200": 162.11,
-    "ema8": 90.01,
-    "ema21": 94.72,
-    "emaGap": -4.96,
-    "vsSma50": -27.6,
-    "vsSma200": -46.7,
-    "relVol": 0.73,
-    "vol1y": 112.1,
+    "asOf": "2026-12-24",
+    "price": 87.46,
+    "chg1d": 0.17,
+    "chg1w": -9.41,
+    "chg1m": 12.2,
+    "rsi14": 41.8,
+    "sma50": 115.29,
+    "sma200": 162.23,
+    "ema8": 88.98,
+    "ema21": 93.44,
+    "emaGap": -4.78,
+    "vsSma50": -24.1,
+    "vsSma200": -46.1,
+    "relVol": 0.47,
+    "vol1y": 111.9,
     "high52w": 291.88,
     "low52w": 29.67,
     "rangePos": 22.0,
@@ -236,8 +236,8 @@
         "c": 92.32
       },
       {
-        "d": "2026-12-22",
-        "c": 86.34
+        "d": "2026-12-24",
+        "c": 87.46
       }
     ],
     "signals": [],
@@ -270,32 +270,43 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "chg_1w": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 11,
-    "members": 6,
-    "congress": 6,
+    "trades": 18,
+    "members": 7,
+    "congress": 7,
     "executive": 0,
-    "whoLabel": "6 members of Congress",
-    "buys": 5,
-    "sells": 5,
+    "whoLabel": "7 members of Congress",
+    "buys": 10,
+    "sells": 7,
     "other": 1,
     "firstTx": "2025-02-24",
-    "lastTx": "2026-05-07",
-    "lastFiling": "2026-07-21",
-    "estBuyLabel": "$40K",
-    "estSellLabel": "$65K",
-    "pctLate": 9
+    "lastTx": "2026-11-25",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$80K",
+    "estSellLabel": "$81K",
+    "pctLate": 39
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 7,
+      "buys": 5,
+      "sells": 2,
+      "estLabel": "$56K",
+      "hasPage": false
+    },
     {
       "name": "Lisa C. McClain",
       "slug": "lisa-c-mcclain",
@@ -365,6 +376,66 @@
   ],
   "trades": [
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-25",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-09-23",
+      "filedDate": "2026-12-22",
+      "daysLate": 45,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-09-16",
+      "filedDate": "2026-12-22",
+      "daysLate": 52,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-09-15",
+      "filedDate": "2026-12-22",
+      "daysLate": 53,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-08-20",
+      "filedDate": "2026-12-22",
+      "daysLate": 79,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Josh Gottheimer",
       "memberSlug": "josh-gottheimer",
       "hasPage": true,
@@ -375,6 +446,18 @@
       "filedDate": "2026-06-03",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034693.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-05-06",
+      "filedDate": "2026-12-22",
+      "daysLate": 185,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Alan Armstrong",
@@ -399,6 +482,18 @@
       "filedDate": "2026-04-07",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034285.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-01-26",
+      "filedDate": "2026-12-22",
+      "daysLate": 285,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Gilbert Ray Cisneros, Jr.",
@@ -497,19 +592,19 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027879.pdf"
     }
   ],
-  "tradesShown": 11,
+  "tradesShown": 18,
   "faq": [
     {
       "q": "Who in Congress has traded SNDK stock?",
-      "a": "6 members of Congress have disclosed 11 SNDK trades since February 2025. The most active is Lisa C. McClain, with 3 trades, followed by Jefferson Shreve and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "7 members of Congress have disclosed 18 SNDK trades since February 2025. The most active is Lucia Kay Ms McBath, with 7 trades, followed by Lisa C. McClain and Jefferson Shreve. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling SNDK?",
-      "a": "Of the 11 disclosed SNDK trades, 5 were buys and 5 were sells. By the midpoint of each filed amount bracket, the buying comes to about $40K and the selling to about $65K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 18 disclosed SNDK trades, 10 were buys and 7 were sells. By the midpoint of each filed amount bracket, the buying comes to about $80K and the selling to about $81K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are SNDK trades disclosed?",
-      "a": "9% of the disclosed SNDK trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated May 7, 2026, and the newest filing arrived on Jul 21, 2026."
+      "a": "39% of the disclosed SNDK trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 25, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

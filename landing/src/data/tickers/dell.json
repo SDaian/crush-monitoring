@@ -10,26 +10,26 @@
     "key": "tech",
     "label": "Technology"
   },
-  "indexable": false,
+  "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 348.72,
-    "chg1d": -1.96,
-    "chg1w": 16.9,
-    "chg1m": 25.43,
-    "rsi14": 50.5,
-    "sma50": 376.39,
-    "sma200": 369.64,
-    "ema8": 340.23,
-    "ema21": 340.6,
-    "emaGap": -0.11,
-    "vsSma50": -7.4,
-    "vsSma200": -5.7,
-    "relVol": 0.5,
+    "asOf": "2026-12-24",
+    "price": 369.71,
+    "chg1d": 2.48,
+    "chg1w": 5.7,
+    "chg1m": 25.21,
+    "rsi14": 55.3,
+    "sma50": 369.39,
+    "sma200": 371.84,
+    "ema8": 350.33,
+    "ema21": 344.91,
+    "emaGap": 1.57,
+    "vsSma50": 0.1,
+    "vsSma200": -0.6,
+    "relVol": 0.39,
     "vol1y": 84.0,
     "high52w": 588.4,
     "low52w": 111.07,
-    "rangePos": 50.0,
+    "rangePos": 54.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,25 +236,38 @@
         "c": 354.25
       },
       {
-        "d": "2026-12-22",
-        "c": 348.72
+        "d": "2026-12-24",
+        "c": 369.71
       }
     ],
-    "signals": [],
+    "signals": [
+      {
+        "type": "death_cross",
+        "asof": "2026-12-24",
+        "label": "Death cross (50-day below 200-day)",
+        "dir": "bear"
+      },
+      {
+        "type": "reclaim_sma50",
+        "asof": "2026-12-24",
+        "label": "Reclaimed the 50-day average",
+        "dir": "bull"
+      }
+    ],
     "score": {
       "label": "Hold",
       "buys": 3,
-      "sells": 3,
-      "holds": 1,
-      "ratio": 0.0
+      "sells": 2,
+      "holds": 2,
+      "ratio": 0.143
     },
     "votes": {
       "ema_cross": {
-        "vote": -1,
-        "muted": false
+        "vote": 0,
+        "muted": true
       },
       "vs_sma50": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "vs_sma200": {
@@ -262,7 +275,7 @@
         "muted": false
       },
       "sma50_vs_200": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       },
       "rsi": {
@@ -280,22 +293,33 @@
     }
   },
   "summary": {
-    "trades": 22,
-    "members": 10,
-    "congress": 10,
+    "trades": 29,
+    "members": 11,
+    "congress": 11,
     "executive": 0,
-    "whoLabel": "10 members of Congress",
-    "buys": 14,
-    "sells": 8,
+    "whoLabel": "11 members of Congress",
+    "buys": 18,
+    "sells": 11,
     "other": 0,
-    "firstTx": "2025-01-02",
+    "firstTx": "2024-09-17",
     "lastTx": "2026-12-11",
-    "lastFiling": "2026-12-18",
-    "estBuyLabel": "$186K",
-    "estSellLabel": "$138K",
-    "pctLate": 14
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$218K",
+    "estSellLabel": "$162K",
+    "pctLate": 34
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 7,
+      "buys": 4,
+      "sells": 3,
+      "estLabel": "$56K",
+      "hasPage": false
+    },
     {
       "name": "Markwayne Mullin",
       "slug": "markwayne-mullin",
@@ -394,17 +418,6 @@
       "sells": 1,
       "estLabel": "$8K",
       "hasPage": false
-    },
-    {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 1,
-      "sells": 0,
-      "estLabel": "$8K",
-      "hasPage": false
     }
   ],
   "trades": [
@@ -433,6 +446,54 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-10-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 8,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-09-16",
+      "filedDate": "2026-12-22",
+      "daysLate": 52,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-06-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 130,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-06-23",
+      "filedDate": "2026-12-22",
+      "daysLate": 137,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "John J. McGuire III",
       "memberSlug": "john-j-mcguire-iii",
       "hasPage": true,
@@ -443,6 +504,18 @@
       "filedDate": "2026-06-10",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034748.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-05-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 177,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Alan Armstrong",
@@ -613,6 +686,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029089.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-02-21",
+      "filedDate": "2026-12-22",
+      "daysLate": 624,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Markwayne Mullin",
       "memberSlug": "markwayne-mullin",
       "hasPage": false,
@@ -635,57 +720,21 @@
       "filedDate": "2025-02-12",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026762.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-01-15",
-      "filedDate": "2025-08-13",
-      "daysLate": 165,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf"
-    },
-    {
-      "member": "Markwayne Mullin",
-      "memberSlug": "markwayne-mullin",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-01-02",
-      "filedDate": "2025-01-31",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/446c7588-5f97-42c0-8983-3ca975b91793/"
-    },
-    {
-      "member": "Markwayne Mullin",
-      "memberSlug": "markwayne-mullin",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-01-02",
-      "filedDate": "2025-01-31",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/446c7588-5f97-42c0-8983-3ca975b91793/"
     }
   ],
-  "tradesShown": 22,
+  "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded DELL stock?",
-      "a": "10 members of Congress have disclosed 22 DELL trades since January 2025. The most active is Markwayne Mullin, with 6 trades, followed by Lisa C. McClain and Jared Moskowitz. Each trade on this page links to the official filing it came from."
+      "a": "11 members of Congress have disclosed 29 DELL trades since September 2024. The most active is Lucia Kay Ms McBath, with 7 trades, followed by Markwayne Mullin and Lisa C. McClain. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling DELL?",
-      "a": "Of the 22 disclosed DELL trades, 14 were buys and 8 were sells. By the midpoint of each filed amount bracket, the buying comes to about $186K and the selling to about $138K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 29 disclosed DELL trades, 18 were buys and 11 were sells. By the midpoint of each filed amount bracket, the buying comes to about $218K and the selling to about $162K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are DELL trades disclosed?",
-      "a": "14% of the disclosed DELL trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 18, 2026."
+      "a": "34% of the disclosed DELL trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

@@ -10,22 +10,22 @@
     "key": "tech",
     "label": "Technology"
   },
-  "indexable": false,
+  "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 138.4,
-    "chg1d": -5.88,
-    "chg1w": 4.28,
-    "chg1m": 9.08,
-    "rsi14": 45.7,
-    "sma50": 149.59,
-    "sma200": 181.43,
-    "ema8": 143.51,
-    "ema21": 144.12,
-    "emaGap": -0.42,
-    "vsSma50": -7.5,
-    "vsSma200": -23.7,
-    "relVol": 0.93,
+    "asOf": "2026-12-24",
+    "price": 138.6,
+    "chg1d": -1.4,
+    "chg1w": -8.39,
+    "chg1m": 3.7,
+    "rsi14": 46.0,
+    "sma50": 147.92,
+    "sma200": 181.37,
+    "ema8": 141.91,
+    "ema21": 143.33,
+    "emaGap": -0.99,
+    "vsSma50": -6.3,
+    "vsSma200": -23.6,
+    "relVol": 0.31,
     "vol1y": 69.3,
     "high52w": 301.71,
     "low52w": 121.51,
@@ -236,17 +236,17 @@
         "c": 152.82
       },
       {
-        "d": "2026-12-22",
-        "c": 138.4
+        "d": "2026-12-24",
+        "c": 138.6
       }
     ],
     "signals": [],
     "score": {
-      "label": "Sell",
-      "buys": 2,
-      "sells": 4,
+      "label": "Strong Sell",
+      "buys": 1,
+      "sells": 5,
       "holds": 1,
-      "ratio": -0.286
+      "ratio": -0.571
     },
     "votes": {
       "ema_cross": {
@@ -274,28 +274,39 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 12,
-    "members": 7,
-    "congress": 7,
+    "trades": 26,
+    "members": 8,
+    "congress": 8,
     "executive": 0,
-    "whoLabel": "7 members of Congress",
-    "buys": 7,
-    "sells": 5,
+    "whoLabel": "8 members of Congress",
+    "buys": 14,
+    "sells": 12,
     "other": 0,
-    "firstTx": "2024-10-29",
+    "firstTx": "2023-02-23",
     "lastTx": "2026-11-20",
-    "lastFiling": "2026-12-15",
-    "estBuyLabel": "$56K",
-    "estSellLabel": "$65K",
-    "pctLate": 42
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$112K",
+    "estSellLabel": "$121K",
+    "pctLate": 73
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 14,
+      "buys": 7,
+      "sells": 7,
+      "estLabel": "$112K",
+      "hasPage": false
+    },
     {
       "name": "Val T. Hoyle",
       "slug": "val-t-hoyle",
@@ -400,6 +411,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-09-23",
+      "filedDate": "2026-12-22",
+      "daysLate": 45,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Michael A. Rulli",
       "memberSlug": "michael-a-rulli",
       "hasPage": false,
@@ -410,6 +433,42 @@
       "filedDate": "2026-08-07",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035147.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-06-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 130,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-06-23",
+      "filedDate": "2026-12-22",
+      "daysLate": 137,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-05-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 177,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Harriet M. Hageman",
@@ -448,6 +507,18 @@
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/fda235b3-bad7-4637-8fa1-053f354d929c/"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-11-12",
+      "filedDate": "2026-12-22",
+      "daysLate": 360,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Val T. Hoyle",
       "memberSlug": "val-t-hoyle",
       "hasPage": false,
@@ -458,6 +529,30 @@
       "filedDate": "2025-10-10",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032211.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-08-19",
+      "filedDate": "2026-12-22",
+      "daysLate": 445,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-08-07",
+      "filedDate": "2026-12-22",
+      "daysLate": 457,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Val T. Hoyle",
@@ -472,6 +567,42 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032070.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-07-25",
+      "filedDate": "2026-12-22",
+      "daysLate": 470,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-04-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 556,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-04-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 556,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Val T. Hoyle",
       "memberSlug": "val-t-hoyle",
       "hasPage": false,
@@ -482,6 +613,30 @@
       "filedDate": "2025-09-12",
       "daysLate": 91,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032070.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-04-17",
+      "filedDate": "2026-12-22",
+      "daysLate": 569,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-02-06",
+      "filedDate": "2026-12-22",
+      "daysLate": 639,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "William R. Keating",
@@ -518,21 +673,33 @@
       "filedDate": "2025-09-12",
       "daysLate": 273,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032070.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2023-09-11",
+      "filedDate": "2026-12-22",
+      "daysLate": 1153,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
   ],
-  "tradesShown": 12,
+  "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded KLAC stock?",
-      "a": "7 members of Congress have disclosed 12 KLAC trades since October 2024. The most active is Val T. Hoyle, with 4 trades, followed by William R. Keating and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "8 members of Congress have disclosed 26 KLAC trades since February 2023. The most active is Lucia Kay Ms McBath, with 14 trades, followed by Val T. Hoyle and William R. Keating. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling KLAC?",
-      "a": "Of the 12 disclosed KLAC trades, 7 were buys and 5 were sells. By the midpoint of each filed amount bracket, the buying comes to about $56K and the selling to about $65K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 26 disclosed KLAC trades, 14 were buys and 12 were sells. By the midpoint of each filed amount bracket, the buying comes to about $112K and the selling to about $121K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are KLAC trades disclosed?",
-      "a": "42% of the disclosed KLAC trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 15, 2026."
+      "a": "73% of the disclosed KLAC trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 1080.21,
-    "chg1d": 2.0,
-    "chg1w": 3.54,
-    "chg1m": 1.01,
-    "rsi14": 57.7,
-    "sma50": 1045.21,
-    "sma200": 891.38,
-    "ema8": 1060.27,
-    "ema21": 1059.76,
-    "emaGap": 0.05,
-    "vsSma50": 3.3,
-    "vsSma200": 21.2,
-    "relVol": 0.89,
-    "vol1y": 31.0,
+    "asOf": "2026-12-24",
+    "price": 1092.86,
+    "chg1d": 0.59,
+    "chg1w": 6.01,
+    "chg1m": 1.37,
+    "rsi14": 61.0,
+    "sma50": 1050.03,
+    "sma200": 892.96,
+    "ema8": 1072.04,
+    "ema21": 1064.98,
+    "emaGap": 0.66,
+    "vsSma50": 4.1,
+    "vsSma200": 22.4,
+    "relVol": 0.17,
+    "vol1y": 30.9,
     "high52w": 1105.04,
     "low52w": 725.17,
-    "rangePos": 93.0,
+    "rangePos": 97.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 1058.97
       },
       {
-        "d": "2026-12-22",
-        "c": 1080.21
+        "d": "2026-12-24",
+        "c": 1092.86
       }
     ],
     "signals": [],
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 31,
-    "members": 13,
-    "congress": 13,
+    "trades": 38,
+    "members": 14,
+    "congress": 14,
     "executive": 0,
-    "whoLabel": "13 members of Congress",
-    "buys": 19,
-    "sells": 12,
+    "whoLabel": "14 members of Congress",
+    "buys": 22,
+    "sells": 16,
     "other": 0,
-    "firstTx": "2024-12-18",
+    "firstTx": "2023-02-23",
     "lastTx": "2026-11-06",
-    "lastFiling": "2026-12-01",
-    "estBuyLabel": "$226K",
-    "estSellLabel": "$121K",
-    "pctLate": 23
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$250K",
+    "estSellLabel": "$153K",
+    "pctLate": 37
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 7,
+      "buys": 3,
+      "sells": 4,
+      "estLabel": "$56K",
+      "hasPage": false
+    },
     {
       "name": "Jonathan L. Jackson",
       "slug": "jonathan-l-jackson",
@@ -394,17 +405,6 @@
       "sells": 0,
       "estLabel": "$8K",
       "hasPage": true
-    },
-    {
-      "name": "Elizabeth Fletcher",
-      "slug": "elizabeth-fletcher",
-      "party": null,
-      "chamber": "House",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$8K",
-      "hasPage": false
     }
   ],
   "trades": [
@@ -443,6 +443,18 @@
       "filedDate": "2026-07-15",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034908.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-05-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 177,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Elizabeth Fletcher",
@@ -589,6 +601,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032211.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-09-17",
+      "filedDate": "2026-12-22",
+      "daysLate": 416,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Val T. Hoyle",
       "memberSlug": "val-t-hoyle",
       "hasPage": false,
@@ -623,6 +647,18 @@
       "filedDate": "2025-08-20",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030930.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-07-03",
+      "filedDate": "2026-12-22",
+      "daysLate": 492,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Jefferson Shreve",
@@ -671,57 +707,21 @@
       "filedDate": "2025-05-14",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030338.pdf"
-    },
-    {
-      "member": "William R. Keating",
-      "memberSlug": "william-r-keating",
-      "hasPage": false,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-04",
-      "filedDate": "2026-12-01",
-      "daysLate": 561,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-    },
-    {
-      "member": "Jonathan L. Jackson",
-      "memberSlug": "jonathan-l-jackson",
-      "hasPage": false,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-03-24",
-      "filedDate": "2025-08-25",
-      "daysLate": 109,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030860.pdf"
-    },
-    {
-      "member": "Jonathan L. Jackson",
-      "memberSlug": "jonathan-l-jackson",
-      "hasPage": false,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-03-04",
-      "filedDate": "2025-04-08",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029065.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded MCK stock?",
-      "a": "13 members of Congress have disclosed 31 MCK trades since December 2024. The most active is Jonathan L. Jackson, with 6 trades, followed by Gilbert Ray Cisneros, Jr. and Jared Moskowitz. Each trade on this page links to the official filing it came from."
+      "a": "14 members of Congress have disclosed 38 MCK trades since February 2023. The most active is Lucia Kay Ms McBath, with 7 trades, followed by Jonathan L. Jackson and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling MCK?",
-      "a": "Of the 31 disclosed MCK trades, 19 were buys and 12 were sells. By the midpoint of each filed amount bracket, the buying comes to about $226K and the selling to about $121K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 38 disclosed MCK trades, 22 were buys and 16 were sells. By the midpoint of each filed amount bracket, the buying comes to about $250K and the selling to about $153K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are MCK trades disclosed?",
-      "a": "23% of the disclosed MCK trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
+      "a": "37% of the disclosed MCK trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

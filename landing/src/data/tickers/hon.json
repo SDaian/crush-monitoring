@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 229.11,
-    "chg1d": -0.21,
-    "chg1w": 5.44,
-    "chg1m": 7.75,
-    "rsi14": 54.0,
-    "sma50": 222.63,
-    "sma200": 223.09,
-    "ema8": 226.28,
-    "ema21": 226.05,
-    "emaGap": 0.1,
-    "vsSma50": 2.9,
-    "vsSma200": 2.7,
-    "relVol": 0.45,
+    "asOf": "2026-12-24",
+    "price": 234.48,
+    "chg1d": 1.15,
+    "chg1w": 6.05,
+    "chg1m": 4.3,
+    "rsi14": 59.1,
+    "sma50": 223.65,
+    "sma200": 223.02,
+    "ema8": 229.06,
+    "ema21": 227.29,
+    "emaGap": 0.78,
+    "vsSma50": 4.8,
+    "vsSma200": 5.1,
+    "relVol": 0.3,
     "vol1y": 29.0,
     "high52w": 248.79,
     "low52w": 195.09,
-    "rangePos": 63.0,
+    "rangePos": 73.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,17 +236,17 @@
         "c": 227.5
       },
       {
-        "d": "2026-12-22",
-        "c": 229.11
+        "d": "2026-12-24",
+        "c": 234.48
       }
     ],
     "signals": [],
     "score": {
       "label": "Strong Buy",
-      "buys": 5,
-      "sells": 1,
+      "buys": 6,
+      "sells": 0,
       "holds": 1,
-      "ratio": 0.571
+      "ratio": 0.857
     },
     "votes": {
       "ema_cross": {
@@ -262,7 +262,7 @@
         "muted": false
       },
       "sma50_vs_200": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "rsi": {
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 31,
-    "members": 20,
-    "congress": 19,
+    "trades": 33,
+    "members": 21,
+    "congress": 20,
     "executive": 1,
-    "whoLabel": "19 members of Congress and 1 executive-branch filer",
-    "buys": 9,
-    "sells": 22,
+    "whoLabel": "20 members of Congress and 1 executive-branch filer",
+    "buys": 10,
+    "sells": 23,
     "other": 0,
-    "firstTx": "2025-02-13",
+    "firstTx": "2020-04-16",
     "lastTx": "2026-10-01",
-    "lastFiling": "2026-11-23",
-    "estBuyLabel": "$97K",
-    "estSellLabel": "$415K",
-    "pctLate": 23
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$105K",
+    "estSellLabel": "$423K",
+    "pctLate": 27
   },
   "topMembers": [
     {
@@ -374,6 +374,17 @@
       "hasPage": false
     },
     {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 2,
+      "buys": 1,
+      "sells": 1,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
       "name": "Robert P. Bresnahan, Jr.",
       "slug": "robert-p-bresnahan-jr",
       "party": "R",
@@ -388,17 +399,6 @@
       "name": "Debbie Dingell",
       "slug": "debbie-dingell",
       "party": "D",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$33K",
-      "hasPage": false
-    },
-    {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
-      "party": "R",
       "chamber": "House",
       "trades": 1,
       "buys": 0,
@@ -713,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded HON stock?",
-      "a": "19 members of Congress and 1 executive-branch filer have disclosed 31 HON trades since February 2025. The most active is Julie Johnson, with 5 trades, followed by Alan Armstrong and Sheldon Whitehouse. Each trade on this page links to the official filing it came from."
+      "a": "20 members of Congress and 1 executive-branch filer have disclosed 33 HON trades since April 2020. The most active is Julie Johnson, with 5 trades, followed by Alan Armstrong and Sheldon Whitehouse. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling HON?",
-      "a": "Of the 31 disclosed HON trades, 9 were buys and 22 were sells. By the midpoint of each filed amount bracket, the buying comes to about $97K and the selling to about $415K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 33 disclosed HON trades, 10 were buys and 23 were sells. By the midpoint of each filed amount bracket, the buying comes to about $105K and the selling to about $423K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are HON trades disclosed?",
-      "a": "23% of the disclosed HON trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 1, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "27% of the disclosed HON trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 1, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

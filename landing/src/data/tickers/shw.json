@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 341.12,
-    "chg1d": 0.42,
-    "chg1w": 1.76,
-    "chg1m": 0.41,
-    "rsi14": 45.7,
-    "sma50": 345.19,
-    "sma200": 331.65,
-    "ema8": 341.86,
-    "ema21": 346.08,
-    "emaGap": -1.22,
-    "vsSma50": -1.2,
-    "vsSma200": 2.9,
-    "relVol": 0.98,
+    "asOf": "2026-12-24",
+    "price": 346.83,
+    "chg1d": 0.74,
+    "chg1w": 3.07,
+    "chg1m": -1.63,
+    "rsi14": 50.6,
+    "sma50": 346.04,
+    "sma200": 331.84,
+    "ema8": 343.39,
+    "ema21": 346.0,
+    "emaGap": -0.75,
+    "vsSma50": 0.2,
+    "vsSma200": 4.5,
+    "relVol": 0.25,
     "vol1y": 29.8,
     "high52w": 372.6,
     "low52w": 293.0,
-    "rangePos": 60.0,
+    "rangePos": 68.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,11 +236,18 @@
         "c": 340.77
       },
       {
-        "d": "2026-12-22",
-        "c": 341.12
+        "d": "2026-12-24",
+        "c": 346.83
       }
     ],
-    "signals": [],
+    "signals": [
+      {
+        "type": "reclaim_sma50",
+        "asof": "2026-12-24",
+        "label": "Reclaimed the 50-day average",
+        "dir": "bull"
+      }
+    ],
     "score": {
       "label": "Buy",
       "buys": 4,
@@ -254,7 +261,7 @@
         "muted": true
       },
       "vs_sma50": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "vs_sma200": {
@@ -270,7 +277,7 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       },
       "chg_1w": {
@@ -280,22 +287,33 @@
     }
   },
   "summary": {
-    "trades": 25,
-    "members": 10,
-    "congress": 9,
+    "trades": 33,
+    "members": 11,
+    "congress": 10,
     "executive": 1,
-    "whoLabel": "9 members of Congress and 1 executive-branch filer",
-    "buys": 10,
-    "sells": 15,
+    "whoLabel": "10 members of Congress and 1 executive-branch filer",
+    "buys": 15,
+    "sells": 18,
     "other": 0,
-    "firstTx": "2024-09-26",
+    "firstTx": "2023-02-23",
     "lastTx": "2026-10-09",
-    "lastFiling": "2026-11-11",
-    "estBuyLabel": "$129K",
-    "estSellLabel": "$236K",
-    "pctLate": 24
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$169K",
+    "estSellLabel": "$260K",
+    "pctLate": 42
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 8,
+      "buys": 5,
+      "sells": 3,
+      "estLabel": "$64K",
+      "hasPage": false
+    },
     {
       "name": "Lisa C. McClain",
       "slug": "lisa-c-mcclain",
@@ -394,17 +412,6 @@
       "sells": 1,
       "estLabel": "$8K",
       "hasPage": false
-    },
-    {
-      "name": "Shelley Moore Capito",
-      "slug": "shelley-moore-capito",
-      "party": "R",
-      "chamber": "Senate",
-      "trades": 1,
-      "buys": 1,
-      "sells": 0,
-      "estLabel": "$8K",
-      "hasPage": false
     }
   ],
   "trades": [
@@ -419,6 +426,18 @@
       "filedDate": "2026-11-11",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035821.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-06-22",
+      "filedDate": "2026-12-22",
+      "daysLate": 138,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Maria Elvira Salazar",
@@ -479,6 +498,18 @@
       "filedDate": "2026-05-08",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034479.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-12-02",
+      "filedDate": "2026-12-22",
+      "daysLate": 340,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Lisa C. McClain",
@@ -577,6 +608,18 @@
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0132a900-988f-466c-919d-73dfb4238889/"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-07-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 481,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Val T. Hoyle",
       "memberSlug": "val-t-hoyle",
       "hasPage": false,
@@ -649,6 +692,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030282.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-04-02",
+      "filedDate": "2026-12-22",
+      "daysLate": 584,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Jefferson Shreve",
       "memberSlug": "jefferson-shreve",
       "hasPage": false,
@@ -659,69 +714,21 @@
       "filedDate": "2025-03-09",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027879.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-02-21",
-      "filedDate": "2025-08-13",
-      "daysLate": 128,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2024-12-11",
-      "filedDate": "2025-08-13",
-      "daysLate": 200,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf"
-    },
-    {
-      "member": "Val T. Hoyle",
-      "memberSlug": "val-t-hoyle",
-      "hasPage": false,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2024-10-29",
-      "filedDate": "2025-09-12",
-      "daysLate": 273,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032070.pdf"
-    },
-    {
-      "member": "Ritchie Torres",
-      "memberSlug": "ritchie-torres",
-      "hasPage": false,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2024-09-26",
-      "filedDate": "2025-08-20",
-      "daysLate": 283,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030930.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded SHW stock?",
-      "a": "9 members of Congress and 1 executive-branch filer have disclosed 25 SHW trades since September 2024. The most active is Lisa C. McClain, with 6 trades, followed by Jared Moskowitz and Maria Elvira Salazar. Each trade on this page links to the official filing it came from."
+      "a": "10 members of Congress and 1 executive-branch filer have disclosed 33 SHW trades since February 2023. The most active is Lucia Kay Ms McBath, with 8 trades, followed by Lisa C. McClain and Jared Moskowitz. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling SHW?",
-      "a": "Of the 25 disclosed SHW trades, 10 were buys and 15 were sells. By the midpoint of each filed amount bracket, the buying comes to about $129K and the selling to about $236K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 33 disclosed SHW trades, 15 were buys and 18 were sells. By the midpoint of each filed amount bracket, the buying comes to about $169K and the selling to about $260K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are SHW trades disclosed?",
-      "a": "24% of the disclosed SHW trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 9, 2026, and the newest filing arrived on Nov 11, 2026."
+      "a": "42% of the disclosed SHW trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 9, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

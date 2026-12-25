@@ -12,24 +12,24 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 294.59,
-    "chg1d": -0.78,
-    "chg1w": 4.49,
-    "chg1m": 15.61,
-    "rsi14": 52.9,
-    "sma50": 296.38,
-    "sma200": 257.28,
-    "ema8": 289.2,
-    "ema21": 287.45,
-    "emaGap": 0.61,
-    "vsSma50": -0.6,
-    "vsSma200": 14.5,
-    "relVol": 0.44,
+    "asOf": "2026-12-24",
+    "price": 298.45,
+    "chg1d": 1.88,
+    "chg1w": 4.7,
+    "chg1m": 10.09,
+    "rsi14": 54.7,
+    "sma50": 294.35,
+    "sma200": 258.46,
+    "ema8": 291.9,
+    "ema21": 288.9,
+    "emaGap": 1.04,
+    "vsSma50": 1.4,
+    "vsSma200": 15.5,
+    "relVol": 0.19,
     "vol1y": 64.6,
     "high52w": 368.89,
     "low52w": 121.11,
-    "rangePos": 70.0,
+    "rangePos": 72.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,17 +236,24 @@
         "c": 294.88
       },
       {
-        "d": "2026-12-22",
-        "c": 294.59
+        "d": "2026-12-24",
+        "c": 298.45
       }
     ],
-    "signals": [],
+    "signals": [
+      {
+        "type": "reclaim_sma50",
+        "asof": "2026-12-24",
+        "label": "Reclaimed the 50-day average",
+        "dir": "bull"
+      }
+    ],
     "score": {
       "label": "Strong Buy",
-      "buys": 5,
-      "sells": 1,
+      "buys": 6,
+      "sells": 0,
       "holds": 1,
-      "ratio": 0.571
+      "ratio": 0.857
     },
     "votes": {
       "ema_cross": {
@@ -254,7 +261,7 @@
         "muted": false
       },
       "vs_sma50": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "vs_sma200": {
@@ -280,20 +287,20 @@
     }
   },
   "summary": {
-    "trades": 16,
-    "members": 7,
-    "congress": 7,
+    "trades": 17,
+    "members": 8,
+    "congress": 8,
     "executive": 0,
-    "whoLabel": "7 members of Congress",
+    "whoLabel": "8 members of Congress",
     "buys": 12,
-    "sells": 4,
+    "sells": 5,
     "other": 0,
     "firstTx": "2025-02-12",
     "lastTx": "2026-10-14",
-    "lastFiling": "2026-11-23",
+    "lastFiling": "2026-12-22",
     "estBuyLabel": "$121K",
-    "estSellLabel": "$57K",
-    "pctLate": 6
+    "estSellLabel": "$65K",
+    "pctLate": 12
   },
   "topMembers": [
     {
@@ -372,6 +379,17 @@
       "sells": 0,
       "estLabel": "$8K",
       "hasPage": true
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
+      "hasPage": false
     }
   ],
   "trades": [
@@ -446,6 +464,18 @@
       "filedDate": "2026-11-23",
       "daysLate": 166,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-04-24",
+      "filedDate": "2026-12-22",
+      "daysLate": 197,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Marjorie Taylor Greene",
@@ -568,19 +598,19 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027923.pdf"
     }
   ],
-  "tradesShown": 16,
+  "tradesShown": 17,
   "faq": [
     {
       "q": "Who in Congress has traded SNOW stock?",
-      "a": "7 members of Congress have disclosed 16 SNOW trades since February 2025. The most active is Robert P. Bresnahan, Jr., with 5 trades, followed by Maria Elvira Salazar and Harriet M. Hageman. Each trade on this page links to the official filing it came from."
+      "a": "8 members of Congress have disclosed 17 SNOW trades since February 2025. The most active is Robert P. Bresnahan, Jr., with 5 trades, followed by Maria Elvira Salazar and Harriet M. Hageman. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling SNOW?",
-      "a": "Of the 16 disclosed SNOW trades, 12 were buys and 4 were sells. By the midpoint of each filed amount bracket, the buying comes to about $121K and the selling to about $57K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 17 disclosed SNOW trades, 12 were buys and 5 were sells. By the midpoint of each filed amount bracket, the buying comes to about $121K and the selling to about $65K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are SNOW trades disclosed?",
-      "a": "6% of the disclosed SNOW trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 14, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "12% of the disclosed SNOW trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 14, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

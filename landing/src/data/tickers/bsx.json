@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 45.85,
-    "chg1d": 0.68,
-    "chg1w": 0.44,
-    "chg1m": 9.22,
-    "rsi14": 57.9,
-    "sma50": 44.29,
-    "sma200": 49.93,
-    "ema8": 45.23,
-    "ema21": 44.71,
-    "emaGap": 1.17,
-    "vsSma50": 3.5,
-    "vsSma200": -8.2,
-    "relVol": 1.08,
+    "asOf": "2026-12-24",
+    "price": 47.05,
+    "chg1d": 1.12,
+    "chg1w": 3.77,
+    "chg1m": 6.59,
+    "rsi14": 63.6,
+    "sma50": 44.43,
+    "sma200": 49.7,
+    "ema8": 45.86,
+    "ema21": 45.07,
+    "emaGap": 1.74,
+    "vsSma50": 5.9,
+    "vsSma200": -5.3,
+    "relVol": 0.31,
     "vol1y": 41.4,
     "high52w": 98.65,
     "low52w": 41.58,
-    "rangePos": 7.0,
+    "rangePos": 10.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 45.01
       },
       {
-        "d": "2026-12-22",
-        "c": 45.85
+        "d": "2026-12-24",
+        "c": 47.05
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 43,
-    "members": 11,
-    "congress": 10,
+    "trades": 48,
+    "members": 12,
+    "congress": 11,
     "executive": 1,
-    "whoLabel": "10 members of Congress and 1 executive-branch filer",
-    "buys": 18,
-    "sells": 25,
+    "whoLabel": "11 members of Congress and 1 executive-branch filer",
+    "buys": 21,
+    "sells": 27,
     "other": 0,
-    "firstTx": "2024-10-29",
+    "firstTx": "2023-02-23",
     "lastTx": "2026-09-09",
-    "lastFiling": "2026-11-23",
-    "estBuyLabel": "$169K",
-    "estSellLabel": "$408K",
-    "pctLate": 9
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$193K",
+    "estSellLabel": "$424K",
+    "pctLate": 19
   },
   "topMembers": [
     {
@@ -326,6 +326,17 @@
       "trades": 5,
       "buys": 2,
       "sells": 3,
+      "estLabel": "$40K",
+      "hasPage": false
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 5,
+      "buys": 3,
+      "sells": 2,
       "estLabel": "$40K",
       "hasPage": false
     },
@@ -394,17 +405,6 @@
       "sells": 0,
       "estLabel": "$33K",
       "hasPage": false
-    },
-    {
-      "name": "Alan Armstrong",
-      "slug": "alan-armstrong",
-      "party": "R",
-      "chamber": "Senate",
-      "trades": 1,
-      "buys": 1,
-      "sells": 0,
-      "estLabel": "$8K",
-      "hasPage": true
     }
   ],
   "trades": [
@@ -491,6 +491,18 @@
       "filedDate": "2026-09-10",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-08-12",
+      "filedDate": "2026-12-22",
+      "daysLate": 87,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Gilbert Ray Cisneros, Jr.",
@@ -589,6 +601,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-04-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 207,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Donald J. Trump",
       "memberSlug": "donald-j-trump",
       "hasPage": true,
@@ -683,45 +707,21 @@
       "filedDate": "2025-12-15",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033619.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-10-31",
-      "filedDate": "2025-11-21",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-10-30",
-      "filedDate": "2025-11-21",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded BSX stock?",
-      "a": "10 members of Congress and 1 executive-branch filer have disclosed 43 BSX trades since October 2024. The most active is Gilbert Ray Cisneros, Jr., with 18 trades, followed by Kevin Hern and Lisa C. McClain. Each trade on this page links to the official filing it came from."
+      "a": "11 members of Congress and 1 executive-branch filer have disclosed 48 BSX trades since February 2023. The most active is Gilbert Ray Cisneros, Jr., with 18 trades, followed by Kevin Hern and Lisa C. McClain. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling BSX?",
-      "a": "Of the 43 disclosed BSX trades, 18 were buys and 25 were sells. By the midpoint of each filed amount bracket, the buying comes to about $169K and the selling to about $408K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 48 disclosed BSX trades, 21 were buys and 27 were sells. By the midpoint of each filed amount bracket, the buying comes to about $193K and the selling to about $424K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are BSX trades disclosed?",
-      "a": "9% of the disclosed BSX trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Sep 9, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "19% of the disclosed BSX trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Sep 9, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

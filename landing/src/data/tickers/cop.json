@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 135.24,
-    "chg1d": 2.17,
-    "chg1w": 9.92,
-    "chg1m": -0.65,
-    "rsi14": 52.8,
-    "sma50": 138.69,
-    "sma200": 126.36,
-    "ema8": 130.87,
-    "ema21": 132.83,
-    "emaGap": -1.48,
-    "vsSma50": -2.5,
-    "vsSma200": 7.0,
-    "relVol": 1.07,
+    "asOf": "2026-12-24",
+    "price": 136.24,
+    "chg1d": 0.64,
+    "chg1w": 7.22,
+    "chg1m": 1.19,
+    "rsi14": 54.5,
+    "sma50": 138.45,
+    "sma200": 126.56,
+    "ema8": 132.84,
+    "ema21": 133.35,
+    "emaGap": -0.38,
+    "vsSma50": -1.6,
+    "vsSma200": 7.6,
+    "relVol": 0.32,
     "vol1y": 31.5,
     "high52w": 154.03,
     "low52w": 91.54,
-    "rangePos": 70.0,
+    "rangePos": 72.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,17 +236,17 @@
         "c": 129.81
       },
       {
-        "d": "2026-12-22",
-        "c": 135.24
+        "d": "2026-12-24",
+        "c": 136.24
       }
     ],
     "signals": [],
     "score": {
-      "label": "Hold",
-      "buys": 3,
-      "sells": 2,
+      "label": "Buy",
+      "buys": 4,
+      "sells": 1,
       "holds": 2,
-      "ratio": 0.143
+      "ratio": 0.429
     },
     "votes": {
       "ema_cross": {
@@ -270,7 +270,7 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "chg_1w": {
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 30,
-    "members": 11,
-    "congress": 10,
+    "trades": 39,
+    "members": 12,
+    "congress": 11,
     "executive": 1,
-    "whoLabel": "10 members of Congress and 1 executive-branch filer",
-    "buys": 13,
-    "sells": 17,
+    "whoLabel": "11 members of Congress and 1 executive-branch filer",
+    "buys": 20,
+    "sells": 19,
     "other": 0,
-    "firstTx": "2025-01-15",
-    "lastTx": "2026-05-15",
-    "lastFiling": "2026-06-25",
-    "estBuyLabel": "$251K",
-    "estSellLabel": "$234K",
-    "pctLate": 7
+    "firstTx": "2022-10-17",
+    "lastTx": "2026-10-05",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$307K",
+    "estSellLabel": "$250K",
+    "pctLate": 28
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 9,
+      "buys": 7,
+      "sells": 2,
+      "estLabel": "$72K",
+      "hasPage": false
+    },
     {
       "name": "Julie Johnson",
       "slug": "julie-johnson",
@@ -394,20 +405,21 @@
       "sells": 0,
       "estLabel": "$33K",
       "hasPage": true
-    },
-    {
-      "name": "Dan Newhouse",
-      "slug": "dan-newhouse",
-      "party": "R",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 1,
-      "sells": 0,
-      "estLabel": "$8K",
-      "hasPage": false
     }
   ],
   "trades": [
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-10-05",
+      "filedDate": "2026-12-22",
+      "daysLate": 33,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
     {
       "member": "Donald J. Trump",
       "memberSlug": "donald-j-trump",
@@ -565,6 +577,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032066.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-07-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 481,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Lisa C. McClain",
       "memberSlug": "lisa-c-mcclain",
       "hasPage": false,
@@ -599,6 +623,18 @@
       "filedDate": "2025-06-06",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030461.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-05-21",
+      "filedDate": "2026-12-22",
+      "daysLate": 535,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Robert P. Bresnahan, Jr.",
@@ -637,6 +673,30 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030387.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-04-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 556,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-04-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 556,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Val T. Hoyle",
       "memberSlug": "val-t-hoyle",
       "hasPage": false,
@@ -647,81 +707,21 @@
       "filedDate": "2025-09-12",
       "daysLate": 91,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032070.pdf"
-    },
-    {
-      "member": "Bruce Westerman",
-      "memberSlug": "bruce-westerman",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-21",
-      "filedDate": "2025-05-12",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030332.pdf"
-    },
-    {
-      "member": "Jefferson Shreve",
-      "memberSlug": "jefferson-shreve",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-11",
-      "filedDate": "2025-05-08",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf"
-    },
-    {
-      "member": "Markwayne Mullin",
-      "memberSlug": "markwayne-mullin",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-08",
-      "filedDate": "2025-05-12",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/c658a976-635f-4d9d-9254-8594ae0ad310/"
-    },
-    {
-      "member": "Robert P. Bresnahan, Jr.",
-      "memberSlug": "robert-p-bresnahan-jr",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-08",
-      "filedDate": "2025-05-08",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030291.pdf"
-    },
-    {
-      "member": "Jefferson Shreve",
-      "memberSlug": "jefferson-shreve",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-07",
-      "filedDate": "2025-05-08",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded COP stock?",
-      "a": "10 members of Congress and 1 executive-branch filer have disclosed 30 COP trades since January 2025. The most active is Julie Johnson, with 5 trades, followed by Jefferson Shreve and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "11 members of Congress and 1 executive-branch filer have disclosed 39 COP trades since October 2022. The most active is Lucia Kay Ms McBath, with 9 trades, followed by Julie Johnson and Jefferson Shreve. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling COP?",
-      "a": "Of the 30 disclosed COP trades, 13 were buys and 17 were sells. By the midpoint of each filed amount bracket, the buying comes to about $251K and the selling to about $234K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 39 disclosed COP trades, 20 were buys and 19 were sells. By the midpoint of each filed amount bracket, the buying comes to about $307K and the selling to about $250K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are COP trades disclosed?",
-      "a": "7% of the disclosed COP trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated May 15, 2026, and the newest filing arrived on Jun 25, 2026."
+      "a": "28% of the disclosed COP trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 5, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

@@ -2,6 +2,28 @@
   "_comment": "Generated from real official disclosures by congress/landing_data.py (daily Action). Do not edit by hand. 'filedDaysLate' counts days past the STOCK Act's 45-day statutory maximum; 0 = on time.",
   "disclosures": [
     {
+      "member": "K. Hern",
+      "memberSlug": null,
+      "chamber": "House",
+      "district": "OK-1",
+      "ticker": "ROK",
+      "tickerSlug": "rok",
+      "side": "SELL",
+      "amountBucket": "$100K – $250K",
+      "filedDaysLate": 0
+    },
+    {
+      "member": "L. McBath",
+      "memberSlug": null,
+      "chamber": "House",
+      "district": "GA-7",
+      "ticker": "AAPL",
+      "tickerSlug": "aapl",
+      "side": "BUY",
+      "amountBucket": "$15K – $50K",
+      "filedDaysLate": 1699
+    },
+    {
       "member": "J. Moskowitz",
       "memberSlug": null,
       "chamber": "House",
@@ -33,28 +55,6 @@
       "side": "SELL",
       "amountBucket": "$100K – $250K",
       "filedDaysLate": 0
-    },
-    {
-      "member": "K. Hern",
-      "memberSlug": null,
-      "chamber": "House",
-      "district": "OK-1",
-      "ticker": "ROK",
-      "tickerSlug": "rok",
-      "side": "SELL",
-      "amountBucket": "$100K – $250K",
-      "filedDaysLate": 0
-    },
-    {
-      "member": "H. Hageman",
-      "memberSlug": null,
-      "chamber": "House",
-      "district": "WY-0",
-      "ticker": "LYB",
-      "tickerSlug": null,
-      "side": "BUY",
-      "amountBucket": "$15K – $50K",
-      "filedDaysLate": 163
     }
   ]
 }

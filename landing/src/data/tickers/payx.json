@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 109.5,
-    "chg1d": 1.9,
-    "chg1w": 2.93,
-    "chg1m": -2.78,
-    "rsi14": 44.2,
-    "sma50": 113.34,
-    "sma200": 106.17,
-    "ema8": 109.39,
-    "ema21": 111.49,
-    "emaGap": -1.88,
-    "vsSma50": -3.4,
-    "vsSma200": 3.1,
-    "relVol": 2.05,
+    "asOf": "2026-12-24",
+    "price": 112.92,
+    "chg1d": 1.91,
+    "chg1w": 4.71,
+    "chg1m": -1.88,
+    "rsi14": 52.4,
+    "sma50": 113.52,
+    "sma200": 106.35,
+    "ema8": 110.42,
+    "ema21": 111.56,
+    "emaGap": -1.02,
+    "vsSma50": -0.5,
+    "vsSma200": 6.2,
+    "relVol": 0.35,
     "vol1y": 31.6,
     "high52w": 127.34,
     "low52w": 85.57,
-    "rangePos": 57.0,
+    "rangePos": 65.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 109.81
       },
       {
-        "d": "2026-12-22",
-        "c": 109.5
+        "d": "2026-12-24",
+        "c": 112.92
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 33,
-    "members": 13,
-    "congress": 12,
+    "trades": 38,
+    "members": 14,
+    "congress": 13,
     "executive": 1,
-    "whoLabel": "12 members of Congress and 1 executive-branch filer",
-    "buys": 15,
-    "sells": 18,
+    "whoLabel": "13 members of Congress and 1 executive-branch filer",
+    "buys": 18,
+    "sells": 20,
     "other": 0,
-    "firstTx": "2025-01-13",
+    "firstTx": "2023-02-23",
     "lastTx": "2026-08-25",
-    "lastFiling": "2026-09-09",
-    "estBuyLabel": "$169K",
-    "estSellLabel": "$360K",
-    "pctLate": 15
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$193K",
+    "estSellLabel": "$376K",
+    "pctLate": 26
   },
   "topMembers": [
     {
@@ -306,6 +306,17 @@
       "sells": 5,
       "estLabel": "$271K",
       "hasPage": true
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 5,
+      "buys": 3,
+      "sells": 2,
+      "estLabel": "$40K",
+      "hasPage": false
     },
     {
       "name": "Julie Johnson",
@@ -394,17 +405,6 @@
       "sells": 1,
       "estLabel": "$33K",
       "hasPage": false
-    },
-    {
-      "name": "Alan Armstrong",
-      "slug": "alan-armstrong",
-      "party": "R",
-      "chamber": "Senate",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$8K",
-      "hasPage": true
     }
   ],
   "trades": [
@@ -479,6 +479,18 @@
       "filedDate": "2026-04-15",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034351.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-03-27",
+      "filedDate": "2026-12-22",
+      "daysLate": 225,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Alan Armstrong",
@@ -695,33 +707,21 @@
       "filedDate": "2025-05-06",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030295.pdf"
-    },
-    {
-      "member": "Josh Gottheimer",
-      "memberSlug": "josh-gottheimer",
-      "hasPage": true,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-09",
-      "filedDate": "2025-05-14",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030338.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded PAYX stock?",
-      "a": "12 members of Congress and 1 executive-branch filer have disclosed 33 PAYX trades since January 2025. The most active is April McClain Delaney, with 13 trades, followed by Julie Johnson and Shelley Moore Capito. Each trade on this page links to the official filing it came from."
+      "a": "13 members of Congress and 1 executive-branch filer have disclosed 38 PAYX trades since February 2023. The most active is April McClain Delaney, with 13 trades, followed by Lucia Kay Ms McBath and Julie Johnson. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling PAYX?",
-      "a": "Of the 33 disclosed PAYX trades, 15 were buys and 18 were sells. By the midpoint of each filed amount bracket, the buying comes to about $169K and the selling to about $360K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 38 disclosed PAYX trades, 18 were buys and 20 were sells. By the midpoint of each filed amount bracket, the buying comes to about $193K and the selling to about $376K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are PAYX trades disclosed?",
-      "a": "15% of the disclosed PAYX trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Aug 25, 2026, and the newest filing arrived on Sep 9, 2026."
+      "a": "26% of the disclosed PAYX trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Aug 25, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

@@ -12,24 +12,24 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 150.35,
-    "chg1d": -0.94,
-    "chg1w": 0.74,
-    "chg1m": 17.65,
-    "rsi14": 58.2,
-    "sma50": 141.55,
+    "asOf": "2026-12-24",
+    "price": 155.15,
+    "chg1d": 0.15,
+    "chg1w": 1.8,
+    "chg1m": 23.32,
+    "rsi14": 62.2,
+    "sma50": 141.58,
     "sma200": null,
-    "ema8": 148.67,
-    "ema21": 143.77,
-    "emaGap": 3.41,
-    "vsSma50": 6.2,
+    "ema8": 151.19,
+    "ema21": 145.73,
+    "emaGap": 3.75,
+    "vsSma50": 9.6,
     "vsSma200": null,
-    "relVol": 0.75,
+    "relVol": 0.4,
     "vol1y": null,
     "high52w": 211.39,
     "low52w": 108.27,
-    "rangePos": 41.0,
+    "rangePos": 45.0,
     "series": [
       {
         "d": "2026-06-12",
@@ -144,8 +144,8 @@
         "c": 154.0
       },
       {
-        "d": "2026-12-22",
-        "c": 150.35
+        "d": "2026-12-24",
+        "c": 155.15
       }
     ],
     "signals": [],
@@ -180,22 +180,33 @@
     }
   },
   "summary": {
-    "trades": 14,
-    "members": 7,
-    "congress": 7,
+    "trades": 20,
+    "members": 8,
+    "congress": 8,
     "executive": 0,
-    "whoLabel": "7 members of Congress",
-    "buys": 12,
-    "sells": 2,
+    "whoLabel": "8 members of Congress",
+    "buys": 16,
+    "sells": 4,
     "other": 0,
     "firstTx": "2026-06-12",
     "lastTx": "2026-11-27",
-    "lastFiling": "2026-12-21",
-    "estBuyLabel": "$279K",
-    "estSellLabel": "$83K",
-    "pctLate": 0
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$311K",
+    "estSellLabel": "$99K",
+    "pctLate": 20
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 6,
+      "buys": 4,
+      "sells": 2,
+      "estLabel": "$48K",
+      "hasPage": false
+    },
     {
       "name": "Jared Moskowitz",
       "slug": "jared-moskowitz",
@@ -324,6 +335,66 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-16",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-10-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 8,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-10-26",
+      "filedDate": "2026-12-22",
+      "daysLate": 12,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-10-20",
+      "filedDate": "2026-12-22",
+      "daysLate": 18,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Maria Elvira Salazar",
       "memberSlug": "maria-elvira-salazar",
       "hasPage": false,
@@ -358,6 +429,18 @@
       "filedDate": "2026-09-09",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035411.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-07-31",
+      "filedDate": "2026-12-22",
+      "daysLate": 99,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Gilbert Ray Cisneros, Jr.",
@@ -444,19 +527,19 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034949.pdf"
     }
   ],
-  "tradesShown": 14,
+  "tradesShown": 20,
   "faq": [
     {
       "q": "Who in Congress has traded SPCX stock?",
-      "a": "7 members of Congress have disclosed 14 SPCX trades since June 2026. The most active is Jared Moskowitz, with 4 trades, followed by William R. Timmons IV and Maria Elvira Salazar. Each trade on this page links to the official filing it came from."
+      "a": "8 members of Congress have disclosed 20 SPCX trades since June 2026. The most active is Lucia Kay Ms McBath, with 6 trades, followed by Jared Moskowitz and William R. Timmons IV. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling SPCX?",
-      "a": "Of the 14 disclosed SPCX trades, 12 were buys and 2 were sells. By the midpoint of each filed amount bracket, the buying comes to about $279K and the selling to about $83K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 20 disclosed SPCX trades, 16 were buys and 4 were sells. By the midpoint of each filed amount bracket, the buying comes to about $311K and the selling to about $99K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are SPCX trades disclosed?",
-      "a": "None of the 14 disclosed SPCX trades was filed late: each arrived within the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 27, 2026, and the newest filing arrived on Dec 21, 2026."
+      "a": "20% of the disclosed SPCX trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 27, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

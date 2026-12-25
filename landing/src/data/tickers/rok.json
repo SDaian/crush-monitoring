@@ -12,24 +12,24 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 397.36,
-    "chg1d": -0.17,
-    "chg1w": 7.21,
-    "chg1m": 9.79,
-    "rsi14": 51.2,
-    "sma50": 405.56,
-    "sma200": 425.05,
-    "ema8": 392.14,
-    "ema21": 393.16,
-    "emaGap": -0.26,
-    "vsSma50": -2.0,
-    "vsSma200": -6.5,
-    "relVol": 0.55,
+    "asOf": "2026-12-24",
+    "price": 404.33,
+    "chg1d": 0.36,
+    "chg1w": 3.75,
+    "chg1m": 5.89,
+    "rsi14": 54.7,
+    "sma50": 404.59,
+    "sma200": 425.35,
+    "ema8": 396.7,
+    "ema21": 394.98,
+    "emaGap": 0.44,
+    "vsSma50": -0.1,
+    "vsSma200": -4.9,
+    "relVol": 0.21,
     "vol1y": 36.3,
     "high52w": 495.08,
     "low52w": 348.51,
-    "rangePos": 33.0,
+    "rangePos": 38.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,22 +236,22 @@
         "c": 398.15
       },
       {
-        "d": "2026-12-22",
-        "c": 397.36
+        "d": "2026-12-24",
+        "c": 404.33
       }
     ],
     "signals": [],
     "score": {
-      "label": "Sell",
+      "label": "Hold",
       "buys": 2,
-      "sells": 4,
-      "holds": 1,
-      "ratio": -0.286
+      "sells": 3,
+      "holds": 2,
+      "ratio": -0.143
     },
     "votes": {
       "ema_cross": {
-        "vote": -1,
-        "muted": false
+        "vote": 0,
+        "muted": true
       },
       "vs_sma50": {
         "vote": -1,
@@ -280,31 +280,42 @@
     }
   },
   "summary": {
-    "trades": 11,
-    "members": 4,
-    "congress": 4,
+    "trades": 18,
+    "members": 5,
+    "congress": 5,
     "executive": 0,
-    "whoLabel": "4 members of Congress",
-    "buys": 1,
-    "sells": 10,
+    "whoLabel": "5 members of Congress",
+    "buys": 4,
+    "sells": 14,
     "other": 0,
-    "firstTx": "2025-02-21",
-    "lastTx": "2026-11-17",
-    "lastFiling": "2026-11-24",
-    "estBuyLabel": "$8K",
-    "estSellLabel": "$571K",
-    "pctLate": 0
+    "firstTx": "2023-06-15",
+    "lastTx": "2026-12-15",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$32K",
+    "estSellLabel": "$1.1M",
+    "pctLate": 17
   },
   "topMembers": [
     {
       "name": "Kevin Hern",
       "slug": "kevin-hern",
-      "party": "R",
+      "party": null,
       "chamber": "House",
-      "trades": 7,
+      "trades": 11,
       "buys": 0,
-      "sells": 7,
-      "estLabel": "$455K",
+      "sells": 11,
+      "estLabel": "$1.0M",
+      "hasPage": false
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 3,
+      "buys": 3,
+      "sells": 0,
+      "estLabel": "$24K",
       "hasPage": false
     },
     {
@@ -342,6 +353,54 @@
     }
   ],
   "trades": [
+    {
+      "member": "Kevin Hern",
+      "memberSlug": "kevin-hern",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$100K – $250K",
+      "txDate": "2026-12-15",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+    },
+    {
+      "member": "Kevin Hern",
+      "memberSlug": "kevin-hern",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$100K – $250K",
+      "txDate": "2026-12-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+    },
+    {
+      "member": "Kevin Hern",
+      "memberSlug": "kevin-hern",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-27",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+    },
+    {
+      "member": "Kevin Hern",
+      "memberSlug": "kevin-hern",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$100K – $250K",
+      "txDate": "2026-11-27",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+    },
     {
       "member": "Kevin Hern",
       "memberSlug": "kevin-hern",
@@ -473,21 +532,57 @@
       "filedDate": "2025-03-11",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027944.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2023-09-11",
+      "filedDate": "2026-12-22",
+      "daysLate": 1153,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2023-06-29",
+      "filedDate": "2026-12-22",
+      "daysLate": 1227,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2023-06-15",
+      "filedDate": "2026-12-22",
+      "daysLate": 1241,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
   ],
-  "tradesShown": 11,
+  "tradesShown": 18,
   "faq": [
     {
       "q": "Who in Congress has traded ROK stock?",
-      "a": "4 members of Congress have disclosed 11 ROK trades since February 2025. The most active is Kevin Hern, with 7 trades, followed by Robert P. Bresnahan, Jr. and George Whitesides. Each trade on this page links to the official filing it came from."
+      "a": "5 members of Congress have disclosed 18 ROK trades since June 2023. The most active is Kevin Hern, with 11 trades, followed by Lucia Kay Ms McBath and Robert P. Bresnahan, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling ROK?",
-      "a": "Of the 11 disclosed ROK trades, 1 were buys and 10 were sells. By the midpoint of each filed amount bracket, the buying comes to about $8K and the selling to about $571K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 18 disclosed ROK trades, 4 were buys and 14 were sells. By the midpoint of each filed amount bracket, the buying comes to about $32K and the selling to about $1.1M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are ROK trades disclosed?",
-      "a": "None of the 11 disclosed ROK trades was filed late: each arrived within the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 17, 2026, and the newest filing arrived on Nov 24, 2026."
+      "a": "17% of the disclosed ROK trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 15, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

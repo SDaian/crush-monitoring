@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 1350.0,
-    "chg1d": -4.16,
-    "chg1w": 6.13,
-    "chg1m": 6.62,
-    "rsi14": 47.6,
-    "sma50": 1451.82,
-    "sma200": 1591.73,
-    "ema8": 1359.25,
-    "ema21": 1360.28,
-    "emaGap": -0.08,
-    "vsSma50": -7.0,
-    "vsSma200": -15.2,
-    "relVol": 0.82,
-    "vol1y": 50.6,
+    "asOf": "2026-12-24",
+    "price": 1344.54,
+    "chg1d": -1.5,
+    "chg1w": -3.7,
+    "chg1m": 0.63,
+    "rsi14": 47.2,
+    "sma50": 1438.66,
+    "sma200": 1591.43,
+    "ema8": 1356.98,
+    "ema21": 1359.24,
+    "emaGap": -0.17,
+    "vsSma50": -6.5,
+    "vsSma200": -15.5,
+    "relVol": 0.41,
+    "vol1y": 50.7,
     "high52w": 1989.44,
-    "low52w": 1056.98,
-    "rangePos": 31.0,
+    "low52w": 1065.52,
+    "rangePos": 30.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,17 +236,17 @@
         "c": 1434.43
       },
       {
-        "d": "2026-12-22",
-        "c": 1350.0
+        "d": "2026-12-24",
+        "c": 1344.54
       }
     ],
     "signals": [],
     "score": {
-      "label": "Sell",
-      "buys": 2,
-      "sells": 4,
+      "label": "Strong Sell",
+      "buys": 1,
+      "sells": 5,
       "holds": 1,
-      "ratio": -0.286
+      "ratio": -0.571
     },
     "votes": {
       "ema_cross": {
@@ -274,26 +274,26 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 36,
-    "members": 12,
-    "congress": 12,
+    "trades": 45,
+    "members": 13,
+    "congress": 13,
     "executive": 0,
-    "whoLabel": "12 members of Congress",
-    "buys": 23,
-    "sells": 13,
+    "whoLabel": "13 members of Congress",
+    "buys": 26,
+    "sells": 19,
     "other": 0,
     "firstTx": "2024-06-10",
-    "lastTx": "2026-11-09",
-    "lastFiling": "2026-11-24",
-    "estBuyLabel": "$251K",
-    "estSellLabel": "$153K",
-    "pctLate": 28
+    "lastTx": "2026-12-15",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$275K",
+    "estSellLabel": "$226K",
+    "pctLate": 40
   },
   "topMembers": [
     {
@@ -308,6 +308,17 @@
       "hasPage": false
     },
     {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 8,
+      "buys": 3,
+      "sells": 5,
+      "estLabel": "$64K",
+      "hasPage": false
+    },
+    {
       "name": "Jared Moskowitz",
       "slug": "jared-moskowitz",
       "party": "D",
@@ -316,6 +327,17 @@
       "buys": 4,
       "sells": 0,
       "estLabel": "$32K",
+      "hasPage": false
+    },
+    {
+      "name": "Kevin Hern",
+      "slug": "kevin-hern",
+      "party": null,
+      "chamber": "House",
+      "trades": 3,
+      "buys": 0,
+      "sells": 3,
+      "estLabel": "$98K",
       "hasPage": false
     },
     {
@@ -383,31 +405,21 @@
       "sells": 0,
       "estLabel": "$83K",
       "hasPage": true
-    },
-    {
-      "name": "Kevin Hern",
-      "slug": "kevin-hern",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 0,
-      "sells": 2,
-      "estLabel": "$65K",
-      "hasPage": false
-    },
-    {
-      "name": "Val T. Hoyle",
-      "slug": "val-t-hoyle",
-      "party": "D",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
     }
   ],
   "trades": [
+    {
+      "member": "Kevin Hern",
+      "memberSlug": "kevin-hern",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-12-15",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+    },
     {
       "member": "Kevin Hern",
       "memberSlug": "kevin-hern",
@@ -529,6 +541,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033983.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-12-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 312,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Lisa C. McClain",
       "memberSlug": "lisa-c-mcclain",
       "hasPage": false,
@@ -601,6 +625,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032174.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-08-21",
+      "filedDate": "2026-12-22",
+      "daysLate": 443,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Lisa C. McClain",
       "memberSlug": "lisa-c-mcclain",
       "hasPage": false,
@@ -671,57 +707,21 @@
       "filedDate": "2025-06-11",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030462.pdf"
-    },
-    {
-      "member": "Bruce Westerman",
-      "memberSlug": "bruce-westerman",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-21",
-      "filedDate": "2025-05-12",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030332.pdf"
-    },
-    {
-      "member": "Josh Gottheimer",
-      "memberSlug": "josh-gottheimer",
-      "hasPage": true,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-17",
-      "filedDate": "2025-05-14",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030338.pdf"
-    },
-    {
-      "member": "Marjorie Taylor Greene",
-      "memberSlug": "marjorie-taylor-greene",
-      "hasPage": true,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-09",
-      "filedDate": "2025-04-11",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029138.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded ASML stock?",
-      "a": "12 members of Congress have disclosed 36 ASML trades since June 2024. The most active is Lisa C. McClain, with 9 trades, followed by Jared Moskowitz and Bruce Westerman. Each trade on this page links to the official filing it came from."
+      "a": "13 members of Congress have disclosed 45 ASML trades since June 2024. The most active is Lisa C. McClain, with 9 trades, followed by Lucia Kay Ms McBath and Jared Moskowitz. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling ASML?",
-      "a": "Of the 36 disclosed ASML trades, 23 were buys and 13 were sells. By the midpoint of each filed amount bracket, the buying comes to about $251K and the selling to about $153K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 45 disclosed ASML trades, 26 were buys and 19 were sells. By the midpoint of each filed amount bracket, the buying comes to about $275K and the selling to about $226K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are ASML trades disclosed?",
-      "a": "28% of the disclosed ASML trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 9, 2026, and the newest filing arrived on Nov 24, 2026."
+      "a": "40% of the disclosed ASML trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 15, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

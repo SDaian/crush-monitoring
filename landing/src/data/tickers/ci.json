@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 261.59,
-    "chg1d": 0.37,
-    "chg1w": 4.83,
-    "chg1m": -3.44,
-    "rsi14": 43.0,
-    "sma50": 283.25,
-    "sma200": 280.8,
-    "ema8": 258.38,
-    "ema21": 265.14,
-    "emaGap": -2.55,
-    "vsSma50": -7.6,
-    "vsSma200": -6.8,
-    "relVol": 1.1,
+    "asOf": "2026-12-24",
+    "price": 264.71,
+    "chg1d": 0.74,
+    "chg1w": 4.32,
+    "chg1m": -3.74,
+    "rsi14": 46.8,
+    "sma50": 282.36,
+    "sma200": 280.82,
+    "ema8": 260.54,
+    "ema21": 264.9,
+    "emaGap": -1.65,
+    "vsSma50": -6.2,
+    "vsSma200": -5.7,
+    "relVol": 0.18,
     "vol1y": 27.1,
     "high52w": 315.88,
     "low52w": 247.4,
-    "rangePos": 21.0,
+    "rangePos": 25.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 254.72
       },
       {
-        "d": "2026-12-22",
-        "c": 261.59
+        "d": "2026-12-24",
+        "c": 264.71
       }
     ],
     "signals": [],
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 28,
-    "members": 9,
-    "congress": 8,
+    "trades": 38,
+    "members": 10,
+    "congress": 9,
     "executive": 1,
-    "whoLabel": "8 members of Congress and 1 executive-branch filer",
-    "buys": 11,
-    "sells": 17,
+    "whoLabel": "9 members of Congress and 1 executive-branch filer",
+    "buys": 16,
+    "sells": 22,
     "other": 0,
-    "firstTx": "2024-10-23",
+    "firstTx": "2022-03-14",
     "lastTx": "2026-05-18",
-    "lastFiling": "2026-08-05",
-    "estBuyLabel": "$113K",
-    "estSellLabel": "$161K",
-    "pctLate": 21
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$153K",
+    "estSellLabel": "$201K",
+    "pctLate": 42
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 10,
+      "buys": 5,
+      "sells": 5,
+      "estLabel": "$80K",
+      "hasPage": false
+    },
     {
       "name": "Julie Johnson",
       "slug": "julie-johnson",
@@ -408,6 +419,30 @@
       "filedDate": "2026-06-25",
       "daysLate": 0,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F9CA13B970439E8F85258E27002DDF15/$FILE/Donald-J-Trump-06.25.2026-278T%20%282%29.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-05-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 177,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-05-12",
+      "filedDate": "2026-12-22",
+      "daysLate": 179,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Alan Armstrong",
@@ -578,6 +613,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031022.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-07-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 481,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Jared Moskowitz",
       "memberSlug": "jared-moskowitz",
       "hasPage": false,
@@ -660,57 +707,21 @@
       "filedDate": "2025-03-27",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029034.pdf"
-    },
-    {
-      "member": "Jefferson Shreve",
-      "memberSlug": "jefferson-shreve",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-02-24",
-      "filedDate": "2025-03-09",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027879.pdf"
-    },
-    {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-01-24",
-      "filedDate": "2025-02-11",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026726.pdf"
-    },
-    {
-      "member": "Julie Johnson",
-      "memberSlug": "julie-johnson",
-      "hasPage": false,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-01-15",
-      "filedDate": "2025-02-12",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026762.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded CI stock?",
-      "a": "8 members of Congress and 1 executive-branch filer have disclosed 28 CI trades since October 2024. The most active is Julie Johnson, with 9 trades, followed by Gilbert Ray Cisneros, Jr. and Jared Moskowitz. Each trade on this page links to the official filing it came from."
+      "a": "9 members of Congress and 1 executive-branch filer have disclosed 38 CI trades since March 2022. The most active is Lucia Kay Ms McBath, with 10 trades, followed by Julie Johnson and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling CI?",
-      "a": "Of the 28 disclosed CI trades, 11 were buys and 17 were sells. By the midpoint of each filed amount bracket, the buying comes to about $113K and the selling to about $161K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 38 disclosed CI trades, 16 were buys and 22 were sells. By the midpoint of each filed amount bracket, the buying comes to about $153K and the selling to about $201K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are CI trades disclosed?",
-      "a": "21% of the disclosed CI trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated May 18, 2026, and the newest filing arrived on Aug 5, 2026."
+      "a": "42% of the disclosed CI trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated May 18, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }
