@@ -2,8 +2,9 @@
 
 import unittest
 from pathlib import Path
+from unittest import mock
 
-from congress import holdings
+from congress import holdings, house
 from congress.holdings import (
     Holding,
     is_stock,
@@ -193,3 +194,46 @@ class TestKeepPrior(unittest.TestCase):
                "reason": holdings.REASON_ERROR, "error": "x"}
         self.assertIs(holdings.keep_prior(rec, None), rec)
         self.assertIs(holdings.keep_prior(rec, {"available": False}), rec)
+
+
+class TestHouseIndex(unittest.TestCase):
+    """The yearly index lists every member: one download serves them all."""
+
+    TSV = ("Prefix\tLast\tFirst\tSuffix\tFilingType\tStateDst\tYear\tFilingDate\tDocID\n"
+           "Hon.\tPelosi\tNancy\t\tO\tCA11\t{y}\t05/15/{y}\t1{y}\n"
+           "Hon.\tGreene\tMarjorie\t\tO\tGA14\t{y}\t05/14/{y}\t2{y}\n")
+
+    def setUp(self):
+        self.calls = []
+        self.down = set()
+
+        def fetch_index(session, year):
+            self.calls.append(year)
+            if year in self.down:
+                raise OSError("no route")
+            return self.TSV.format(y=year)
+        p = mock.patch.object(house, "fetch_index", fetch_index)
+        p.start()
+        self.addCleanup(p.stop)
+
+    def latest(self, session, last, state):
+        return holdings.house_latest_annual(session, last, state, [2026, 2025])
+
+    def test_each_year_is_downloaded_once_for_all_members(self):
+        session = object()
+        self.assertTrue(self.latest(session, "Pelosi", "CA").url.endswith("2026/12026.pdf"))
+        self.assertTrue(self.latest(session, "Greene", "GA").url.endswith("2026/22026.pdf"))
+        self.assertEqual(self.calls, [2026, 2025])
+
+    def test_a_new_run_downloads_again(self):
+        self.latest(object(), "Pelosi", "CA")
+        self.latest(object(), "Pelosi", "CA")
+        self.assertEqual(len(self.calls), 4)
+
+    def test_a_failed_download_is_tried_again_for_the_next_member(self):
+        session = object()
+        self.down = {2026}
+        self.assertEqual(self.latest(session, "Pelosi", "CA").report_year, 2025)
+        self.down = set()
+        self.assertEqual(self.latest(session, "Greene", "GA").report_year, 2026)
+        self.assertEqual(self.calls, [2026, 2025, 2026])

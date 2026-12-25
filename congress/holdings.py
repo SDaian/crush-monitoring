@@ -25,6 +25,7 @@ annual reports (and the President's ~250-page scanned OGE 278) can't be parsed
 
 from __future__ import annotations
 
+import functools
 import re
 from dataclasses import dataclass
 
@@ -310,15 +311,27 @@ def _index_rows(tsv_text: str):
         yield dict(zip(header, (c.strip() for c in ln.split("\t"))))
 
 
+@functools.lru_cache(maxsize=None)
+def _house_index(session, year: int) -> str:
+    """One year's House filing index, downloaded once per session.
+
+    The index lists every member, so nine featured members used to download
+    the same three files nine times. A failed download raises and is not
+    remembered, so the next member asks again.
+    """
+    from . import house
+
+    return house.fetch_index(session, year)
+
+
 def house_latest_annual(session, last_name, state, years) -> AnnualRef | None:
     """Newest House annual FD (FilingType 'O') for a member, across ``years``."""
-    from . import house
     from .normalize import parse_date
 
     best: AnnualRef | None = None
     for year in years:
         try:
-            tsv = house.fetch_index(session, year)
+            tsv = _house_index(session, year)
         except Exception:
             continue
         for r in _index_rows(tsv):
