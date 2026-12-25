@@ -262,6 +262,7 @@ class TestOptionalCommands(unittest.TestCase):
         (self.dir / "scripts").mkdir()
         shutil.copy2(REPO_ROOT / "scripts" / "optional.sh", self.dir / "scripts")
         (self.dir / "bin").mkdir()
+        self.stub("pip", "exit 0")
         for name in ("python3", "node", "npm"):
             self.stub(name, f"echo {name} >> '{self.dir}/failed'; "
                             f"echo 'OSError: {name} is 100% down'; exit 1")
@@ -332,6 +333,19 @@ class TestOptionalCommands(unittest.TestCase):
         self.assertEqual(list(refresh_scripts())[-1], self.REPORT)
         self.assertRegex(text, re.escape(self.REPORT)
                          + r"\n        if: \$\{\{ !cancelled\(\) \}\}\n")
+
+    def test_the_first_step_needs_the_tests_and_the_packages(self):
+        # Three commands at once: a background failure is lost unless the
+        # step waits for each one by its process id.
+        script = refresh_scripts()["Offline tests and dependencies"]
+        for broken, stops in (("python3", True), ("pip", True), ("npm", False),
+                              (None, False)):
+            for name in ("python3", "pip", "npm"):
+                self.stub(name, "sleep 0.2; exit 1" if name == broken else "exit 0")
+            with self.subTest(broken=broken):
+                code, out = self.run_script(script)
+                self.assertEqual(code != 0, stops, out)
+                self.assertEqual("npm ci failed" in out, broken == "npm")
 
     def test_the_fetch_step_stops_the_run(self):
         code, _ = self.run_script(refresh_scripts()["Fetch new filings"])
