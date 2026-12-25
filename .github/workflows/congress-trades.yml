@@ -261,6 +261,16 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
 
+      # What warm-prices.yml fetched after last night's close. With it the two
+      # price steps have almost nothing to wait for. No entry, or an old one:
+      # prices.fetch_raw sees the date and downloads, so this cannot go stale.
+      - uses: actions/cache/restore@v4
+        if: github.event.inputs.report_only != 'true'
+        with:
+          path: /tmp/price-histories
+          key: price-histories-${{ github.run_id }}
+          restore-keys: price-histories-
+
       - name: Refresh technical indicators (non-fatal)
         if: github.event.inputs.report_only != 'true'
         env:

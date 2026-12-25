@@ -18,6 +18,11 @@
 # add to `crontab -e`:
 #
 #   0 9 * * * $HOME/capitol-ledger-dispatch.sh
+#   30 0 * * 2-6 CL_WORKFLOW=warm-prices.yml $HOME/capitol-ledger-dispatch.sh
+#
+# The second line fetches the day's closing prices at night (US sessions close
+# Monday to Friday, and their numbers are final by 00:30 Madrid), so the 9 am
+# run does not wait ~19 minutes for them. Without it the 9 am run still works.
 #
 # The workflow gets scheduled=true, NOT report=true. That distinction is
 # load-bearing: `scheduled` sends the morning report while keeping the

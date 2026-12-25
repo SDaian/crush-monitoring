@@ -766,6 +766,9 @@ def _cmd_analytics(args: argparse.Namespace) -> int:
 
 FEATURED_TICKERS = ["MU", "INTC", "NVDA", "TSM", "AMD", "AVGO", "TSLA", "MSFT",
                     "SPCX", "NU", "MELI"]
+# How many of the most-traded tickers `prices` adds to them. `warm-prices`
+# fetches the same ones, or the morning run would wait for the difference.
+PRICED_TOP = 100
 
 
 def newest_close(*paths: str | Path) -> str | None:
@@ -852,6 +855,7 @@ def _cmd_prices(args: argparse.Namespace) -> int:
     # names (where the volume is), not the whole long tail. The benchmark
     # rides along as one extra call; --limit never cuts it, or every run
     # under a test cap would silently lose the whole comparison feature.
+    # `warm-prices` fetches this same selection the night before.
     tickers = prices.select_tickers(trades, FEATURED_TICKERS, args.top)
     if args.limit:
         tickers = tickers[: args.limit]
@@ -966,6 +970,49 @@ def _cmd_prices(args: argparse.Namespace) -> int:
         )
     # Without the benchmark, every member page loses its performance section.
     return 0 if bench else 1
+
+
+def _cmd_warm_prices(args: argparse.Namespace) -> int:
+    """Fetch, and only fetch, every history the morning run will ask for.
+
+    The wait for the price source (8 calls a minute) is nearly all of the
+    daily run, and the closes it reads are final hours before the run starts.
+    So a night run does the wait: it fills ``PRICE_CACHE_DIR``, writes nothing
+    else, and `ai` and `prices` find the histories there in the morning. A
+    symbol that is missing (a filing of that morning brought a new one) is
+    fetched then, as before.
+    """
+    from . import market, performance, prices
+
+    if market_shut(args.ai_output) and market_shut(args.output):
+        print("both outputs already hold the newest close: nothing to fetch")
+        return 0
+    key = prices.api_key()
+    if not key:
+        print(f"::warning::{prices.ENV_KEY} not set — skipping")
+        return 0
+    if not os.environ.get(prices.ENV_CACHE, "").strip():
+        print(f"::error::{prices.ENV_CACHE} is not set: nowhere to keep them")
+        return 1
+    trades = json.loads(Path(args.trades).read_text(encoding="utf-8"))["trades"]
+    wanted = dict.fromkeys(  # a set that keeps its order
+        [market.BENCH_SYMBOL, performance.BENCH_TICKER]
+        + [spec["ticker"] for spec in _reading_universe(Path(args.index))]
+        + prices.select_tickers(trades, FEATURED_TICKERS, args.top))
+    print(f"fetching {len(wanted)} histories via Twelve Data (8/min), "
+          f"{prices.count_cached(wanted)} already here…", flush=True)
+    session = prices.make_session()
+    for tk in wanted:
+        try:
+            prices.fetch_raw(session, tk, key)
+        except Exception as exc:  # the morning run asks for it again
+            print(f"  {tk}: fetch error: {str(exc).replace(key, '***')}")
+    kept = prices.count_cached(wanted)
+    print(f"kept {kept}/{len(wanted)} histories")
+    if not kept:
+        print("::warning::no history arrived — price source unreachable or key invalid")
+        return 1
+    return 0
 
 
 def _load_prev_emitted(path: Path) -> set[str]:
@@ -1228,7 +1275,7 @@ def build_parser() -> argparse.ArgumentParser:
     prices_p.add_argument("--output", default=str(DEFAULT_RETURNS))
     prices_p.add_argument("--perf-output", default=str(DEFAULT_PERFORMANCE),
                           help="Member-vs-S&P performance series output.")
-    prices_p.add_argument("--top", type=int, default=100,
+    prices_p.add_argument("--top", type=int, default=PRICED_TOP,
                           help="Price featured + this many most-traded tickers.")
     prices_p.add_argument("--limit", type=int, default=None,
                           help="Hard cap on tickers priced this run (testing).")
@@ -1240,6 +1287,17 @@ def build_parser() -> argparse.ArgumentParser:
                                "already the one the output holds (weekends "
                                "and the Monday run before the US close).")
     prices_p.set_defaults(func=_cmd_prices)
+
+    warm_p = sub.add_parser(
+        "warm-prices",
+        help="Fetch the histories `ai` and `prices` will need into "
+             "PRICE_CACHE_DIR; write nothing else.")
+    warm_p.add_argument("--trades", default=str(pipeline.DEFAULT_OUTPUT))
+    warm_p.add_argument("--index", default=str(TICKER_INDEX))
+    warm_p.add_argument("--output", default=str(DEFAULT_RETURNS))
+    warm_p.add_argument("--ai-output", default=str(DEFAULT_AI))
+    warm_p.add_argument("--top", type=int, default=PRICED_TOP)
+    warm_p.set_defaults(func=_cmd_warm_prices)
 
     holdings_p = sub.add_parser(
         "holdings",
