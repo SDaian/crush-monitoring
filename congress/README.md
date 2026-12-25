@@ -198,7 +198,7 @@ public by design.
 
 | File | Kind |
 |---|---|
-| `members.json` | Roster with filer-name aliases. `congress roster` rebuilds it and keeps the aliases. |
+| `members.json` | Roster with filer-name aliases. `congress roster` rebuilds it and keeps the aliases. Add a spelling here when `congress fetch` warns about a filer. |
 | `featured.json` | The featured members. Hand-maintained. |
 | `oge_filings.json` | The President's 278-T documents. Hand-maintained. |
 | `sectors.json` | Committee → industries and ticker → industry. Hand-maintained. |

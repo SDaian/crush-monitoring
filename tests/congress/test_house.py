@@ -227,6 +227,28 @@ if __name__ == "__main__":
     unittest.main()
 
 
+class TestRowThatCrossesAPage(unittest.TestCase):
+    """The new page repeats the table's heading in the middle of the row.
+
+    The heading's last column, "Cap. Gains > $200?", breaks over two lines.
+    The second line stood inside 550 published asset names.
+    """
+
+    TEXT = (
+        "Name: Test Filer\n"
+        "SP Microsoft Corporation - Common S 12/15/2026 12/16/2026 $15,001 -\n"
+        "$200?\n"
+        "Stock (MSFT) [ST] $50,000\n"
+        "F S: New\n"
+    )
+
+    def test_the_heading_does_not_enter_the_asset(self):
+        (t,) = parse_ptr_text(self.TEXT, _ref())
+        self.assertEqual(t.asset, "Microsoft Corporation - Common Stock")
+        self.assertEqual(t.ticker, "MSFT")
+        self.assertEqual((t.amount_lo, t.amount_hi), (15001, 50000))
+
+
 class TestWrappedAmountWithFeeBoilerplate(unittest.TestCase):
     """The bug that produced "$50,001 - $200" on live pages.
 

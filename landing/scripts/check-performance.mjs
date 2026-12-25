@@ -80,7 +80,8 @@ function attributes(source) {
 }
 
 // Counts the elements in the HTML, and the ones painted before any script
-// runs: everything outside a `hidden` subtree and outside the folded rows.
+// runs: everything outside a `hidden` subtree, outside the folded rows, and
+// outside a closed <details> (its <summary> shows, the rest is not laid out).
 // Elements hidden by a CSS breakpoint still count, so this errs high.
 function elements(html) {
   const markup = html
@@ -102,11 +103,14 @@ function elements(html) {
     total++;
     const attrs = attributes(rest);
     const classes = (attrs.get("class") ?? "").split(/\s+/);
-    const hidden = attrs.has("hidden") || classes.includes(FOLD_CLASS);
+    const hidden =
+      attrs.has("hidden") ||
+      classes.includes(FOLD_CLASS) ||
+      (open.at(-1)?.closed && tag !== "summary");
     if (!hiddenDepth && !hidden) painted++;
     if (VOID.has(tag) || rest.trimEnd().endsWith("/")) continue;
     if (hidden) hiddenDepth++;
-    open.push({ tag, hidden });
+    open.push({ tag, hidden, closed: tag === "details" && !attrs.has("open") });
   }
   return { total, painted };
 }

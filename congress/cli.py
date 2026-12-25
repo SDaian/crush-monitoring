@@ -260,6 +260,9 @@ def _cmd_fetch(args: argparse.Namespace) -> int:
         for name in sorted(set(refused)):
             print(f"::warning::no ticker resolved for 278-T asset "
                   f"{name!r} — add it to congress/tickermatch.py")
+        for name, seat in unmatched_filers(Path(args.output)):
+            print(f"::warning::no roster entry for {name!r} ({seat}) — add the "
+                  "spelling to that member's aliases in congress/members.json")
     # One failed source is an outage to report, not a reason to stop the
     # run. EVERY source failing means nothing could be fetched at all, which
     # is worth a red run.
@@ -521,6 +524,18 @@ def _cmd_holdings(args: argparse.Namespace) -> int:
 
 
 DEFAULT_LANDING_DATA = pipeline.REPO_ROOT / "landing" / "src" / "data"
+
+
+def unmatched_filers(output: Path) -> list[tuple[str, str]]:
+    """Published filers the roster does not know: ``(name, seat)``.
+
+    Their pages show no party, under the name as filed. The match is by exact
+    spelling and never a guess, because a wrong one would put trades on
+    another person's page. So a new spelling needs a person to add it.
+    """
+    trades = pipeline.load_output(output).get("trades", [])
+    return sorted({(t["member"], t.get("district") or t.get("state") or t["chamber"])
+                   for t in trades if not t.get("party")})
 
 
 def _cmd_landing(args: argparse.Namespace) -> int:

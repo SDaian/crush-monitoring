@@ -383,7 +383,13 @@ shared Astro components in `src/components/`.
 - **Data primitives** — feed / disclosure row, the stat strip, definition card,
   review card, FAQ clause, leaderboard row. All share: mono for data,
   `buy`/`sell`/`late` semantic colors, `min-width:0` cells that wrap rather than
-  overflow, and real data behind every value.
+  overflow, and real data behind every value. A date outside the page's own
+  year always names its year.
+- **Folded list** — a record list past 30 rows shows 25 and one mono,
+  uppercase button on an ink hairline ("Show 3,039 more" / "Show fewer").
+  Every row ships in the HTML. With no filter on the list it is a native
+  `<details>` (`/report`); with one, the filter's script drives it (member
+  pages). Used where more content waits below the list.
 - **Side badge** — BUY / SELL in a record table (ticker, member and `/late`
   tables) is a solid block: paper text on `buy` or `sell` (5.07:1 and
   6.31:1), mono 12px uppercase, zero radius (`.side-badge` in

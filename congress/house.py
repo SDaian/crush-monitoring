@@ -26,6 +26,7 @@ from .normalize import (
     parse_date,
     parse_option_detail,
     parse_tx_type,
+    strip_form_text,
 )
 
 INDEX_URL = (
@@ -290,6 +291,7 @@ def parse_ptr_text(text: str, ref: HouseFilingRef) -> list[Trade]:
         # "F S" trails the asset name; strip it.
         asset_clean = re.sub(r"\bF\s+S\s*$", "", asset_clean)
         asset_clean = re.sub(r"\s+", " ", asset_clean).strip(" -")
+        asset_clean = strip_form_text(asset_clean)
         trades.append(
             Trade(
                 id=f"house:{ref.doc_id}:{len(trades)}",

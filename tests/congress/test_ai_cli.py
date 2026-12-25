@@ -487,6 +487,68 @@ class TestRetickExecutive(unittest.TestCase):
                 cli.retick_executive(Path(tmp) / "gone.json"), (0, []))
 
 
+class TestUnmatchedFilers(unittest.TestCase):
+    """A filer without a roster entry shows no party, so the run names them."""
+
+    def test_each_filer_is_named_once_with_the_seat(self):
+        rows = [
+            {"member": "Lucia Kay Ms McBath", "party": None,
+             "chamber": "house", "state": "GA", "district": "GA-7"},
+            {"member": "Lucia Kay Ms McBath", "party": None,
+             "chamber": "house", "state": "GA", "district": "GA-7"},
+            {"member": "Rafael E Cruz", "party": None,
+             "chamber": "senate", "state": None, "district": None},
+            {"member": "Nancy Pelosi", "party": "D",
+             "chamber": "house", "state": "CA", "district": "CA-11"},
+        ]
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp) / "trades.json"
+            path.write_text(json.dumps({"trades": rows}), encoding="utf-8")
+            self.assertEqual(cli.unmatched_filers(path), [
+                ("Lucia Kay Ms McBath", "GA-7"), ("Rafael E Cruz", "senate")])
+
+    def test_missing_file_is_quiet(self):
+        with TemporaryDirectory() as tmp:
+            self.assertEqual(cli.unmatched_filers(Path(tmp) / "gone.json"), [])
+
+
+class TestRosterRefresh(unittest.TestCase):
+    """The daily refresh rebuilds members.json from the sitting members.
+
+    A spelling added by hand must survive it, and so must a member who left,
+    or their trades would lose the party again the next morning.
+    """
+
+    def test_hand_added_spellings_and_former_members_survive(self):
+        before = {"_comment": "c", "members": [
+            {"name": "Lucy McBath", "chamber": "house", "party": "D",
+             "state": "GA", "aliases": ["Lucia Kay Ms McBath"]},
+            {"name": "Mark Green", "chamber": "house", "party": "R",
+             "state": "TN", "aliases": ["Mark Dr Green"], "sitting": False},
+        ]}
+        download = [{
+            "name": {"first": "Lucy", "last": "McBath",
+                     "official_full": "Lucy McBath"},
+            "id": {"bioguide": "M001208"},
+            "terms": [{"type": "rep", "state": "GA", "district": 6,
+                       "party": "Democrat"}],
+        }]
+        response = types.SimpleNamespace(json=lambda: download)
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp) / "members.json"
+            path.write_text(json.dumps(before), encoding="utf-8")
+            with mock.patch.object(cli, "MEMBERS_PATH", path), \
+                 mock.patch("congress.http.make_session"), \
+                 mock.patch("congress.http.polite_get", return_value=response), \
+                 contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(cli._cmd_roster(None), 0)
+            after = {m["name"]: m
+                     for m in json.loads(path.read_text())["members"]}
+        self.assertIn("Lucia Kay Ms McBath", after["Lucy McBath"]["aliases"])
+        self.assertEqual(after["Mark Green"]["aliases"], ["Mark Dr Green"])
+        self.assertIs(after["Mark Green"]["sitting"], False)
+
+
 class TestExecutiveZeroRows(unittest.TestCase):
     """A 278-T with text but no parseable rows must raise, not succeed.
 
