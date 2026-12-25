@@ -26,6 +26,7 @@ from .normalize import (
     enrich_dict,
     load_featured,
     prune_cutoff,
+    strip_form_text,
     trade_sort_key,
 )
 
@@ -477,8 +478,11 @@ def run(
     # trades ingested before the member existed in members.json. Skipped
     # filings get the same name normalization ("Rohit Khanna" → "Ro Khanna")
     # so the page can attribute them to featured members.
+    # The asset names get the parser's own cleaning too: a filing is read
+    # once, so a parser fix would never reach the rows already published.
     for t in trades.values():
         enrich_dict(t, roster)
+        t["asset"] = strip_form_text(t["asset"])
     for s in skipped.values():
         entry = roster.find(s["member"], chamber=s["chamber"])
         if entry:

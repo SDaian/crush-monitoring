@@ -207,18 +207,31 @@ class Roster:
         self.members = members
         self._exact: dict[str, dict] = {}
         self._loose: dict[str, dict] = {}
-        for m in members:
-            for name in [m["name"], *m.get("aliases", [])]:
-                key = canonical_name(name)
-                self._exact.setdefault(key, m)
-                self._loose.setdefault(_first_last_key(key), m)
+        # Every member's own name first, so another member's alias can never
+        # take it. For one day the downloaded roster gave Mark Tedford the
+        # name of Kevin Hern, whose seat he took, and the refresh kept
+        # "Mark Tedford" as a spelling of Hern.
+        names = [(m["name"], m) for m in members]
+        names += [(alias, m) for m in members for alias in m.get("aliases", [])]
+        for name, m in names:
+            key = canonical_name(name)
+            self._exact.setdefault(key, m)
+            self._loose.setdefault(_first_last_key(key), m)
 
     @classmethod
     def load(cls, path: Path = MEMBERS_PATH) -> "Roster":
         data = json.loads(path.read_text(encoding="utf-8"))
         return cls([m for m in data["members"] if not isinstance(m, str)])
 
-    def find(self, raw_name: str, chamber: str | None = None) -> dict | None:
+    def find(self, raw_name: str, chamber: str | None = None,
+             state: str | None = None) -> dict | None:
+        """The roster entry for a filer's name, or None.
+
+        ``chamber`` keeps two people with one name apart. A member who moved
+        from the House to the Senate still files House reports for a while, so
+        an entry of the other chamber counts when the full name AND the state
+        agree. Without a state, a different chamber is a miss.
+        """
         key = canonical_name(raw_name)
         hit = self._exact.get(key) or self._loose.get(_first_last_key(key))
         if hit is None:
@@ -232,7 +245,9 @@ class Roster:
                     _first_last_key(retry)
                 )
         if hit and chamber and hit.get("chamber") not in (None, chamber):
-            return None
+            moved = (state and hit.get("state") == state
+                     and self._exact.get(key) is hit)
+            return hit if moved else None
         return hit
 
 
@@ -307,7 +322,7 @@ def enrich(trade: Trade, roster: Roster) -> Trade:
     Scraped fields already on the trade (e.g. House state/district from the
     Clerk index) are kept when the roster has no entry.
     """
-    entry = roster.find(trade.member, chamber=trade.chamber)
+    entry = roster.find(trade.member, chamber=trade.chamber, state=trade.state)
     if entry:
         trade.member = entry["name"]
         trade.party = entry.get("party") or trade.party
@@ -322,13 +337,25 @@ def enrich_dict(t: dict, roster: Roster) -> dict:
     Applied to every stored trade on every pipeline run, so trades ingested
     before a roster refresh pick up party/state retroactively.
     """
-    entry = roster.find(t["member"], chamber=t["chamber"])
+    entry = roster.find(t["member"], chamber=t["chamber"], state=t.get("state"))
     if entry:
         t["member"] = entry["name"]
         t["party"] = entry.get("party") or t["party"]
         t["state"] = entry.get("state") or t["state"]
         t["district"] = entry.get("district") or t["district"]
     return t
+
+
+def strip_form_text(asset: str) -> str:
+    """An asset name without the piece of the House form that sticks to it.
+
+    The form's last column heading, "Cap. Gains > $200?", breaks over two
+    lines. When a row crosses a page, the second line lands inside its asset
+    name: "Microsoft Corporation - Common $200? Stock".
+    """
+    if "$200?" not in asset:
+        return asset
+    return " ".join(asset.replace("$200?", " ").split()).strip(" -")
 
 
 def trade_sort_key(t: dict) -> tuple:

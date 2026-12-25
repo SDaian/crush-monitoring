@@ -150,6 +150,41 @@ class TestTheFoldCanAlwaysOpen(unittest.TestCase):
         self.assertIn(f".{name.group(1)} {{\n    display: none;", self.src)
 
 
+class TestTheReportListSaysWhatHappened(unittest.TestCase):
+    """The disclosures on /report: whose, which stock, which day.
+
+    One filing of 3,013 trades from 2019 to 2026 showed three faults at once.
+    The dates had no year, so a 2019 trade read as this year's. Phones hid
+    the stock symbol. And the list pushed the signals and the rating changes
+    far below it.
+    """
+
+    @classmethod
+    def setUpClass(cls):
+        parts = SRC / "components"
+        cls.row = (parts / "DisclosureRow.astro").read_text(encoding="utf-8")
+        cls.body = (parts / "ReportBody.astro").read_text(encoding="utf-8")
+
+    def test_a_date_from_another_year_names_the_year(self):
+        self.assertIn(
+            "year: iso.slice(0, 4) === reportDate.slice(0, 4) "
+            '? undefined : "numeric"', self.row)
+        # Every date in the row goes through that one helper.
+        self.assertEqual(self.row.count("toLocaleDateString"), 1)
+        for field in ("filingDate", "txDate", "amended"):
+            self.assertIn(f"day(d.{field})", self.row)
+
+    def test_no_screen_hides_a_part_of_the_row(self):
+        style = re.search(r"<style>(.*?)</style>", self.row, re.S).group(1)
+        self.assertNotRegex(style, r"display:\s*none")
+
+    def test_the_folded_rows_open_without_a_script(self):
+        self.assertIn('<details class="dmore">', self.body)
+        self.assertNotIn("<script", self.body)
+        # Both halves of the list draw the same row.
+        self.assertEqual(self.body.count("<DisclosureRow "), 2)
+
+
 class TestNothingAboveTheGridAppearsLate(unittest.TestCase):
     """/tickers decides its controls and a linked industry before first paint.
 

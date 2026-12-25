@@ -97,6 +97,23 @@ class PipelineTest(unittest.TestCase):
         self.assertEqual(calls, ["f1"])  # not refetched
         self.assertFalse(result.changed)
 
+    def test_published_rows_get_the_asset_cleaning(self):
+        # A filing is read once, so a row published before the parser learned
+        # to drop the form's heading is cleaned here, with no new download.
+        refs = [StubRef("f1")]
+        self._run(refs, lambda r: [_trade(r.fid)])
+        doc = json.loads(self.output.read_text())
+        doc["trades"][0]["asset"] = "NVIDIA $200? Corporation"
+        self.output.write_text(json.dumps(doc))
+
+        def fetch(r):
+            raise AssertionError("the filing must not be fetched again")
+
+        result = self._run(refs, fetch)
+        self.assertTrue(result.changed)
+        doc = json.loads(self.output.read_text())
+        self.assertEqual(doc["trades"][0]["asset"], "NVIDIA Corporation")
+
     def test_zero_row_filing_is_recorded_and_not_refetched(self):
         # A filing that fetches fine but adds nothing to the output (its
         # rows duplicate published ones, or it yields none) must still be

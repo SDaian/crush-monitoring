@@ -3,6 +3,7 @@
 // disclosures), shared by /report (today, indexable) and /report/<date> (the
 // noindex'd archive permalinks) so the two renderings can never drift.
 // Markup is all build-time, so Astro's scoped styles work here.
+import DisclosureRow from "./DisclosureRow.astro";
 import MarketStrip from "./MarketStrip.astro";
 
 const { r } = Astro.props as { r: any };
@@ -17,14 +18,15 @@ const READ_CLASS: Record<string, string> = {
   Hold: "text-ink-soft",
 };
 
-const fmtDate = (iso: string | null) =>
-  iso
-    ? new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", {
-        month: "short",
-        day: "numeric",
-        timeZone: "UTC",
-      })
-    : "—";
+// One filing can hold thousands of trades (3,013 on 25 Dec 2026), and the
+// signals and rating changes come after this list. So a long list shows its
+// first rows and folds the rest into a <details>: every row ships in the HTML,
+// it opens without JavaScript, and a browser lays out the folded rows only
+// when a reader opens them. The same numbers as the member pages.
+const FOLD_AT = 25;
+const rows = r.disclosures ?? [];
+const shown = rows.length > 30 ? rows.slice(0, FOLD_AT) : rows;
+const folded = rows.slice(shown.length);
 ---
 
 {/* Disclosures — they lead: they are the product; the
@@ -40,7 +42,7 @@ const fmtDate = (iso: string | null) =>
           <p class="fineprint mt-4 max-w-[80ch]">
             The email highlights the {r.emailShown} most recent stock &amp;
             option filings; the whole picture — all{" "}
-            <b class="text-ink">{r.disclosures.length}</b>, bonds included —
+            <b class="text-ink">{r.disclosures.length.toLocaleString("en-US")}</b>, bonds included —
             is below.
           </p>
         )
@@ -48,35 +50,18 @@ const fmtDate = (iso: string | null) =>
       {
         r.disclosures?.length ? (
           <div class="mt-7">
-            {r.disclosures.map((d: any) => (
-              <div class="drow">
-                <div class="dwho">
-                  {d.member}
-                  <small>
-                    {d.party ? `${d.party} · ` : ""}filed {fmtDate(d.filingDate)}
-                    {d.txDate ? ` · traded ${fmtDate(d.txDate)}` : ""}
-                    {d.amended ? ` · amended ${fmtDate(d.amended)}` : ""}
-                  </small>
-                </div>
-                <div class="dtick">
-                  {d.ticker ? <b>{d.ticker}</b> : <span class="text-ink-soft">—</span>}
-                  <small>{d.asset}</small>
-                </div>
-                <div
-                  class={`dside ${d.type === "buy" ? "text-buy" : d.type === "sell" ? "text-sell" : "text-ink-soft"}`}
-                >
-                  {d.type}
-                </div>
-                <div class="damt">
-                  {d.amount}
-                  {d.sourceUrl && (
-                    <a href={d.sourceUrl} rel="nofollow" class="dsrc">
-                      filing ↗
-                    </a>
-                  )}
-                </div>
-              </div>
-            ))}
+            {shown.map((d: any) => <DisclosureRow d={d} reportDate={r.date} />)}
+            {folded.length > 0 && (
+              <details class="dmore">
+                <summary>
+                  <span class="dopen">
+                    Show {folded.length.toLocaleString("en-US")} more
+                  </span>
+                  <span class="dclose">Show fewer</span>
+                </summary>
+                {folded.map((d: any) => <DisclosureRow d={d} reportDate={r.date} />)}
+              </details>
+            )}
           </div>
         ) : (
           <p class="fineprint mt-6">
@@ -262,50 +247,32 @@ const fmtDate = (iso: string | null) =>
     font-size: 0.83rem;
   }
 
-  /* Disclosure rows. */
-  .drow {
-    display: grid;
-    grid-template-columns: 1.5fr 1.3fr 0.5fr 1fr;
-    gap: 0.75rem;
-    align-items: baseline;
-    padding: 0.85rem 0.25rem;
-    border-bottom: 1px solid var(--color-rule);
+  /* The fold under a long list of disclosures, styled as the member pages'
+     "Show all" button. */
+  .dmore > summary {
+    display: inline-block;
+    margin-top: 1.25rem;
+    border: 1px solid var(--color-ink);
+    background: var(--color-paper);
+    padding: 0.65rem 1.1rem;
     font-family: var(--font-mono);
-    font-size: 0.82rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-ink);
+    cursor: pointer;
   }
-  .drow > * { min-width: 0; }
-  .dwho {
-    font-family: var(--font-sans);
-    font-weight: 700;
-    font-size: 0.95rem;
+  .dmore > summary::-webkit-details-marker { display: none; }
+  .dmore > summary:hover,
+  .dmore > summary:focus-visible {
+    background: var(--color-ink);
+    color: var(--color-paper);
   }
-  .dwho small,
-  .dtick small {
-    display: block;
-    font-family: var(--font-mono);
-    font-weight: 400;
-    font-size: 0.7rem;
-    color: var(--color-ink-soft);
-    margin-top: 0.15rem;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
-  .dside { text-transform: uppercase; font-weight: 600; }
-  .damt {
-    text-align: right;
-    font-variant-numeric: tabular-nums;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 0.2rem;
-  }
-  .dsrc { font-size: 0.7rem; color: var(--color-ink-soft); text-decoration: none; white-space: nowrap; }
-  .dsrc:hover { color: var(--color-stamp); }
+  .dmore[open] > summary { margin-bottom: 0.4rem; }
+  .dmore[open] .dopen,
+  .dmore:not([open]) .dclose { display: none; }
 
   @media (max-width: 47.5rem) {
-    .drow { grid-template-columns: 1.4fr 0.5fr 1fr; }
-    .drow .dtick { display: none; }
     .lrow { grid-template-columns: 4.5rem 1fr; }
     .lrow > :last-child { display: none; }
   }

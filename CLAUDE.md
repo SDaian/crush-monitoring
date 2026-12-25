@@ -867,7 +867,22 @@ sites, published on the Vercel site (`landing/`). Full details in
   invariant (`pipeline.invalid_trades`), drops those *whole filings* from the
   state and the output, and lets the normal fetch re-download them. Drop the
   whole filing, never the single row: re-parsing is per document, so leaving a
-  sibling row behind duplicates it.
+  sibling row behind duplicates it. The exception is a fix that needs only the
+  published text: `pipeline.run` applies `normalize.strip_form_text` to every
+  stored asset name, so the "$200?" that a page break left in 550 names went
+  away on the next run, with no download.
+- **A filer the roster does not know shows no party**, under the name as filed
+  ("Lucia Kay Ms McBath"). Twenty filers did by December 2026, because
+  nothing said so. `congress fetch` now prints a `::warning::` for
+  each one, and a person adds the spelling to that member's `aliases` in
+  `members.json` (the daily refresh keeps it). Three rules hold the match
+  exact, because a wrong one prints a person's trades under another name:
+  a member's own `name` beats any other member's alias; a House report by a
+  member who is now a senator matches on the **full name and the state**,
+  never on the shortened name; and an alias is added only when the seat and
+  the filing agree. The first rule has a history: for one day the downloaded
+  roster gave Mark Tedford the name of Kevin Hern, whose seat he took, and
+  the refresh kept "Mark Tedford" as a spelling of Hern.
 - **Dependency policy:** `predictor/` stays pure-stdlib. `congress/` may use
   `requests` + `pdfplumber` (`congress/requirements.txt`, installed only by
   the Action) but **parsers must stay stdlib-importable** so
@@ -1279,6 +1294,16 @@ Conventions:
   1.0 s to 0.26 s, and the load event on the longest page from 1.7 s to
   1.0 s. `tests/congress/test_landing_source.py` holds the rules, and
   `check-performance.mjs` shares the class name (`FOLD_CLASS`).
+- **The report's list folds too, with a `<details>` and no script.** Past the
+  same numbers (`FOLD_AT` in `ReportBody.astro`), the rest of `/report`'s
+  disclosures sit in a closed `<details>`: one filing held 3,013 trades, and
+  the signals and rating changes come after the list. It needs no class on
+  `<html>` because the page has no filter to keep in step, and
+  `check-performance.mjs` counts a closed `<details>` as not painted. Each row
+  is `DisclosureRow.astro`, with two rules a test holds: **a date from another
+  year than the report's names its year** (that filing's 2019 trades read as
+  this year's), and **no screen size hides a part of the row** (phones hid the
+  stock symbol, so a reader saw a sale and not of what).
 - **Nothing above a page's content may appear after the first paint.** A
   script at the end of the body can run after the browser has painted, so
   whatever it reveals or hides above the content moves the content. Four

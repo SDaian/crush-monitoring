@@ -1,0 +1,118 @@
+---
+// One disclosure in the morning report's list (ReportBody.astro).
+interface Props {
+  d: any;
+  /** The report's own date (ISO). */
+  reportDate: string;
+}
+const { d, reportDate } = Astro.props;
+
+// The year shows when it is not the report's own. A late filing can hold
+// trades from years ago, and "traded Apr 2" would read as this year's.
+const day = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    year: iso.slice(0, 4) === reportDate.slice(0, 4) ? undefined : "numeric",
+    timeZone: "UTC",
+  });
+const side =
+  d.type === "buy" ? "text-buy" : d.type === "sell" ? "text-sell" : "text-ink-soft";
+---
+
+<div class="drow">
+  <div class="dwho">
+    {d.member}
+    <small>
+      {d.party ? `${d.party} · ` : ""}filed {d.filingDate ? day(d.filingDate) : "—"}
+      {d.txDate ? ` · traded ${day(d.txDate)}` : ""}
+      {d.amended ? ` · amended ${day(d.amended)}` : ""}
+    </small>
+  </div>
+  <div class="dtick">
+    {d.ticker ? <b>{d.ticker}</b> : <span class="text-ink-soft">—</span>}
+    <small>{d.asset}</small>
+  </div>
+  <div class={`dside ${side}`}>{d.type}</div>
+  <div class="damt">
+    {d.amount}
+    {
+      d.sourceUrl && (
+        <a href={d.sourceUrl} rel="nofollow" class="dsrc">
+          filing ↗
+        </a>
+      )
+    }
+  </div>
+</div>
+
+<style>
+  .drow {
+    display: grid;
+    grid-template-columns: 1.5fr 1.3fr 0.5fr 1fr;
+    gap: 0.75rem;
+    align-items: baseline;
+    padding: 0.85rem 0.25rem;
+    border-bottom: 1px solid var(--color-rule);
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    /* Opening the fold can lay out thousands of rows. The browser skips the
+       ones off screen and holds a row's height for them. */
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 4.4rem;
+  }
+  .drow > * { min-width: 0; }
+  .dwho {
+    font-family: var(--font-sans);
+    font-weight: 700;
+    font-size: 0.95rem;
+  }
+  .dwho small,
+  .dtick small {
+    display: block;
+    font-family: var(--font-mono);
+    font-weight: 400;
+    font-size: 0.7rem;
+    color: var(--color-ink-soft);
+    margin-top: 0.15rem;
+  }
+  /* The asset's name may be cut, because the symbol stands above it. The
+     dates wrap: a trade date without its year says something false. */
+  .dtick small {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .dside { text-transform: uppercase; font-weight: 600; }
+  .damt {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.2rem;
+  }
+  .dsrc { font-size: 0.7rem; color: var(--color-ink-soft); text-decoration: none; white-space: nowrap; }
+  .dsrc:hover { color: var(--color-stamp); }
+
+  /* On a phone the row reflows (DESIGN.md, "Wide data tables"): the side sits
+     under the symbol, and the asset gets the full width below. The symbol
+     column used to be dropped here, and a trade without its stock is noise. */
+  @media (max-width: 47.5rem) {
+    .drow {
+      grid-template-columns: 1.5fr 0.8fr 1fr;
+      grid-template-areas:
+        "who tick amt"
+        "who side amt"
+        "asset asset asset";
+      gap: 0.15rem 0.6rem;
+      contain-intrinsic-block-size: auto 8.2rem;
+    }
+    .dwho { grid-area: who; }
+    .dtick { display: contents; }
+    .dtick > :first-child { grid-area: tick; }
+    .dtick small { grid-area: asset; min-width: 0; margin-top: 0.3rem; }
+    .dside { grid-area: side; }
+    .damt { grid-area: amt; }
+  }
+</style>

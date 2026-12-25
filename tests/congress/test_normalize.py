@@ -15,6 +15,7 @@ from congress.normalize import (
     parse_option_detail,
     parse_tx_type,
     prune_cutoff,
+    strip_form_text,
     trade_sort_key,
 )
 
@@ -141,6 +142,43 @@ class TestRoster(unittest.TestCase):
     def test_chamber_mismatch_is_a_miss(self):
         self.assertIsNone(self.roster.find("Nancy Pelosi", chamber="senate"))
 
+    # A member who moves from the House to the Senate still files House
+    # reports for a while (Kevin Hern, OK-1, did in December 2026).
+    MOVED = Roster([{"name": "John Smith", "chamber": "senate",
+                     "party": "R", "state": "OK"}])
+
+    def test_a_member_who_changed_chamber_is_found_by_name_and_state(self):
+        entry = self.MOVED.find("John Smith", chamber="house", state="OK")
+        self.assertIsNotNone(entry)
+        self.assertEqual(entry["party"], "R")
+
+    def test_another_chamber_needs_the_state(self):
+        self.assertIsNone(self.MOVED.find("John Smith", chamber="house"))
+        self.assertIsNone(
+            self.MOVED.find("John Smith", chamber="house", state="TX"))
+
+    def test_another_chamber_needs_the_full_name(self):
+        # The loose match drops middle names. That is too weak to say that a
+        # House filer and a senator are one person.
+        self.assertIsNotNone(
+            self.MOVED.find("John Quincy Smith", chamber="senate"))
+        self.assertIsNone(
+            self.MOVED.find("John Quincy Smith", chamber="house", state="OK"))
+
+    def test_a_members_own_name_beats_another_members_alias(self):
+        # Mark Tedford took Kevin Hern's seat, and the roster listed his name
+        # as a spelling of Hern's for three weeks. Same state, same full name:
+        # his House trades would have stood on the site as Hern's.
+        roster = Roster([
+            {"name": "Kevin Hern", "chamber": "senate", "party": "R",
+             "state": "OK", "aliases": ["Mark Tedford", "Tedford, Mark"]},
+            {"name": "Mark Tedford", "chamber": "house", "party": "R",
+             "state": "OK", "aliases": ["Tedford, Mark"]},
+        ])
+        for raw in ("Mark Tedford", "Tedford, Mark"):
+            entry = roster.find(raw, chamber="house", state="OK")
+            self.assertEqual(entry["name"], "Mark Tedford")
+
     def test_unknown_member_is_none(self):
         self.assertIsNone(self.roster.find("Jane Q. Nobody"))
 
@@ -181,6 +219,23 @@ class TestEnrich(unittest.TestCase):
         self.assertEqual(t.member, "Jane Q. Nobody")
         self.assertIsNone(t.party)
         self.assertEqual(t.state, "WY")
+
+
+class TestStripFormText(unittest.TestCase):
+    def test_the_column_heading_leaves_the_name(self):
+        for raw, clean in (
+            ("Microsoft Corporation - Common $200? Stock",
+             "Microsoft Corporation - Common Stock"),
+            ("$200? Apple Inc.", "Apple Inc."),
+            ("Chubb Limited $200?", "Chubb Limited"),
+        ):
+            with self.subTest(raw):
+                self.assertEqual(strip_form_text(raw), clean)
+
+    def test_any_other_name_is_untouched(self):
+        # Two spaces, a trailing dash and a real "$200" all stay as filed.
+        for raw in ("ALPHA  BETA FUND -", "Note, $200 par", ""):
+            self.assertEqual(strip_form_text(raw), raw)
 
 
 class TestOrderingAndPruning(unittest.TestCase):
