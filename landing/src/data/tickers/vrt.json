@@ -12,24 +12,24 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 181.71,
-    "chg1d": -6.85,
-    "chg1w": 8.02,
-    "chg1m": 9.31,
-    "rsi14": 46.8,
-    "sma50": 196.97,
-    "sma200": 265.51,
-    "ema8": 184.64,
-    "ema21": 186.07,
-    "emaGap": -0.77,
-    "vsSma50": -7.7,
-    "vsSma200": -31.6,
-    "relVol": 1.04,
+    "asOf": "2026-12-24",
+    "price": 185.55,
+    "chg1d": -0.76,
+    "chg1w": -2.51,
+    "chg1m": 6.75,
+    "rsi14": 48.7,
+    "sma50": 195.22,
+    "sma200": 264.68,
+    "ema8": 185.25,
+    "ema21": 186.1,
+    "emaGap": -0.46,
+    "vsSma50": -5.0,
+    "vsSma200": -29.9,
+    "relVol": 0.26,
     "vol1y": 73.9,
     "high52w": 376.23,
     "low52w": 160.78,
-    "rangePos": 10.0,
+    "rangePos": 11.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,17 +236,17 @@
         "c": 191.81
       },
       {
-        "d": "2026-12-22",
-        "c": 181.71
+        "d": "2026-12-24",
+        "c": 185.55
       }
     ],
     "signals": [],
     "score": {
-      "label": "Sell",
-      "buys": 2,
-      "sells": 4,
+      "label": "Strong Sell",
+      "buys": 1,
+      "sells": 5,
       "holds": 1,
-      "ratio": -0.286
+      "ratio": -0.571
     },
     "votes": {
       "ema_cross": {
@@ -274,26 +274,26 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 15,
-    "members": 7,
-    "congress": 7,
+    "trades": 20,
+    "members": 8,
+    "congress": 8,
     "executive": 0,
-    "whoLabel": "7 members of Congress",
+    "whoLabel": "8 members of Congress",
     "buys": 9,
-    "sells": 6,
+    "sells": 11,
     "other": 0,
     "firstTx": "2024-10-29",
     "lastTx": "2026-12-11",
-    "lastFiling": "2026-12-18",
+    "lastFiling": "2026-12-22",
     "estBuyLabel": "$72K",
-    "estSellLabel": "$48K",
-    "pctLate": 27
+    "estSellLabel": "$88K",
+    "pctLate": 45
   },
   "topMembers": [
     {
@@ -315,6 +315,17 @@
       "trades": 5,
       "buys": 2,
       "sells": 3,
+      "estLabel": "$40K",
+      "hasPage": false
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 5,
+      "buys": 0,
+      "sells": 5,
       "estLabel": "$40K",
       "hasPage": false
     },
@@ -400,6 +411,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-04-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 207,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Alan Armstrong",
       "memberSlug": "alan-armstrong",
       "hasPage": true,
@@ -458,6 +481,18 @@
       "filedDate": "2025-11-21",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-10-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 373,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Lisa C. McClain",
@@ -520,6 +555,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-05-21",
+      "filedDate": "2026-12-22",
+      "daysLate": 535,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Lisa C. McClain",
       "memberSlug": "lisa-c-mcclain",
       "hasPage": false,
@@ -544,6 +591,30 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027901.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-01-24",
+      "filedDate": "2026-12-22",
+      "daysLate": 652,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2024-12-09",
+      "filedDate": "2026-12-22",
+      "daysLate": 698,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Val T. Hoyle",
       "memberSlug": "val-t-hoyle",
       "hasPage": false,
@@ -556,19 +627,19 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032070.pdf"
     }
   ],
-  "tradesShown": 15,
+  "tradesShown": 20,
   "faq": [
     {
       "q": "Who in Congress has traded VRT stock?",
-      "a": "7 members of Congress have disclosed 15 VRT trades since October 2024. The most active is Gilbert Ray Cisneros, Jr., with 5 trades, followed by Lisa C. McClain and Alan Armstrong. Each trade on this page links to the official filing it came from."
+      "a": "8 members of Congress have disclosed 20 VRT trades since October 2024. The most active is Gilbert Ray Cisneros, Jr., with 5 trades, followed by Lisa C. McClain and Lucia Kay Ms McBath. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling VRT?",
-      "a": "Of the 15 disclosed VRT trades, 9 were buys and 6 were sells. By the midpoint of each filed amount bracket, the buying comes to about $72K and the selling to about $48K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 20 disclosed VRT trades, 9 were buys and 11 were sells. By the midpoint of each filed amount bracket, the buying comes to about $72K and the selling to about $88K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are VRT trades disclosed?",
-      "a": "27% of the disclosed VRT trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 18, 2026."
+      "a": "45% of the disclosed VRT trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

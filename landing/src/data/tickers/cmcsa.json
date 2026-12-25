@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 26.93,
-    "chg1d": 2.67,
-    "chg1w": 4.42,
-    "chg1m": 8.15,
-    "rsi14": 61.1,
-    "sma50": 24.46,
-    "sma200": 25.15,
-    "ema8": 26.26,
-    "ema21": 25.8,
-    "emaGap": 1.76,
-    "vsSma50": 10.1,
-    "vsSma200": 7.1,
-    "relVol": 0.75,
+    "asOf": "2026-12-24",
+    "price": 27.36,
+    "chg1d": 0.96,
+    "chg1w": 7.13,
+    "chg1m": 7.8,
+    "rsi14": 63.8,
+    "sma50": 24.71,
+    "sma200": 25.12,
+    "ema8": 26.65,
+    "ema21": 26.05,
+    "emaGap": 2.29,
+    "vsSma50": 10.7,
+    "vsSma200": 8.9,
+    "relVol": 0.31,
     "vol1y": 34.1,
     "high52w": 32.48,
     "low52w": 20.66,
-    "rangePos": 53.0,
+    "rangePos": 57.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 26.62
       },
       {
-        "d": "2026-12-22",
-        "c": 26.93
+        "d": "2026-12-24",
+        "c": 27.36
       }
     ],
     "signals": [],
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 37,
-    "members": 17,
-    "congress": 16,
+    "trades": 55,
+    "members": 18,
+    "congress": 17,
     "executive": 1,
-    "whoLabel": "16 members of Congress and 1 executive-branch filer",
-    "buys": 11,
-    "sells": 26,
+    "whoLabel": "17 members of Congress and 1 executive-branch filer",
+    "buys": 19,
+    "sells": 36,
     "other": 0,
-    "firstTx": "2024-08-07",
+    "firstTx": "2019-08-23",
     "lastTx": "2026-11-20",
-    "lastFiling": "2026-12-15",
-    "estBuyLabel": "$137K",
-    "estSellLabel": "$398K",
-    "pctLate": 16
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$201K",
+    "estSellLabel": "$478K",
+    "pctLate": 44
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 18,
+      "buys": 8,
+      "sells": 10,
+      "estLabel": "$144K",
+      "hasPage": false
+    },
     {
       "name": "Gilbert Ray Cisneros, Jr.",
       "slug": "gilbert-ray-cisneros-jr",
@@ -394,17 +405,6 @@
       "sells": 0,
       "estLabel": "$8K",
       "hasPage": true
-    },
-    {
-      "name": "Angus S. King, Jr.",
-      "slug": "angus-s-king-jr",
-      "party": "I",
-      "chamber": "Senate",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$8K",
-      "hasPage": false
     }
   ],
   "trades": [
@@ -541,6 +541,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034262.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-02-12",
+      "filedDate": "2026-12-22",
+      "daysLate": 268,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Gilbert Ray Cisneros, Jr.",
       "memberSlug": "gilbert-ray-cisneros-jr",
       "hasPage": true,
@@ -577,6 +589,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033789.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-11-19",
+      "filedDate": "2026-12-22",
+      "daysLate": 353,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Gilbert Ray Cisneros, Jr.",
       "memberSlug": "gilbert-ray-cisneros-jr",
       "hasPage": true,
@@ -589,6 +613,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033619.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-11-13",
+      "filedDate": "2026-12-22",
+      "daysLate": 359,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Julie Johnson",
       "memberSlug": "julie-johnson",
       "hasPage": false,
@@ -599,6 +635,18 @@
       "filedDate": "2025-12-11",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033611.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-11-12",
+      "filedDate": "2026-12-22",
+      "daysLate": 360,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Gilbert Ray Cisneros, Jr.",
@@ -659,69 +707,21 @@
       "filedDate": "2025-09-12",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031022.pdf"
-    },
-    {
-      "member": "Scott Franklin",
-      "memberSlug": "scott-franklin",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-08-04",
-      "filedDate": "2025-08-14",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030918.pdf"
-    },
-    {
-      "member": "Scott Franklin",
-      "memberSlug": "scott-franklin",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-08-04",
-      "filedDate": "2025-08-14",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030918.pdf"
-    },
-    {
-      "member": "Scott Franklin",
-      "memberSlug": "scott-franklin",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-08-04",
-      "filedDate": "2025-08-14",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030918.pdf"
-    },
-    {
-      "member": "Jefferson Shreve",
-      "memberSlug": "jefferson-shreve",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-05-12",
-      "filedDate": "2025-06-22",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030387.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded CMCSA stock?",
-      "a": "16 members of Congress and 1 executive-branch filer have disclosed 37 CMCSA trades since August 2024. The most active is Gilbert Ray Cisneros, Jr., with 10 trades, followed by Scott Franklin and Julie Johnson. Each trade on this page links to the official filing it came from."
+      "a": "17 members of Congress and 1 executive-branch filer have disclosed 55 CMCSA trades since August 2019. The most active is Lucia Kay Ms McBath, with 18 trades, followed by Gilbert Ray Cisneros, Jr. and Scott Franklin. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling CMCSA?",
-      "a": "Of the 37 disclosed CMCSA trades, 11 were buys and 26 were sells. By the midpoint of each filed amount bracket, the buying comes to about $137K and the selling to about $398K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 55 disclosed CMCSA trades, 19 were buys and 36 were sells. By the midpoint of each filed amount bracket, the buying comes to about $201K and the selling to about $478K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are CMCSA trades disclosed?",
-      "a": "16% of the disclosed CMCSA trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 15, 2026."
+      "a": "44% of the disclosed CMCSA trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 657.25,
-    "chg1d": -0.81,
-    "chg1w": 13.06,
-    "chg1m": 17.57,
-    "rsi14": 57.2,
-    "sma50": 609.4,
-    "sma200": 643.33,
-    "ema8": 638.88,
-    "ema21": 625.01,
-    "emaGap": 2.22,
-    "vsSma50": 7.9,
-    "vsSma200": 2.2,
-    "relVol": 0.84,
+    "asOf": "2026-12-24",
+    "price": 667.85,
+    "chg1d": 0.45,
+    "chg1w": 2.35,
+    "chg1m": 13.26,
+    "rsi14": 59.0,
+    "sma50": 609.07,
+    "sma200": 644.33,
+    "ema8": 649.81,
+    "ema21": 632.2,
+    "emaGap": 2.79,
+    "vsSma50": 9.7,
+    "vsSma200": 3.6,
+    "relVol": 0.26,
     "vol1y": 52.4,
     "high52w": 785.24,
     "low52w": 413.17,
-    "rangePos": 66.0,
+    "rangePos": 68.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 658.01
       },
       {
-        "d": "2026-12-22",
-        "c": 657.25
+        "d": "2026-12-24",
+        "c": 667.85
       }
     ],
     "signals": [],
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 31,
-    "members": 11,
-    "congress": 11,
+    "trades": 43,
+    "members": 13,
+    "congress": 13,
     "executive": 0,
-    "whoLabel": "11 members of Congress",
-    "buys": 12,
-    "sells": 19,
+    "whoLabel": "13 members of Congress",
+    "buys": 15,
+    "sells": 28,
     "other": 0,
-    "firstTx": "2024-10-29",
-    "lastTx": "2026-11-20",
-    "lastFiling": "2026-12-15",
-    "estBuyLabel": "$145K",
-    "estSellLabel": "$311K",
-    "pctLate": 6
+    "firstTx": "2023-03-27",
+    "lastTx": "2026-12-14",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$169K",
+    "estSellLabel": "$407K",
+    "pctLate": 30
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 11,
+      "buys": 3,
+      "sells": 8,
+      "estLabel": "$88K",
+      "hasPage": false
+    },
     {
       "name": "Gilbert Ray Cisneros, Jr.",
       "slug": "gilbert-ray-cisneros-jr",
@@ -385,29 +396,30 @@
       "hasPage": false
     },
     {
-      "name": "Alan Armstrong",
-      "slug": "alan-armstrong",
-      "party": "R",
-      "chamber": "Senate",
+      "name": "Kevin Hern",
+      "slug": "kevin-hern",
+      "party": null,
+      "chamber": "House",
       "trades": 1,
-      "buys": 1,
-      "sells": 0,
-      "estLabel": "$8K",
-      "hasPage": true
-    },
-    {
-      "name": "Angus S. King, Jr.",
-      "slug": "angus-s-king-jr",
-      "party": "I",
-      "chamber": "Senate",
-      "trades": 1,
-      "buys": 1,
-      "sells": 0,
-      "estLabel": "$8K",
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$33K",
       "hasPage": false
     }
   ],
   "trades": [
+    {
+      "member": "Kevin Hern",
+      "memberSlug": "kevin-hern",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-12-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+    },
     {
       "member": "Gilbert Ray Cisneros, Jr.",
       "memberSlug": "gilbert-ray-cisneros-jr",
@@ -433,6 +445,30 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-07-07",
+      "filedDate": "2026-12-22",
+      "daysLate": 123,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-05-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 177,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "April McClain Delaney",
       "memberSlug": "april-mcclain-delaney",
       "hasPage": true,
@@ -455,6 +491,18 @@
       "filedDate": "2026-06-05",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034718.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-05-12",
+      "filedDate": "2026-12-22",
+      "daysLate": 179,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Dwight Evans",
@@ -493,6 +541,30 @@
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/fda235b3-bad7-4637-8fa1-053f354d929c/"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-03-23",
+      "filedDate": "2026-12-22",
+      "daysLate": 229,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-02-12",
+      "filedDate": "2026-12-22",
+      "daysLate": 268,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Gilbert Ray Cisneros, Jr.",
       "memberSlug": "gilbert-ray-cisneros-jr",
       "hasPage": true,
@@ -527,6 +599,18 @@
       "filedDate": "2026-01-12",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033762.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-12-02",
+      "filedDate": "2026-12-22",
+      "daysLate": 340,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "April McClain Delaney",
@@ -623,105 +707,21 @@
       "filedDate": "2025-10-10",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032211.pdf"
-    },
-    {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-09-12",
-      "filedDate": "2025-10-10",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032248.pdf"
-    },
-    {
-      "member": "Angus S. King, Jr.",
-      "memberSlug": "angus-s-king-jr",
-      "hasPage": false,
-      "party": "I",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-07-21",
-      "filedDate": "2025-08-18",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/218c16a3-d408-4cc0-aa89-08730d05dfc3/"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-07-10",
-      "filedDate": "2025-08-13",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf"
-    },
-    {
-      "member": "Jefferson Shreve",
-      "memberSlug": "jefferson-shreve",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$50K – $100K",
-      "txDate": "2025-05-12",
-      "filedDate": "2025-06-22",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030387.pdf"
-    },
-    {
-      "member": "Dwight Evans",
-      "memberSlug": "dwight-evans",
-      "hasPage": false,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-03",
-      "filedDate": "2025-04-17",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030179.pdf"
-    },
-    {
-      "member": "Jefferson Shreve",
-      "memberSlug": "jefferson-shreve",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-03-31",
-      "filedDate": "2025-04-11",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029038.pdf"
-    },
-    {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-03-14",
-      "filedDate": "2025-04-07",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029026.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded PWR stock?",
-      "a": "11 members of Congress have disclosed 31 PWR trades since October 2024. The most active is Gilbert Ray Cisneros, Jr., with 9 trades, followed by April McClain Delaney and Lisa C. McClain. Each trade on this page links to the official filing it came from."
+      "a": "13 members of Congress have disclosed 43 PWR trades since March 2023. The most active is Lucia Kay Ms McBath, with 11 trades, followed by Gilbert Ray Cisneros, Jr. and April McClain Delaney. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling PWR?",
-      "a": "Of the 31 disclosed PWR trades, 12 were buys and 19 were sells. By the midpoint of each filed amount bracket, the buying comes to about $145K and the selling to about $311K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 43 disclosed PWR trades, 15 were buys and 28 were sells. By the midpoint of each filed amount bracket, the buying comes to about $169K and the selling to about $407K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are PWR trades disclosed?",
-      "a": "6% of the disclosed PWR trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 15, 2026."
+      "a": "30% of the disclosed PWR trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 14, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

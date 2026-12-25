@@ -1,8 +1,21 @@
 {
   "_comment": "Generated from real official disclosures by congress/landing_data.py (daily Action). Do not edit by hand. 'filedDaysLate' counts days past the STOCK Act's 45-day statutory maximum; 0 = on time.",
   "year": 2026,
-  "totalLateFilings": 1009,
+  "totalLateFilings": 3964,
   "worst": [
+    {
+      "member": "L. McBath",
+      "chamber": "House",
+      "district": "GA-7",
+      "ticker": "XOM",
+      "tickerSlug": "xom",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "daysLate": 2633,
+      "tradeDate": "2019-08-23",
+      "filedDate": "2026-12-22",
+      "lateCount": 2955
+    },
     {
       "member": "P. Jayapal",
       "chamber": "House",
@@ -34,7 +47,7 @@
       "chamber": "House",
       "district": "MA-9",
       "ticker": "KKR",
-      "tickerSlug": null,
+      "tickerSlug": "kkr",
       "side": "SELL",
       "amountBucket": "$1K – $15K",
       "daysLate": 634,
@@ -86,7 +99,7 @@
       "chamber": "House",
       "district": "TX-32",
       "ticker": "MMM",
-      "tickerSlug": null,
+      "tickerSlug": "mmm",
       "side": "BUY",
       "amountBucket": "$1K – $15K",
       "daysLate": 463,
@@ -118,19 +131,6 @@
       "daysLate": 421,
       "tradeDate": "2025-06-03",
       "filedDate": "2026-09-12",
-      "lateCount": 1
-    },
-    {
-      "member": "D. Webster",
-      "chamber": "House",
-      "district": "FL-11",
-      "ticker": "REXR",
-      "tickerSlug": null,
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "daysLate": 415,
-      "tradeDate": "2025-02-26",
-      "filedDate": "2026-06-01",
       "lateCount": 1
     }
   ]

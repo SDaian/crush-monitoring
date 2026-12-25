@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 134.93,
-    "chg1d": -4.6,
-    "chg1w": 13.18,
-    "chg1m": 7.49,
-    "rsi14": 42.5,
-    "sma50": 170.55,
-    "sma200": 198.51,
-    "ema8": 134.66,
+    "asOf": "2026-12-24",
+    "price": 141.83,
+    "chg1d": 0.72,
+    "chg1w": 2.95,
+    "chg1m": -8.72,
+    "rsi14": 47.4,
+    "sma50": 167.21,
+    "sma200": 198.07,
+    "ema8": 137.32,
     "ema21": 141.3,
-    "emaGap": -4.69,
-    "vsSma50": -20.9,
-    "vsSma200": -32.0,
-    "relVol": 0.71,
-    "vol1y": 52.9,
+    "emaGap": -2.82,
+    "vsSma50": -15.2,
+    "vsSma200": -28.4,
+    "relVol": 0.44,
+    "vol1y": 53.0,
     "high52w": 239.24,
     "low52w": 119.22,
-    "rangePos": 13.0,
+    "rangePos": 19.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,17 +236,17 @@
         "c": 141.22
       },
       {
-        "d": "2026-12-22",
-        "c": 134.93
+        "d": "2026-12-24",
+        "c": 141.83
       }
     ],
     "signals": [],
     "score": {
-      "label": "Sell",
-      "buys": 2,
-      "sells": 4,
+      "label": "Strong Sell",
+      "buys": 1,
+      "sells": 5,
       "holds": 1,
-      "ratio": -0.286
+      "ratio": -0.571
     },
     "votes": {
       "ema_cross": {
@@ -270,7 +270,7 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       },
       "chg_1w": {
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 206,
-    "members": 39,
-    "congress": 38,
+    "trades": 255,
+    "members": 40,
+    "congress": 39,
     "executive": 1,
-    "whoLabel": "38 members of Congress and 1 executive-branch filer",
-    "buys": 129,
-    "sells": 77,
+    "whoLabel": "39 members of Congress and 1 executive-branch filer",
+    "buys": 149,
+    "sells": 106,
     "other": 0,
-    "firstTx": "2024-03-11",
+    "firstTx": "2019-08-23",
     "lastTx": "2026-12-11",
-    "lastFiling": "2026-12-22",
-    "estBuyLabel": "$11.3M",
-    "estSellLabel": "$10.8M",
-    "pctLate": 14
+    "lastFiling": "2026-12-23",
+    "estBuyLabel": "$11.5M",
+    "estSellLabel": "$11.1M",
+    "pctLate": 29
   },
   "topMembers": [
     {
@@ -306,6 +306,17 @@
       "sells": 1,
       "estLabel": "$9.0M",
       "hasPage": true
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 48,
+      "buys": 20,
+      "sells": 28,
+      "estLabel": "$433K",
+      "hasPage": false
     },
     {
       "name": "Gilbert Ray Cisneros, Jr.",
@@ -394,20 +405,21 @@
       "sells": 2,
       "estLabel": "$7.7M",
       "hasPage": true
-    },
-    {
-      "name": "Val T. Hoyle",
-      "slug": "val-t-hoyle",
-      "party": "D",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 5,
-      "sells": 1,
-      "estLabel": "$140K",
-      "hasPage": false
     }
   ],
   "trades": [
+    {
+      "member": "Dwight Evans",
+      "memberSlug": "dwight-evans",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-12-11",
+      "filedDate": "2026-12-23",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf"
+    },
     {
       "member": "Dan Newhouse",
       "memberSlug": "dan-newhouse",
@@ -421,6 +433,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Maria Elvira Salazar",
       "memberSlug": "maria-elvira-salazar",
       "hasPage": false,
@@ -431,6 +455,18 @@
       "filedDate": "2026-12-08",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-25",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Gilbert Ray Cisneros, Jr.",
@@ -482,6 +518,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-12",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "John J. McGuire III",
       "memberSlug": "john-j-mcguire-iii",
       "hasPage": true,
@@ -516,6 +564,18 @@
       "filedDate": "2026-12-08",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-09",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Rand Paul",
@@ -614,6 +674,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-10-20",
+      "filedDate": "2026-12-22",
+      "daysLate": 18,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Gilbert Ray Cisneros, Jr.",
       "memberSlug": "gilbert-ray-cisneros-jr",
       "hasPage": true,
@@ -636,93 +708,21 @@
       "filedDate": "2026-11-23",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
-    },
-    {
-      "member": "Pete Sessions",
-      "memberSlug": "pete-sessions",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2026-10-02",
-      "filedDate": "2026-10-27",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
-    },
-    {
-      "member": "Cleo Fields",
-      "memberSlug": "cleo-fields",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-10-01",
-      "filedDate": "2026-10-22",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035669.pdf"
-    },
-    {
-      "member": "Cleo Fields",
-      "memberSlug": "cleo-fields",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-10-01",
-      "filedDate": "2026-10-22",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035669.pdf"
-    },
-    {
-      "member": "Cleo Fields",
-      "memberSlug": "cleo-fields",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-10-01",
-      "filedDate": "2026-10-22",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035669.pdf"
-    },
-    {
-      "member": "Daniel Meuser",
-      "memberSlug": "daniel-meuser",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-09-25",
-      "filedDate": "2026-11-05",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035662.pdf"
-    },
-    {
-      "member": "Daniel Meuser",
-      "memberSlug": "daniel-meuser",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-08-31",
-      "filedDate": "2026-10-14",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035487.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded NVDA stock?",
-      "a": "38 members of Congress and 1 executive-branch filer have disclosed 206 NVDA trades since March 2024. The most active is Cleo Fields, with 50 trades, followed by Gilbert Ray Cisneros, Jr. and Robert P. Bresnahan, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "39 members of Congress and 1 executive-branch filer have disclosed 255 NVDA trades since August 2019. The most active is Cleo Fields, with 50 trades, followed by Lucia Kay Ms McBath and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling NVDA?",
-      "a": "Of the 206 disclosed NVDA trades, 129 were buys and 77 were sells. By the midpoint of each filed amount bracket, the buying comes to about $11.3M and the selling to about $10.8M. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 255 disclosed NVDA trades, 149 were buys and 106 were sells. By the midpoint of each filed amount bracket, the buying comes to about $11.5M and the selling to about $11.1M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are NVDA trades disclosed?",
-      "a": "14% of the disclosed NVDA trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "29% of the disclosed NVDA trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 23, 2026."
     }
   ]
 }

@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 811.48,
-    "chg1d": -1.12,
-    "chg1w": 4.87,
-    "chg1m": 2.63,
-    "rsi14": 45.7,
-    "sma50": 857.86,
-    "sma200": 945.08,
-    "ema8": 809.03,
-    "ema21": 819.22,
-    "emaGap": -1.24,
-    "vsSma50": -5.4,
-    "vsSma200": -14.1,
-    "relVol": 0.6,
+    "asOf": "2026-12-24",
+    "price": 819.19,
+    "chg1d": 0.44,
+    "chg1w": 0.57,
+    "chg1m": 1.63,
+    "rsi14": 48.0,
+    "sma50": 855.15,
+    "sma200": 944.97,
+    "ema8": 812.43,
+    "ema21": 818.92,
+    "emaGap": -0.79,
+    "vsSma50": -4.2,
+    "vsSma200": -13.3,
+    "relVol": 0.25,
     "vol1y": 34.0,
     "high52w": 1152.07,
     "low52w": 773.76,
-    "rangePos": 10.0,
+    "rangePos": 12.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 822.92
       },
       {
-        "d": "2026-12-22",
-        "c": 811.48
+        "d": "2026-12-24",
+        "c": 819.19
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 62,
-    "members": 20,
-    "congress": 20,
+    "trades": 64,
+    "members": 21,
+    "congress": 21,
     "executive": 0,
-    "whoLabel": "20 members of Congress",
-    "buys": 33,
-    "sells": 29,
+    "whoLabel": "21 members of Congress",
+    "buys": 34,
+    "sells": 30,
     "other": 0,
-    "firstTx": "2024-10-23",
+    "firstTx": "2020-04-16",
     "lastTx": "2026-11-11",
-    "lastFiling": "2026-11-20",
-    "estBuyLabel": "$485K",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$493K",
     "estSellLabel": "$7.0M",
-    "pctLate": 15
+    "pctLate": 17
   },
   "topMembers": [
     {
@@ -455,6 +455,18 @@
       "filedDate": "2026-09-10",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-05-27",
+      "filedDate": "2026-12-22",
+      "daysLate": 164,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Josh Gottheimer",
@@ -695,33 +707,21 @@
       "filedDate": "2025-11-22",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033421.pdf"
-    },
-    {
-      "member": "Jared Moskowitz",
-      "memberSlug": "jared-moskowitz",
-      "hasPage": false,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-10-10",
-      "filedDate": "2025-11-22",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033421.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded GS stock?",
-      "a": "20 members of Congress have disclosed 62 GS trades since October 2024. The most active is Jared Moskowitz, with 10 trades, followed by Markwayne Mullin and Julie Johnson. Each trade on this page links to the official filing it came from."
+      "a": "21 members of Congress have disclosed 64 GS trades since April 2020. The most active is Jared Moskowitz, with 10 trades, followed by Markwayne Mullin and Julie Johnson. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling GS?",
-      "a": "Of the 62 disclosed GS trades, 33 were buys and 29 were sells. By the midpoint of each filed amount bracket, the buying comes to about $485K and the selling to about $7.0M. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 64 disclosed GS trades, 34 were buys and 30 were sells. By the midpoint of each filed amount bracket, the buying comes to about $493K and the selling to about $7.0M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are GS trades disclosed?",
-      "a": "15% of the disclosed GS trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 11, 2026, and the newest filing arrived on Nov 20, 2026."
+      "a": "17% of the disclosed GS trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 11, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

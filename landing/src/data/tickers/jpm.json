@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 307.5,
-    "chg1d": 0.51,
-    "chg1w": 5.88,
-    "chg1m": -0.98,
-    "rsi14": 44.3,
-    "sma50": 325.4,
-    "sma200": 325.87,
-    "ema8": 303.78,
-    "ema21": 310.22,
-    "emaGap": -2.08,
-    "vsSma50": -5.5,
-    "vsSma200": -5.6,
-    "relVol": 1.23,
-    "vol1y": 22.8,
+    "asOf": "2026-12-24",
+    "price": 311.5,
+    "chg1d": 0.81,
+    "chg1w": 3.52,
+    "chg1m": -1.77,
+    "rsi14": 48.6,
+    "sma50": 324.47,
+    "sma200": 326.09,
+    "ema8": 306.39,
+    "ema21": 310.23,
+    "emaGap": -1.24,
+    "vsSma50": -4.0,
+    "vsSma200": -4.5,
+    "relVol": 0.25,
+    "vol1y": 22.7,
     "high52w": 365.18,
     "low52w": 282.84,
-    "rangePos": 30.0,
+    "rangePos": 35.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,18 +236,11 @@
         "c": 304.23
       },
       {
-        "d": "2026-12-22",
-        "c": 307.5
+        "d": "2026-12-24",
+        "c": 311.5
       }
     ],
-    "signals": [
-      {
-        "type": "death_cross",
-        "asof": "2026-12-22",
-        "label": "Death cross (50-day below 200-day)",
-        "dir": "bear"
-      }
-    ],
+    "signals": [],
     "score": {
       "label": "Strong Sell",
       "buys": 1,
@@ -287,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 72,
-    "members": 30,
-    "congress": 29,
+    "trades": 110,
+    "members": 32,
+    "congress": 31,
     "executive": 1,
-    "whoLabel": "29 members of Congress and 1 executive-branch filer",
-    "buys": 33,
-    "sells": 39,
+    "whoLabel": "31 members of Congress and 1 executive-branch filer",
+    "buys": 48,
+    "sells": 62,
     "other": 0,
-    "firstTx": "2024-08-07",
-    "lastTx": "2026-12-09",
-    "lastFiling": "2026-12-10",
-    "estBuyLabel": "$356K",
-    "estSellLabel": "$767K",
-    "pctLate": 26
+    "firstTx": "2019-08-23",
+    "lastTx": "2026-12-15",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$476K",
+    "estSellLabel": "$1000K",
+    "pctLate": 50
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 36,
+      "buys": 15,
+      "sells": 21,
+      "estLabel": "$288K",
+      "hasPage": false
+    },
     {
       "name": "David J. Taylor",
       "slug": "david-j-taylor",
@@ -401,20 +405,33 @@
       "sells": 2,
       "estLabel": "$208K",
       "hasPage": false
-    },
-    {
-      "name": "Bruce Westerman",
-      "slug": "bruce-westerman",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
     }
   ],
   "trades": [
+    {
+      "member": "Kevin Hern",
+      "memberSlug": "kevin-hern",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-12-15",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+    },
+    {
+      "member": "Kevin Hern",
+      "memberSlug": "kevin-hern",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-12-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+    },
     {
       "member": "David J. Taylor",
       "memberSlug": "david-j-taylor",
@@ -450,6 +467,42 @@
       "filedDate": "2026-12-01",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-10-05",
+      "filedDate": "2026-12-22",
+      "daysLate": 33,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-09-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 38,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-09-16",
+      "filedDate": "2026-12-22",
+      "daysLate": 52,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Sheldon Whitehouse",
@@ -548,6 +601,18 @@
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/28e465df-caf1-4a98-8ebc-605e1e1ba99b/"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-06-09",
+      "filedDate": "2026-12-22",
+      "daysLate": 151,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Donald J. Trump",
       "memberSlug": "donald-j-trump",
       "hasPage": true,
@@ -558,6 +623,18 @@
       "filedDate": "2026-06-25",
       "daysLate": 0,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F9CA13B970439E8F85258E27002DDF15/$FILE/Donald-J-Trump-06.25.2026-278T%20%282%29.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-04-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 207,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Sheldon Whitehouse",
@@ -584,6 +661,42 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034413.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-04-07",
+      "filedDate": "2026-12-22",
+      "daysLate": 214,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-03-31",
+      "filedDate": "2026-12-22",
+      "daysLate": 221,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-03-31",
+      "filedDate": "2026-12-22",
+      "daysLate": 221,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Alan Armstrong",
       "memberSlug": "alan-armstrong",
       "hasPage": true,
@@ -594,141 +707,21 @@
       "filedDate": "2026-07-21",
       "daysLate": 71,
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/fda235b3-bad7-4637-8fa1-053f354d929c/"
-    },
-    {
-      "member": "Donald J. Trump",
-      "memberSlug": "donald-j-trump",
-      "hasPage": true,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-03-23",
-      "filedDate": "2026-05-08",
-      "daysLate": 1,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T%282%29.pdf"
-    },
-    {
-      "member": "David J. Taylor",
-      "memberSlug": "david-j-taylor",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-01-29",
-      "filedDate": "2026-02-02",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033916.pdf"
-    },
-    {
-      "member": "David J. Taylor",
-      "memberSlug": "david-j-taylor",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-01-29",
-      "filedDate": "2026-02-02",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033918.pdf"
-    },
-    {
-      "member": "Katie Boyd Britt",
-      "memberSlug": "katie-boyd-britt",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-01-28",
-      "filedDate": "2026-01-29",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/37900303-65bf-467d-962b-76555d510b28/"
-    },
-    {
-      "member": "Jonathan L. Jackson",
-      "memberSlug": "jonathan-l-jackson",
-      "hasPage": false,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-01-20",
-      "filedDate": "2026-02-23",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033929.pdf"
-    },
-    {
-      "member": "David J. Taylor",
-      "memberSlug": "david-j-taylor",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-01-16",
-      "filedDate": "2026-02-02",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033916.pdf"
-    },
-    {
-      "member": "Markwayne Mullin",
-      "memberSlug": "markwayne-mullin",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$50K – $100K",
-      "txDate": "2025-12-29",
-      "filedDate": "2026-01-16",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/b195126e-7bb2-4d54-baf5-e6fc8e7a0165/"
-    },
-    {
-      "member": "Roger Williams",
-      "memberSlug": "roger-williams",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-12-22",
-      "filedDate": "2026-01-15",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033783.pdf"
-    },
-    {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-11-18",
-      "filedDate": "2025-12-15",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033619.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-10-31",
-      "filedDate": "2025-11-21",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded JPM stock?",
-      "a": "29 members of Congress and 1 executive-branch filer have disclosed 72 JPM trades since August 2024. The most active is David J. Taylor, with 8 trades, followed by Lisa C. McClain and Marjorie Taylor Greene. Each trade on this page links to the official filing it came from."
+      "a": "31 members of Congress and 1 executive-branch filer have disclosed 110 JPM trades since August 2019. The most active is Lucia Kay Ms McBath, with 36 trades, followed by David J. Taylor and Lisa C. McClain. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling JPM?",
-      "a": "Of the 72 disclosed JPM trades, 33 were buys and 39 were sells. By the midpoint of each filed amount bracket, the buying comes to about $356K and the selling to about $767K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 110 disclosed JPM trades, 48 were buys and 62 were sells. By the midpoint of each filed amount bracket, the buying comes to about $476K and the selling to about $1000K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are JPM trades disclosed?",
-      "a": "26% of the disclosed JPM trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 9, 2026, and the newest filing arrived on Dec 10, 2026."
+      "a": "50% of the disclosed JPM trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 15, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

@@ -83,7 +83,8 @@
       "filedDate": "2026-11-06",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035780.pdf",
-      "bond": false
+      "bond": false,
+      "tickerSlug": "wbd"
     },
     {
       "ticker": "—",
@@ -896,10 +897,10 @@
   "performance": {
     "available": true,
     "benchLabel": "S&P 500",
-    "asofDate": "2026-12-22",
+    "asofDate": "2026-12-24",
     "kpis": {
-      "medianPct": 0.2,
-      "medianBenchPct": 5.4,
+      "medianPct": 5.3,
+      "medianBenchPct": 7.0,
       "beat": 3,
       "beatOf": 7,
       "priced": 7,
@@ -1012,7 +1013,7 @@
         "2026-12-04",
         "2026-12-11",
         "2026-12-18",
-        "2026-12-22"
+        "2026-12-24"
       ],
       "member": [
         100.0,
@@ -1120,7 +1121,7 @@
         115.8,
         112.2,
         122.6,
-        122.2
+        124.9
       ],
       "bench": [
         100.0,
@@ -1228,7 +1229,7 @@
         111.9,
         108.4,
         111.8,
-        112.0
+        113.7
       ],
       "buys": 7
     },
@@ -1236,51 +1237,51 @@
       {
         "ticker": "INTC",
         "txDate": "2026-07-24",
-        "pct": -38.4,
-        "benchPct": -1.4,
-        "excess": -37.0
+        "pct": -38.2,
+        "benchPct": 0.2,
+        "excess": -38.4
       },
       {
         "ticker": "AMZN",
         "txDate": "2026-01-16",
-        "pct": 14.1,
-        "benchPct": 5.4,
-        "excess": 8.7
+        "pct": 14.7,
+        "benchPct": 7.0,
+        "excess": 7.7
       },
       {
         "ticker": "NVDA",
         "txDate": "2026-01-16",
-        "pct": -27.5,
-        "benchPct": 5.4,
-        "excess": -32.9
+        "pct": -23.8,
+        "benchPct": 7.0,
+        "excess": -30.8
       },
       {
         "ticker": "GOOGL",
         "txDate": "2026-01-16",
-        "pct": -12.1,
-        "benchPct": 5.4,
-        "excess": -17.5
+        "pct": -11.2,
+        "benchPct": 7.0,
+        "excess": -18.2
       },
       {
         "ticker": "AVGO",
         "txDate": "2025-06-20",
-        "pct": 55.6,
-        "benchPct": 22.6,
-        "excess": 33.0
+        "pct": 59.4,
+        "benchPct": 24.6,
+        "excess": 34.8
       },
       {
         "ticker": "PANW",
         "txDate": "2024-12-20",
-        "pct": 163.9,
-        "benchPct": 23.3,
-        "excess": 140.6
+        "pct": 168.2,
+        "benchPct": 25.2,
+        "excess": 143.0
       },
       {
         "ticker": "NVDA",
         "txDate": "2024-12-20",
-        "pct": 0.2,
-        "benchPct": 23.3,
-        "excess": -23.1
+        "pct": 5.3,
+        "benchPct": 25.2,
+        "excess": -19.9
       }
     ],
     "rowsOf": 7

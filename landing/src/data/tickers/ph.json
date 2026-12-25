@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 942.06,
-    "chg1d": -0.42,
-    "chg1w": 3.44,
-    "chg1m": 8.05,
-    "rsi14": 52.2,
-    "sma50": 932.02,
-    "sma200": 942.08,
-    "ema8": 936.08,
-    "ema21": 934.61,
-    "emaGap": 0.16,
-    "vsSma50": 1.1,
-    "vsSma200": -0.0,
-    "relVol": 0.75,
+    "asOf": "2026-12-24",
+    "price": 955.7,
+    "chg1d": 0.16,
+    "chg1w": 2.91,
+    "chg1m": 5.46,
+    "rsi14": 55.7,
+    "sma50": 932.03,
+    "sma200": 942.18,
+    "ema8": 943.57,
+    "ema21": 938.15,
+    "emaGap": 0.58,
+    "vsSma50": 2.5,
+    "vsSma200": 1.4,
+    "relVol": 0.23,
     "vol1y": 28.5,
     "high52w": 1073.87,
     "low52w": 823.3,
-    "rangePos": 47.0,
+    "rangePos": 53.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,29 +236,29 @@
         "c": 939.69
       },
       {
-        "d": "2026-12-22",
-        "c": 942.06
+        "d": "2026-12-24",
+        "c": 955.7
       }
     ],
     "signals": [],
     "score": {
-      "label": "Hold",
-      "buys": 3,
-      "sells": 2,
-      "holds": 2,
-      "ratio": 0.143
+      "label": "Strong Buy",
+      "buys": 5,
+      "sells": 1,
+      "holds": 1,
+      "ratio": 0.571
     },
     "votes": {
       "ema_cross": {
-        "vote": 0,
-        "muted": true
+        "vote": 1,
+        "muted": false
       },
       "vs_sma50": {
         "vote": 1,
         "muted": false
       },
       "vs_sma200": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "sma50_vs_200": {
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 27,
-    "members": 9,
-    "congress": 8,
+    "trades": 30,
+    "members": 10,
+    "congress": 9,
     "executive": 1,
-    "whoLabel": "8 members of Congress and 1 executive-branch filer",
-    "buys": 10,
+    "whoLabel": "9 members of Congress and 1 executive-branch filer",
+    "buys": 13,
     "sells": 17,
     "other": 0,
     "firstTx": "2024-10-23",
-    "lastTx": "2026-08-11",
-    "lastFiling": "2026-09-15",
-    "estBuyLabel": "$80K",
+    "lastTx": "2026-10-30",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$104K",
     "estSellLabel": "$228K",
-    "pctLate": 15
+    "pctLate": 23
   },
   "topMembers": [
     {
@@ -352,6 +352,17 @@
       "hasPage": false
     },
     {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 3,
+      "buys": 3,
+      "sells": 0,
+      "estLabel": "$24K",
+      "hasPage": false
+    },
+    {
       "name": "Donald J. Trump",
       "slug": "donald-j-trump",
       "party": "R",
@@ -398,6 +409,30 @@
   ],
   "trades": [
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-10-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 8,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-10-05",
+      "filedDate": "2026-12-22",
+      "daysLate": 33,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Byron Donalds",
       "memberSlug": "byron-donalds",
       "hasPage": false,
@@ -420,6 +455,18 @@
       "filedDate": "2026-09-15",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035420.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-06-09",
+      "filedDate": "2026-12-22",
+      "daysLate": 151,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Donald J. Trump",
@@ -660,57 +707,21 @@
       "filedDate": "2025-04-08",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029084.pdf"
-    },
-    {
-      "member": "Greg Landsman",
-      "memberSlug": "greg-landsman",
-      "hasPage": false,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-03-27",
-      "filedDate": "2025-04-08",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029084.pdf"
-    },
-    {
-      "member": "David J. Taylor",
-      "memberSlug": "david-j-taylor",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-03-10",
-      "filedDate": "2025-04-03",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029060.pdf"
-    },
-    {
-      "member": "Greg Landsman",
-      "memberSlug": "greg-landsman",
-      "hasPage": false,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-02-26",
-      "filedDate": "2025-03-05",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027885.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded PH stock?",
-      "a": "8 members of Congress and 1 executive-branch filer have disclosed 27 PH trades since October 2024. The most active is David J. Taylor, with 8 trades, followed by Julie Johnson and Greg Landsman. Each trade on this page links to the official filing it came from."
+      "a": "9 members of Congress and 1 executive-branch filer have disclosed 30 PH trades since October 2024. The most active is David J. Taylor, with 8 trades, followed by Julie Johnson and Greg Landsman. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling PH?",
-      "a": "Of the 27 disclosed PH trades, 10 were buys and 17 were sells. By the midpoint of each filed amount bracket, the buying comes to about $80K and the selling to about $228K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 30 disclosed PH trades, 13 were buys and 17 were sells. By the midpoint of each filed amount bracket, the buying comes to about $104K and the selling to about $228K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are PH trades disclosed?",
-      "a": "15% of the disclosed PH trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Aug 11, 2026, and the newest filing arrived on Sep 15, 2026."
+      "a": "23% of the disclosed PH trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 30, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

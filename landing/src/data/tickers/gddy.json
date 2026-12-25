@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 104.96,
-    "chg1d": 3.64,
-    "chg1w": 4.58,
-    "chg1m": 5.46,
-    "rsi14": 53.4,
-    "sma50": 106.47,
-    "sma200": 93.83,
-    "ema8": 101.97,
-    "ema21": 102.58,
-    "emaGap": -0.6,
-    "vsSma50": -1.4,
+    "asOf": "2026-12-24",
+    "price": 105.16,
+    "chg1d": 2.25,
+    "chg1w": 6.4,
+    "chg1m": 2.82,
+    "rsi14": 53.5,
+    "sma50": 106.5,
+    "sma200": 93.98,
+    "ema8": 102.83,
+    "ema21": 102.84,
+    "emaGap": -0.01,
+    "vsSma50": -1.3,
     "vsSma200": 11.9,
-    "relVol": 0.74,
-    "vol1y": 52.7,
+    "relVol": 0.13,
+    "vol1y": 52.8,
     "high52w": 127.15,
     "low52w": 74.99,
-    "rangePos": 57.0,
+    "rangePos": 58.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 101.95
       },
       {
-        "d": "2026-12-22",
-        "c": 104.96
+        "d": "2026-12-24",
+        "c": 105.16
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 29,
-    "members": 6,
-    "congress": 5,
+    "trades": 31,
+    "members": 7,
+    "congress": 6,
     "executive": 1,
-    "whoLabel": "5 members of Congress and 1 executive-branch filer",
-    "buys": 11,
+    "whoLabel": "6 members of Congress and 1 executive-branch filer",
+    "buys": 13,
     "sells": 18,
     "other": 0,
     "firstTx": "2025-01-07",
     "lastTx": "2026-08-18",
-    "lastFiling": "2026-09-10",
-    "estBuyLabel": "$88K",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$104K",
     "estSellLabel": "$218K",
-    "pctLate": 7
+    "pctLate": 13
   },
   "topMembers": [
     {
@@ -328,6 +328,17 @@
       "sells": 1,
       "estLabel": "$16K",
       "hasPage": true
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 2,
+      "buys": 2,
+      "sells": 0,
+      "estLabel": "$16K",
+      "hasPage": false
     },
     {
       "name": "Robert P. Bresnahan, Jr.",
@@ -533,6 +544,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032248.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-09-17",
+      "filedDate": "2026-12-22",
+      "daysLate": 416,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Val T. Hoyle",
       "memberSlug": "val-t-hoyle",
       "hasPage": false,
@@ -555,6 +578,18 @@
       "filedDate": "2025-09-12",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031022.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-08-21",
+      "filedDate": "2026-12-22",
+      "daysLate": 443,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Gilbert Ray Cisneros, Jr.",
@@ -639,45 +674,21 @@
       "filedDate": "2025-04-14",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029092.pdf"
-    },
-    {
-      "member": "Byron Donalds",
-      "memberSlug": "byron-donalds",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-01-21",
-      "filedDate": "2025-02-10",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026712.pdf"
-    },
-    {
-      "member": "Byron Donalds",
-      "memberSlug": "byron-donalds",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-01-21",
-      "filedDate": "2025-02-10",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026712.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded GDDY stock?",
-      "a": "5 members of Congress and 1 executive-branch filer have disclosed 29 GDDY trades since January 2025. The most active is Gilbert Ray Cisneros, Jr., with 17 trades, followed by Byron Donalds and Donald J. Trump. Each trade on this page links to the official filing it came from."
+      "a": "6 members of Congress and 1 executive-branch filer have disclosed 31 GDDY trades since January 2025. The most active is Gilbert Ray Cisneros, Jr., with 17 trades, followed by Byron Donalds and Donald J. Trump. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling GDDY?",
-      "a": "Of the 29 disclosed GDDY trades, 11 were buys and 18 were sells. By the midpoint of each filed amount bracket, the buying comes to about $88K and the selling to about $218K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 31 disclosed GDDY trades, 13 were buys and 18 were sells. By the midpoint of each filed amount bracket, the buying comes to about $104K and the selling to about $218K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are GDDY trades disclosed?",
-      "a": "7% of the disclosed GDDY trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Aug 18, 2026, and the newest filing arrived on Sep 10, 2026."
+      "a": "13% of the disclosed GDDY trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Aug 18, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

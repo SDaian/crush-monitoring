@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 50.41,
-    "chg1d": 0.46,
-    "chg1w": 5.46,
-    "chg1m": 8.46,
-    "rsi14": 69.2,
-    "sma50": 46.4,
+    "asOf": "2026-12-24",
+    "price": 51.29,
+    "chg1d": 0.85,
+    "chg1w": 5.82,
+    "chg1m": 8.76,
+    "rsi14": 73.1,
+    "sma50": 46.69,
     "sma200": 47.04,
-    "ema8": 49.25,
-    "ema21": 48.27,
-    "emaGap": 2.05,
-    "vsSma50": 8.6,
-    "vsSma200": 7.2,
-    "relVol": 0.77,
-    "vol1y": 27.5,
+    "ema8": 49.98,
+    "ema21": 48.76,
+    "emaGap": 2.52,
+    "vsSma50": 9.9,
+    "vsSma200": 9.0,
+    "relVol": 0.37,
+    "vol1y": 27.6,
     "high52w": 51.45,
     "low52w": 38.91,
-    "rangePos": 92.0,
+    "rangePos": 99.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,17 +236,17 @@
         "c": 50.11
       },
       {
-        "d": "2026-12-22",
-        "c": 50.41
+        "d": "2026-12-24",
+        "c": 51.29
       }
     ],
     "signals": [],
     "score": {
-      "label": "Strong Buy",
+      "label": "Buy",
       "buys": 5,
-      "sells": 1,
-      "holds": 1,
-      "ratio": 0.571
+      "sells": 2,
+      "holds": 0,
+      "ratio": 0.429
     },
     "votes": {
       "ema_cross": {
@@ -266,7 +266,7 @@
         "muted": false
       },
       "rsi": {
-        "vote": 0,
+        "vote": -1,
         "muted": false
       },
       "chg_1m": {
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 44,
-    "members": 19,
-    "congress": 18,
+    "trades": 57,
+    "members": 20,
+    "congress": 19,
     "executive": 1,
-    "whoLabel": "18 members of Congress and 1 executive-branch filer",
-    "buys": 15,
-    "sells": 29,
+    "whoLabel": "19 members of Congress and 1 executive-branch filer",
+    "buys": 21,
+    "sells": 36,
     "other": 0,
-    "firstTx": "2025-01-06",
+    "firstTx": "2019-08-23",
     "lastTx": "2026-11-20",
-    "lastFiling": "2026-12-15",
-    "estBuyLabel": "$501K",
-    "estSellLabel": "$756K",
-    "pctLate": 18
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$549K",
+    "estSellLabel": "$812K",
+    "pctLate": 37
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 13,
+      "buys": 6,
+      "sells": 7,
+      "estLabel": "$104K",
+      "hasPage": false
+    },
     {
       "name": "Tim Moore",
       "slug": "tim-moore",
@@ -393,17 +404,6 @@
       "buys": 0,
       "sells": 2,
       "estLabel": "$16K",
-      "hasPage": false
-    },
-    {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
-      "party": "R",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$33K",
       "hasPage": false
     }
   ],
@@ -713,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded VZ stock?",
-      "a": "18 members of Congress and 1 executive-branch filer have disclosed 44 VZ trades since January 2025. The most active is Tim Moore, with 9 trades, followed by Julie Johnson and Donald J. Trump. Each trade on this page links to the official filing it came from."
+      "a": "19 members of Congress and 1 executive-branch filer have disclosed 57 VZ trades since August 2019. The most active is Lucia Kay Ms McBath, with 13 trades, followed by Tim Moore and Julie Johnson. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling VZ?",
-      "a": "Of the 44 disclosed VZ trades, 15 were buys and 29 were sells. By the midpoint of each filed amount bracket, the buying comes to about $501K and the selling to about $756K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 57 disclosed VZ trades, 21 were buys and 36 were sells. By the midpoint of each filed amount bracket, the buying comes to about $549K and the selling to about $812K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are VZ trades disclosed?",
-      "a": "18% of the disclosed VZ trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 15, 2026."
+      "a": "37% of the disclosed VZ trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 104.72,
-    "chg1d": 1.24,
-    "chg1w": 1.77,
-    "chg1m": 1.54,
-    "rsi14": 48.6,
-    "sma50": 104.73,
-    "sma200": 101.73,
-    "ema8": 104.17,
-    "ema21": 105.22,
-    "emaGap": -1.0,
-    "vsSma50": -0.0,
-    "vsSma200": 2.9,
-    "relVol": 0.75,
-    "vol1y": 27.3,
+    "asOf": "2026-12-24",
+    "price": 106.66,
+    "chg1d": 1.2,
+    "chg1w": 3.78,
+    "chg1m": 0.26,
+    "rsi14": 53.5,
+    "sma50": 105.27,
+    "sma200": 101.78,
+    "ema8": 104.94,
+    "ema21": 105.37,
+    "emaGap": -0.41,
+    "vsSma50": 1.3,
+    "vsSma200": 4.8,
+    "relVol": 0.29,
+    "vol1y": 27.1,
     "high52w": 110.01,
-    "low52w": 83.86,
-    "rangePos": 80.0,
+    "low52w": 83.97,
+    "rangePos": 87.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,17 +236,17 @@
         "c": 104.88
       },
       {
-        "d": "2026-12-22",
-        "c": 104.72
+        "d": "2026-12-24",
+        "c": 106.66
       }
     ],
     "signals": [],
     "score": {
-      "label": "Buy",
-      "buys": 4,
-      "sells": 1,
+      "label": "Strong Buy",
+      "buys": 5,
+      "sells": 0,
       "holds": 2,
-      "ratio": 0.429
+      "ratio": 0.714
     },
     "votes": {
       "ema_cross": {
@@ -254,7 +254,7 @@
         "muted": true
       },
       "vs_sma50": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "vs_sma200": {
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 34,
-    "members": 20,
-    "congress": 19,
+    "trades": 38,
+    "members": 21,
+    "congress": 20,
     "executive": 1,
-    "whoLabel": "19 members of Congress and 1 executive-branch filer",
-    "buys": 8,
+    "whoLabel": "20 members of Congress and 1 executive-branch filer",
+    "buys": 12,
     "sells": 26,
     "other": 0,
-    "firstTx": "2024-01-30",
+    "firstTx": "2019-10-29",
     "lastTx": "2026-10-02",
-    "lastFiling": "2026-11-23",
-    "estBuyLabel": "$89K",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$121K",
     "estSellLabel": "$355K",
-    "pctLate": 24
+    "pctLate": 32
   },
   "topMembers": [
     {
@@ -305,6 +305,17 @@
       "buys": 0,
       "sells": 5,
       "estLabel": "$65K",
+      "hasPage": false
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 4,
+      "buys": 4,
+      "sells": 0,
+      "estLabel": "$32K",
       "hasPage": false
     },
     {
@@ -394,17 +405,6 @@
       "sells": 0,
       "estLabel": "$33K",
       "hasPage": true
-    },
-    {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
-      "party": "R",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$33K",
-      "hasPage": false
     }
   ],
   "trades": [
@@ -713,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded SBUX stock?",
-      "a": "19 members of Congress and 1 executive-branch filer have disclosed 34 SBUX trades since January 2024. The most active is Sheldon Whitehouse, with 5 trades, followed by Jared Moskowitz and Josh Gottheimer. Each trade on this page links to the official filing it came from."
+      "a": "20 members of Congress and 1 executive-branch filer have disclosed 38 SBUX trades since October 2019. The most active is Sheldon Whitehouse, with 5 trades, followed by Lucia Kay Ms McBath and Jared Moskowitz. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling SBUX?",
-      "a": "Of the 34 disclosed SBUX trades, 8 were buys and 26 were sells. By the midpoint of each filed amount bracket, the buying comes to about $89K and the selling to about $355K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 38 disclosed SBUX trades, 12 were buys and 26 were sells. By the midpoint of each filed amount bracket, the buying comes to about $121K and the selling to about $355K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are SBUX trades disclosed?",
-      "a": "24% of the disclosed SBUX trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 2, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "32% of the disclosed SBUX trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 2, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

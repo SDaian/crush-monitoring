@@ -12,24 +12,24 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 1508.9,
-    "chg1d": 1.35,
-    "chg1w": 8.17,
-    "chg1m": 11.36,
-    "rsi14": 52.7,
-    "sma50": 1569.31,
-    "sma200": 1722.5,
-    "ema8": 1465.51,
-    "ema21": 1475.32,
-    "emaGap": -0.67,
-    "vsSma50": -3.8,
-    "vsSma200": -12.4,
-    "relVol": 0.73,
+    "asOf": "2026-12-24",
+    "price": 1529.8,
+    "chg1d": 0.82,
+    "chg1w": 5.85,
+    "chg1m": 5.48,
+    "rsi14": 55.4,
+    "sma50": 1555.95,
+    "sma200": 1720.2,
+    "ema8": 1488.76,
+    "ema21": 1483.75,
+    "emaGap": 0.34,
+    "vsSma50": -1.7,
+    "vsSma200": -11.1,
+    "relVol": 0.33,
     "vol1y": 41.9,
     "high52w": 2295.0,
     "low52w": 1355.0,
-    "rangePos": 16.0,
+    "rangePos": 19.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,22 +236,22 @@
         "c": 1456.64
       },
       {
-        "d": "2026-12-22",
-        "c": 1508.9
+        "d": "2026-12-24",
+        "c": 1529.8
       }
     ],
     "signals": [],
     "score": {
-      "label": "Sell",
+      "label": "Hold",
       "buys": 2,
-      "sells": 4,
-      "holds": 1,
-      "ratio": -0.286
+      "sells": 3,
+      "holds": 2,
+      "ratio": -0.143
     },
     "votes": {
       "ema_cross": {
-        "vote": -1,
-        "muted": false
+        "vote": 0,
+        "muted": true
       },
       "vs_sma50": {
         "vote": -1,
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 17,
-    "members": 6,
-    "congress": 6,
+    "trades": 23,
+    "members": 7,
+    "congress": 7,
     "executive": 0,
-    "whoLabel": "6 members of Congress",
-    "buys": 11,
-    "sells": 6,
+    "whoLabel": "7 members of Congress",
+    "buys": 15,
+    "sells": 8,
     "other": 0,
     "firstTx": "2025-01-27",
-    "lastTx": "2026-06-10",
-    "lastFiling": "2026-07-02",
-    "estBuyLabel": "$137K",
-    "estSellLabel": "$73K",
-    "pctLate": 6
+    "lastTx": "2026-08-20",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$169K",
+    "estSellLabel": "$89K",
+    "pctLate": 30
   },
   "topMembers": [
     {
@@ -306,6 +306,17 @@
       "sells": 3,
       "estLabel": "$89K",
       "hasPage": true
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 6,
+      "buys": 4,
+      "sells": 2,
+      "estLabel": "$48K",
+      "hasPage": false
     },
     {
       "name": "Marjorie Taylor Greene",
@@ -364,6 +375,18 @@
     }
   ],
   "trades": [
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-08-20",
+      "filedDate": "2026-12-22",
+      "daysLate": 79,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
     {
       "member": "Gilbert Ray Cisneros, Jr.",
       "memberSlug": "gilbert-ray-cisneros-jr",
@@ -447,6 +470,30 @@
       "filedDate": "2026-01-08",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033739.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-11-20",
+      "filedDate": "2026-12-22",
+      "daysLate": 352,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-11-19",
+      "filedDate": "2026-12-22",
+      "daysLate": 353,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Gilbert Ray Cisneros, Jr.",
@@ -533,6 +580,42 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030295.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-04-02",
+      "filedDate": "2026-12-22",
+      "daysLate": 584,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-03-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 603,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-03-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 603,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Val T. Hoyle",
       "memberSlug": "val-t-hoyle",
       "hasPage": false,
@@ -569,19 +652,19 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026732.pdf"
     }
   ],
-  "tradesShown": 17,
+  "tradesShown": 23,
   "faq": [
     {
       "q": "Who in Congress has traded MELI stock?",
-      "a": "6 members of Congress have disclosed 17 MELI trades since January 2025. The most active is Gilbert Ray Cisneros, Jr., with 8 trades, followed by Marjorie Taylor Greene and Val T. Hoyle. Each trade on this page links to the official filing it came from."
+      "a": "7 members of Congress have disclosed 23 MELI trades since January 2025. The most active is Gilbert Ray Cisneros, Jr., with 8 trades, followed by Lucia Kay Ms McBath and Marjorie Taylor Greene. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling MELI?",
-      "a": "Of the 17 disclosed MELI trades, 11 were buys and 6 were sells. By the midpoint of each filed amount bracket, the buying comes to about $137K and the selling to about $73K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 23 disclosed MELI trades, 15 were buys and 8 were sells. By the midpoint of each filed amount bracket, the buying comes to about $169K and the selling to about $89K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are MELI trades disclosed?",
-      "a": "6% of the disclosed MELI trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Jun 10, 2026, and the newest filing arrived on Jul 2, 2026."
+      "a": "30% of the disclosed MELI trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Aug 20, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }
