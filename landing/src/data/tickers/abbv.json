@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 288.17,
-    "chg1d": 0.29,
+    "asOf": "2026-12-24",
+    "price": 292.62,
+    "chg1d": 0.65,
     "chg1w": 2.72,
-    "chg1m": 0.69,
-    "rsi14": 50.8,
-    "sma50": 288.56,
-    "sma200": 248.8,
-    "ema8": 286.84,
-    "ema21": 287.79,
-    "emaGap": -0.33,
-    "vsSma50": -0.1,
-    "vsSma200": 15.8,
-    "relVol": 0.63,
+    "chg1m": -2.55,
+    "rsi14": 56.8,
+    "sma50": 289.07,
+    "sma200": 249.44,
+    "ema8": 288.8,
+    "ema21": 288.47,
+    "emaGap": 0.11,
+    "vsSma50": 1.2,
+    "vsSma200": 17.3,
+    "relVol": 0.22,
     "vol1y": 25.1,
     "high52w": 300.28,
     "low52w": 197.38,
-    "rangePos": 88.0,
+    "rangePos": 93.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,25 +236,25 @@
         "c": 285.17
       },
       {
-        "d": "2026-12-22",
-        "c": 288.17
+        "d": "2026-12-24",
+        "c": 292.62
       }
     ],
     "signals": [],
     "score": {
-      "label": "Buy",
-      "buys": 4,
+      "label": "Strong Buy",
+      "buys": 5,
       "sells": 1,
-      "holds": 2,
-      "ratio": 0.429
+      "holds": 1,
+      "ratio": 0.571
     },
     "votes": {
       "ema_cross": {
-        "vote": 0,
-        "muted": true
+        "vote": 1,
+        "muted": false
       },
       "vs_sma50": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "vs_sma200": {
@@ -270,7 +270,7 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       },
       "chg_1w": {
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 39,
-    "members": 15,
-    "congress": 14,
+    "trades": 45,
+    "members": 16,
+    "congress": 15,
     "executive": 1,
-    "whoLabel": "14 members of Congress and 1 executive-branch filer",
-    "buys": 20,
-    "sells": 19,
+    "whoLabel": "15 members of Congress and 1 executive-branch filer",
+    "buys": 25,
+    "sells": 20,
     "other": 0,
-    "firstTx": "2024-09-26",
+    "firstTx": "2023-08-21",
     "lastTx": "2026-11-05",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$252K",
-    "estSellLabel": "$244K",
-    "pctLate": 18
+    "estBuyLabel": "$292K",
+    "estSellLabel": "$252K",
+    "pctLate": 29
   },
   "topMembers": [
     {
@@ -304,6 +304,17 @@
       "trades": 6,
       "buys": 3,
       "sells": 3,
+      "estLabel": "$48K",
+      "hasPage": false
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 6,
+      "buys": 5,
+      "sells": 1,
       "estLabel": "$48K",
       "hasPage": false
     },
@@ -394,17 +405,6 @@
       "sells": 1,
       "estLabel": "$150K",
       "hasPage": false
-    },
-    {
-      "name": "Ritchie Torres",
-      "slug": "ritchie-torres",
-      "party": "D",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
     }
   ],
   "trades": [
@@ -431,6 +431,18 @@
       "filedDate": "2026-09-18",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035480.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-09-04",
+      "filedDate": "2026-12-22",
+      "daysLate": 64,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Donald J. Trump",
@@ -467,6 +479,18 @@
       "filedDate": "2026-07-21",
       "daysLate": 71,
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/fda235b3-bad7-4637-8fa1-053f354d929c/"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-02-12",
+      "filedDate": "2026-12-22",
+      "daysLate": 268,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Julie Johnson",
@@ -637,6 +661,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-06-04",
+      "filedDate": "2026-12-22",
+      "daysLate": 521,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Josh Gottheimer",
       "memberSlug": "josh-gottheimer",
       "hasPage": true,
@@ -671,57 +707,21 @@
       "filedDate": "2025-05-06",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030295.pdf"
-    },
-    {
-      "member": "Julia Letlow",
-      "memberSlug": "julia-letlow",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-28",
-      "filedDate": "2026-01-13",
-      "daysLate": 215,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20030977.pdf"
-    },
-    {
-      "member": "Josh Gottheimer",
-      "memberSlug": "josh-gottheimer",
-      "hasPage": true,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-17",
-      "filedDate": "2025-05-14",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030338.pdf"
-    },
-    {
-      "member": "Jefferson Shreve",
-      "memberSlug": "jefferson-shreve",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$50K – $100K",
-      "txDate": "2025-04-17",
-      "filedDate": "2025-05-08",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded ABBV stock?",
-      "a": "14 members of Congress and 1 executive-branch filer have disclosed 39 ABBV trades since September 2024. The most active is Lisa C. McClain, with 6 trades, followed by Josh Gottheimer and Julia Letlow. Each trade on this page links to the official filing it came from."
+      "a": "15 members of Congress and 1 executive-branch filer have disclosed 45 ABBV trades since August 2023. The most active is Lisa C. McClain, with 6 trades, followed by Lucia Kay Ms McBath and Josh Gottheimer. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling ABBV?",
-      "a": "Of the 39 disclosed ABBV trades, 20 were buys and 19 were sells. By the midpoint of each filed amount bracket, the buying comes to about $252K and the selling to about $244K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 45 disclosed ABBV trades, 25 were buys and 20 were sells. By the midpoint of each filed amount bracket, the buying comes to about $292K and the selling to about $252K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are ABBV trades disclosed?",
-      "a": "18% of the disclosed ABBV trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 5, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "29% of the disclosed ABBV trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 5, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

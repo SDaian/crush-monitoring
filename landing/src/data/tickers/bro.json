@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 72.5,
-    "chg1d": -0.43,
-    "chg1w": 0.1,
-    "chg1m": -0.78,
-    "rsi14": 47.5,
-    "sma50": 72.26,
-    "sma200": 66.79,
-    "ema8": 72.75,
-    "ema21": 73.25,
-    "emaGap": -0.69,
-    "vsSma50": 0.3,
-    "vsSma200": 8.6,
-    "relVol": 0.8,
+    "asOf": "2026-12-24",
+    "price": 74.2,
+    "chg1d": 1.56,
+    "chg1w": 3.97,
+    "chg1m": -2.38,
+    "rsi14": 54.3,
+    "sma50": 72.63,
+    "sma200": 66.84,
+    "ema8": 73.12,
+    "ema21": 73.32,
+    "emaGap": -0.27,
+    "vsSma50": 2.2,
+    "vsSma200": 11.0,
+    "relVol": 0.46,
     "vol1y": 33.2,
     "high52w": 80.86,
     "low52w": 54.38,
-    "rangePos": 68.0,
+    "rangePos": 75.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 72.68
       },
       {
-        "d": "2026-12-22",
-        "c": 72.5
+        "d": "2026-12-24",
+        "c": 74.2
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 39,
-    "members": 10,
-    "congress": 9,
+    "trades": 45,
+    "members": 11,
+    "congress": 10,
     "executive": 1,
-    "whoLabel": "9 members of Congress and 1 executive-branch filer",
-    "buys": 19,
-    "sells": 20,
+    "whoLabel": "10 members of Congress and 1 executive-branch filer",
+    "buys": 24,
+    "sells": 21,
     "other": 0,
     "firstTx": "2025-01-13",
     "lastTx": "2026-08-25",
-    "lastFiling": "2026-09-09",
-    "estBuyLabel": "$152K",
-    "estSellLabel": "$394K",
-    "pctLate": 5
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$192K",
+    "estSellLabel": "$402K",
+    "pctLate": 18
   },
   "topMembers": [
     {
@@ -316,6 +316,17 @@
       "buys": 5,
       "sells": 4,
       "estLabel": "$72K",
+      "hasPage": false
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 6,
+      "buys": 5,
+      "sells": 1,
+      "estLabel": "$48K",
       "hasPage": false
     },
     {
@@ -394,17 +405,6 @@
       "sells": 0,
       "estLabel": "$8K",
       "hasPage": true
-    },
-    {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$8K",
-      "hasPage": false
     }
   ],
   "trades": [
@@ -601,6 +601,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033604.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-11-19",
+      "filedDate": "2026-12-22",
+      "daysLate": 353,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Gilbert Ray Cisneros, Jr.",
       "memberSlug": "gilbert-ray-cisneros-jr",
       "hasPage": true,
@@ -695,33 +707,21 @@
       "filedDate": "2025-11-18",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033491.pdf"
-    },
-    {
-      "member": "Byron Donalds",
-      "memberSlug": "byron-donalds",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-10-09",
-      "filedDate": "2025-11-18",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033491.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded BRO stock?",
-      "a": "9 members of Congress and 1 executive-branch filer have disclosed 39 BRO trades since January 2025. The most active is April McClain Delaney, with 14 trades, followed by Byron Donalds and Lisa C. McClain. Each trade on this page links to the official filing it came from."
+      "a": "10 members of Congress and 1 executive-branch filer have disclosed 45 BRO trades since January 2025. The most active is April McClain Delaney, with 14 trades, followed by Byron Donalds and Lucia Kay Ms McBath. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling BRO?",
-      "a": "Of the 39 disclosed BRO trades, 19 were buys and 20 were sells. By the midpoint of each filed amount bracket, the buying comes to about $152K and the selling to about $394K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 45 disclosed BRO trades, 24 were buys and 21 were sells. By the midpoint of each filed amount bracket, the buying comes to about $192K and the selling to about $402K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are BRO trades disclosed?",
-      "a": "5% of the disclosed BRO trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Aug 25, 2026, and the newest filing arrived on Sep 9, 2026."
+      "a": "18% of the disclosed BRO trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Aug 25, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

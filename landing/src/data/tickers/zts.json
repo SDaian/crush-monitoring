@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 82.76,
-    "chg1d": 1.32,
-    "chg1w": 6.62,
-    "chg1m": 4.61,
-    "rsi14": 55.3,
-    "sma50": 80.92,
-    "sma200": 85.58,
-    "ema8": 80.71,
-    "ema21": 80.77,
-    "emaGap": -0.08,
-    "vsSma50": 2.3,
-    "vsSma200": -3.3,
-    "relVol": 0.87,
-    "vol1y": 40.2,
+    "asOf": "2026-12-24",
+    "price": 84.35,
+    "chg1d": 1.74,
+    "chg1w": 7.18,
+    "chg1m": 3.54,
+    "rsi14": 59.0,
+    "sma50": 81.28,
+    "sma200": 85.21,
+    "ema8": 81.9,
+    "ema21": 81.27,
+    "emaGap": 0.77,
+    "vsSma50": 3.8,
+    "vsSma200": -1.0,
+    "relVol": 0.3,
+    "vol1y": 40.3,
     "high52w": 131.1,
     "low52w": 69.1,
-    "rangePos": 22.0,
+    "rangePos": 25.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,22 +236,22 @@
         "c": 80.33
       },
       {
-        "d": "2026-12-22",
-        "c": 82.76
+        "d": "2026-12-24",
+        "c": 84.35
       }
     ],
     "signals": [],
     "score": {
       "label": "Hold",
       "buys": 3,
-      "sells": 3,
-      "holds": 1,
-      "ratio": 0.0
+      "sells": 2,
+      "holds": 2,
+      "ratio": 0.143
     },
     "votes": {
       "ema_cross": {
-        "vote": -1,
-        "muted": false
+        "vote": 0,
+        "muted": true
       },
       "vs_sma50": {
         "vote": 1,
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 33,
-    "members": 11,
-    "congress": 10,
+    "trades": 41,
+    "members": 12,
+    "congress": 11,
     "executive": 1,
-    "whoLabel": "10 members of Congress and 1 executive-branch filer",
-    "buys": 13,
-    "sells": 20,
+    "whoLabel": "11 members of Congress and 1 executive-branch filer",
+    "buys": 17,
+    "sells": 24,
     "other": 0,
-    "firstTx": "2024-12-11",
+    "firstTx": "2022-03-14",
     "lastTx": "2026-10-21",
-    "lastFiling": "2026-11-16",
-    "estBuyLabel": "$220K",
-    "estSellLabel": "$283K",
-    "pctLate": 9
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$252K",
+    "estSellLabel": "$315K",
+    "pctLate": 27
   },
   "topMembers": [
     {
@@ -306,6 +306,17 @@
       "sells": 4,
       "estLabel": "$72K",
       "hasPage": true
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 8,
+      "buys": 4,
+      "sells": 4,
+      "estLabel": "$64K",
+      "hasPage": false
     },
     {
       "name": "Jefferson Shreve",
@@ -387,17 +398,6 @@
     {
       "name": "Greg Landsman",
       "slug": "greg-landsman",
-      "party": "D",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$8K",
-      "hasPage": false
-    },
-    {
-      "name": "Rick Larsen",
-      "slug": "rick-larsen",
       "party": "D",
       "chamber": "House",
       "trades": 1,
@@ -713,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded ZTS stock?",
-      "a": "10 members of Congress and 1 executive-branch filer have disclosed 33 ZTS trades since December 2024. The most active is Gilbert Ray Cisneros, Jr., with 9 trades, followed by Jefferson Shreve and Byron Donalds. Each trade on this page links to the official filing it came from."
+      "a": "11 members of Congress and 1 executive-branch filer have disclosed 41 ZTS trades since March 2022. The most active is Gilbert Ray Cisneros, Jr., with 9 trades, followed by Lucia Kay Ms McBath and Jefferson Shreve. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling ZTS?",
-      "a": "Of the 33 disclosed ZTS trades, 13 were buys and 20 were sells. By the midpoint of each filed amount bracket, the buying comes to about $220K and the selling to about $283K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 41 disclosed ZTS trades, 17 were buys and 24 were sells. By the midpoint of each filed amount bracket, the buying comes to about $252K and the selling to about $315K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are ZTS trades disclosed?",
-      "a": "9% of the disclosed ZTS trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 21, 2026, and the newest filing arrived on Nov 16, 2026."
+      "a": "27% of the disclosed ZTS trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 21, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

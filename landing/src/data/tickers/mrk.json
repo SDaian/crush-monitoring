@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 136.19,
-    "chg1d": 0.08,
-    "chg1w": 0.18,
-    "chg1m": 1.85,
-    "rsi14": 41.3,
-    "sma50": 142.73,
-    "sma200": 131.25,
-    "ema8": 137.16,
-    "ema21": 139.27,
-    "emaGap": -1.51,
-    "vsSma50": -4.6,
-    "vsSma200": 3.8,
-    "relVol": 0.86,
-    "vol1y": 29.4,
+    "asOf": "2026-12-24",
+    "price": 138.86,
+    "chg1d": 0.71,
+    "chg1w": 0.7,
+    "chg1m": -1.91,
+    "rsi14": 48.0,
+    "sma50": 142.48,
+    "sma200": 131.47,
+    "ema8": 137.66,
+    "ema21": 139.12,
+    "emaGap": -1.05,
+    "vsSma50": -2.5,
+    "vsSma200": 5.6,
+    "relVol": 0.32,
+    "vol1y": 29.3,
     "high52w": 156.45,
-    "low52w": 104.72,
-    "rangePos": 61.0,
+    "low52w": 105.26,
+    "rangePos": 66.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,17 +236,17 @@
         "c": 136.02
       },
       {
-        "d": "2026-12-22",
-        "c": 136.19
+        "d": "2026-12-24",
+        "c": 138.86
       }
     ],
     "signals": [],
     "score": {
-      "label": "Buy",
-      "buys": 4,
-      "sells": 1,
+      "label": "Hold",
+      "buys": 3,
+      "sells": 2,
       "holds": 2,
-      "ratio": 0.429
+      "ratio": 0.143
     },
     "votes": {
       "ema_cross": {
@@ -270,7 +270,7 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       },
       "chg_1w": {
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 47,
-    "members": 19,
-    "congress": 19,
+    "trades": 62,
+    "members": 20,
+    "congress": 20,
     "executive": 0,
-    "whoLabel": "19 members of Congress",
-    "buys": 20,
-    "sells": 27,
+    "whoLabel": "20 members of Congress",
+    "buys": 30,
+    "sells": 32,
     "other": 0,
-    "firstTx": "2024-08-07",
+    "firstTx": "2019-08-23",
     "lastTx": "2026-11-06",
-    "lastFiling": "2026-12-01",
-    "estBuyLabel": "$283K",
-    "estSellLabel": "$388K",
-    "pctLate": 15
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$363K",
+    "estSellLabel": "$428K",
+    "pctLate": 35
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 15,
+      "buys": 10,
+      "sells": 5,
+      "estLabel": "$120K",
+      "hasPage": false
+    },
     {
       "name": "Gilbert Ray Cisneros, Jr.",
       "slug": "gilbert-ray-cisneros-jr",
@@ -394,17 +405,6 @@
       "sells": 1,
       "estLabel": "$16K",
       "hasPage": false
-    },
-    {
-      "name": "Byron Donalds",
-      "slug": "byron-donalds",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 0,
-      "sells": 2,
-      "estLabel": "$16K",
-      "hasPage": false
     }
   ],
   "trades": [
@@ -419,6 +419,18 @@
       "filedDate": "2026-12-01",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-10-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 8,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Harriet M. Hageman",
@@ -467,6 +479,30 @@
       "filedDate": "2026-09-09",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035411.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-07-22",
+      "filedDate": "2026-12-22",
+      "daysLate": 108,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-05-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 177,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Harriet M. Hageman",
@@ -529,6 +565,30 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033789.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-12-02",
+      "filedDate": "2026-12-22",
+      "daysLate": 340,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-11-19",
+      "filedDate": "2026-12-22",
+      "daysLate": 353,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Gilbert Ray Cisneros, Jr.",
       "memberSlug": "gilbert-ray-cisneros-jr",
       "hasPage": true,
@@ -565,6 +625,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032211.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-09-17",
+      "filedDate": "2026-12-22",
+      "daysLate": 416,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Marjorie Taylor Greene",
       "memberSlug": "marjorie-taylor-greene",
       "hasPage": true,
@@ -587,6 +659,18 @@
       "filedDate": "2025-09-11",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032066.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-08-07",
+      "filedDate": "2026-12-22",
+      "daysLate": 457,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Gilbert Ray Cisneros, Jr.",
@@ -623,105 +707,21 @@
       "filedDate": "2025-08-20",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030930.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-06-24",
-      "filedDate": "2025-08-13",
-      "daysLate": 5,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf"
-    },
-    {
-      "member": "Scott Franklin",
-      "memberSlug": "scott-franklin",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-06-16",
-      "filedDate": "2025-07-14",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030670.pdf"
-    },
-    {
-      "member": "Julie Johnson",
-      "memberSlug": "julie-johnson",
-      "hasPage": false,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-06-13",
-      "filedDate": "2025-07-14",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030647.pdf"
-    },
-    {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-05-30",
-      "filedDate": "2025-06-06",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030461.pdf"
-    },
-    {
-      "member": "Robert P. Bresnahan, Jr.",
-      "memberSlug": "robert-p-bresnahan-jr",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-05-15",
-      "filedDate": "2025-05-31",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030433.pdf"
-    },
-    {
-      "member": "Marjorie Taylor Greene",
-      "memberSlug": "marjorie-taylor-greene",
-      "hasPage": true,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-05-05",
-      "filedDate": "2025-05-06",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030295.pdf"
-    },
-    {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-29",
-      "filedDate": "2025-05-06",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030288.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded MRK stock?",
-      "a": "19 members of Congress have disclosed 47 MRK trades since August 2024. The most active is Gilbert Ray Cisneros, Jr., with 8 trades, followed by Julie Johnson and Robert P. Bresnahan, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "20 members of Congress have disclosed 62 MRK trades since August 2019. The most active is Lucia Kay Ms McBath, with 15 trades, followed by Gilbert Ray Cisneros, Jr. and Julie Johnson. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling MRK?",
-      "a": "Of the 47 disclosed MRK trades, 20 were buys and 27 were sells. By the midpoint of each filed amount bracket, the buying comes to about $283K and the selling to about $388K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 62 disclosed MRK trades, 30 were buys and 32 were sells. By the midpoint of each filed amount bracket, the buying comes to about $363K and the selling to about $428K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are MRK trades disclosed?",
-      "a": "15% of the disclosed MRK trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
+      "a": "35% of the disclosed MRK trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

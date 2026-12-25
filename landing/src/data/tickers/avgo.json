@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 388.94,
-    "chg1d": -2.71,
-    "chg1w": 11.14,
-    "chg1m": 27.77,
-    "rsi14": 64.4,
-    "sma50": 336.22,
-    "sma200": 368.81,
-    "ema8": 373.75,
-    "ema21": 352.24,
-    "emaGap": 6.11,
-    "vsSma50": 15.7,
-    "vsSma200": 5.5,
-    "relVol": 0.69,
+    "asOf": "2026-12-24",
+    "price": 398.38,
+    "chg1d": -0.32,
+    "chg1w": 2.4,
+    "chg1m": 32.32,
+    "rsi14": 66.3,
+    "sma50": 338.11,
+    "sma200": 369.38,
+    "ema8": 383.7,
+    "ema21": 360.35,
+    "emaGap": 6.48,
+    "vsSma50": 17.8,
+    "vsSma200": 7.9,
+    "relVol": 0.29,
     "vol1y": 50.0,
     "high52w": 481.57,
     "low52w": 291.53,
-    "rangePos": 51.0,
+    "rangePos": 56.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 391.05
       },
       {
-        "d": "2026-12-22",
-        "c": 388.94
+        "d": "2026-12-24",
+        "c": 398.38
       }
     ],
     "signals": [],
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 98,
-    "members": 26,
-    "congress": 25,
+    "trades": 123,
+    "members": 27,
+    "congress": 26,
     "executive": 1,
-    "whoLabel": "25 members of Congress and 1 executive-branch filer",
-    "buys": 55,
-    "sells": 43,
+    "whoLabel": "26 members of Congress and 1 executive-branch filer",
+    "buys": 70,
+    "sells": 53,
     "other": 0,
-    "firstTx": "2024-09-26",
+    "firstTx": "2019-08-23",
     "lastTx": "2026-12-11",
-    "lastFiling": "2026-12-21",
-    "estBuyLabel": "$3.8M",
-    "estSellLabel": "$1.0M",
-    "pctLate": 16
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$4.0M",
+    "estSellLabel": "$1.1M",
+    "pctLate": 33
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 25,
+      "buys": 15,
+      "sells": 10,
+      "estLabel": "$200K",
+      "hasPage": false
+    },
     {
       "name": "David J. Taylor",
       "slug": "david-j-taylor",
@@ -394,17 +405,6 @@
       "sells": 0,
       "estLabel": "$57K",
       "hasPage": false
-    },
-    {
-      "name": "Julia Letlow",
-      "slug": "julia-letlow",
-      "party": "R",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 1,
-      "sells": 3,
-      "estLabel": "$32K",
-      "hasPage": false
     }
   ],
   "trades": [
@@ -457,6 +457,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-10-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 8,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "John J. McGuire III",
       "memberSlug": "john-j-mcguire-iii",
       "hasPage": true,
@@ -491,6 +503,30 @@
       "filedDate": "2026-10-12",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035622.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-09-09",
+      "filedDate": "2026-12-22",
+      "daysLate": 59,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-09-04",
+      "filedDate": "2026-12-22",
+      "daysLate": 64,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "David J. Taylor",
@@ -565,6 +601,30 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-06-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 130,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-06-09",
+      "filedDate": "2026-12-22",
+      "daysLate": 151,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Donald J. Trump",
       "memberSlug": "donald-j-trump",
       "hasPage": true,
@@ -575,6 +635,30 @@
       "filedDate": "2026-06-25",
       "daysLate": 0,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F9CA13B970439E8F85258E27002DDF15/$FILE/Donald-J-Trump-06.25.2026-278T%20%282%29.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-05-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 177,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-05-12",
+      "filedDate": "2026-12-22",
+      "daysLate": 179,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Harriet M. Hageman",
@@ -623,105 +707,21 @@
       "filedDate": "2026-05-07",
       "daysLate": 0,
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/029f67f3-121a-406c-bddf-a9a7e7d6267b/"
-    },
-    {
-      "member": "Jared Moskowitz",
-      "memberSlug": "jared-moskowitz",
-      "hasPage": false,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-03-31",
-      "filedDate": "2026-04-30",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034274.pdf"
-    },
-    {
-      "member": "Alan Armstrong",
-      "memberSlug": "alan-armstrong",
-      "hasPage": true,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2026-03-27",
-      "filedDate": "2026-07-21",
-      "daysLate": 71,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/fda235b3-bad7-4637-8fa1-053f354d929c/"
-    },
-    {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-03-25",
-      "filedDate": "2026-04-07",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034285.pdf"
-    },
-    {
-      "member": "Donald J. Trump",
-      "memberSlug": "donald-j-trump",
-      "hasPage": true,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$250K – $500K",
-      "txDate": "2026-03-02",
-      "filedDate": "2026-05-08",
-      "daysLate": 22,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T%282%29.pdf"
-    },
-    {
-      "member": "David J. Taylor",
-      "memberSlug": "david-j-taylor",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-02-26",
-      "filedDate": "2026-03-06",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034138.pdf"
-    },
-    {
-      "member": "Julia Letlow",
-      "memberSlug": "julia-letlow",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-02-12",
-      "filedDate": "2026-03-12",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034106.pdf"
-    },
-    {
-      "member": "Shelley Moore Capito",
-      "memberSlug": "shelley-moore-capito",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-02-09",
-      "filedDate": "2026-03-04",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/29828a0d-22e7-4acf-b0e4-2a340947b79e/"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded AVGO stock?",
-      "a": "25 members of Congress and 1 executive-branch filer have disclosed 98 AVGO trades since September 2024. The most active is David J. Taylor, with 12 trades, followed by Jared Moskowitz and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "26 members of Congress and 1 executive-branch filer have disclosed 123 AVGO trades since August 2019. The most active is Lucia Kay Ms McBath, with 25 trades, followed by David J. Taylor and Jared Moskowitz. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling AVGO?",
-      "a": "Of the 98 disclosed AVGO trades, 55 were buys and 43 were sells. By the midpoint of each filed amount bracket, the buying comes to about $3.8M and the selling to about $1.0M. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 123 disclosed AVGO trades, 70 were buys and 53 were sells. By the midpoint of each filed amount bracket, the buying comes to about $4.0M and the selling to about $1.1M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are AVGO trades disclosed?",
-      "a": "16% of the disclosed AVGO trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 21, 2026."
+      "a": "33% of the disclosed AVGO trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

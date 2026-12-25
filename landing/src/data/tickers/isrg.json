@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 431.72,
-    "chg1d": 0.42,
-    "chg1w": 7.45,
-    "chg1m": 8.19,
-    "rsi14": 56.0,
-    "sma50": 430.23,
-    "sma200": 419.51,
-    "ema8": 418.9,
-    "ema21": 419.06,
-    "emaGap": -0.04,
-    "vsSma50": 0.3,
-    "vsSma200": 2.9,
-    "relVol": 0.82,
+    "asOf": "2026-12-24",
+    "price": 438.28,
+    "chg1d": 0.52,
+    "chg1w": 6.84,
+    "chg1m": 0.88,
+    "rsi14": 58.9,
+    "sma50": 430.87,
+    "sma200": 418.98,
+    "ema8": 426.16,
+    "ema21": 422.21,
+    "emaGap": 0.94,
+    "vsSma50": 1.7,
+    "vsSma200": 4.6,
+    "relVol": 0.33,
     "vol1y": 36.8,
     "high52w": 592.85,
     "low52w": 332.02,
-    "rangePos": 38.0,
+    "rangePos": 41.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,29 +236,22 @@
         "c": 417.49
       },
       {
-        "d": "2026-12-22",
-        "c": 431.72
+        "d": "2026-12-24",
+        "c": 438.28
       }
     ],
-    "signals": [
-      {
-        "type": "reclaim_sma50",
-        "asof": "2026-12-22",
-        "label": "Reclaimed the 50-day average",
-        "dir": "bull"
-      }
-    ],
+    "signals": [],
     "score": {
       "label": "Strong Buy",
-      "buys": 5,
+      "buys": 6,
       "sells": 0,
-      "holds": 2,
-      "ratio": 0.714
+      "holds": 1,
+      "ratio": 0.857
     },
     "votes": {
       "ema_cross": {
-        "vote": 0,
-        "muted": true
+        "vote": 1,
+        "muted": false
       },
       "vs_sma50": {
         "vote": 1,
@@ -287,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 27,
-    "members": 11,
-    "congress": 10,
+    "trades": 32,
+    "members": 12,
+    "congress": 11,
     "executive": 1,
-    "whoLabel": "10 members of Congress and 1 executive-branch filer",
-    "buys": 12,
-    "sells": 15,
+    "whoLabel": "11 members of Congress and 1 executive-branch filer",
+    "buys": 15,
+    "sells": 17,
     "other": 0,
-    "firstTx": "2024-12-11",
+    "firstTx": "2019-08-23",
     "lastTx": "2026-11-06",
-    "lastFiling": "2026-12-01",
-    "estBuyLabel": "$212K",
-    "estSellLabel": "$169K",
-    "pctLate": 15
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$236K",
+    "estSellLabel": "$185K",
+    "pctLate": 28
   },
   "topMembers": [
     {
@@ -313,6 +306,17 @@
       "sells": 6,
       "estLabel": "$48K",
       "hasPage": true
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 5,
+      "buys": 3,
+      "sells": 2,
+      "estLabel": "$40K",
+      "hasPage": false
     },
     {
       "name": "Gilbert Ray Cisneros, Jr.",
@@ -399,17 +403,6 @@
       "trades": 1,
       "buys": 1,
       "sells": 0,
-      "estLabel": "$8K",
-      "hasPage": false
-    },
-    {
-      "name": "Julie Johnson",
-      "slug": "julie-johnson",
-      "party": "D",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
       "estLabel": "$8K",
       "hasPage": false
     }
@@ -720,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded ISRG stock?",
-      "a": "10 members of Congress and 1 executive-branch filer have disclosed 27 ISRG trades since December 2024. The most active is Josh Gottheimer, with 6 trades, followed by Gilbert Ray Cisneros, Jr. and Lisa C. McClain. Each trade on this page links to the official filing it came from."
+      "a": "11 members of Congress and 1 executive-branch filer have disclosed 32 ISRG trades since August 2019. The most active is Josh Gottheimer, with 6 trades, followed by Lucia Kay Ms McBath and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling ISRG?",
-      "a": "Of the 27 disclosed ISRG trades, 12 were buys and 15 were sells. By the midpoint of each filed amount bracket, the buying comes to about $212K and the selling to about $169K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 32 disclosed ISRG trades, 15 were buys and 17 were sells. By the midpoint of each filed amount bracket, the buying comes to about $236K and the selling to about $185K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are ISRG trades disclosed?",
-      "a": "15% of the disclosed ISRG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 1, 2026."
+      "a": "28% of the disclosed ISRG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

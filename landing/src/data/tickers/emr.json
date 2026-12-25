@@ -12,24 +12,24 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 161.89,
-    "chg1d": -0.44,
-    "chg1w": 7.69,
-    "chg1m": 7.26,
-    "rsi14": 51.9,
-    "sma50": 162.3,
-    "sma200": 149.26,
-    "ema8": 159.94,
-    "ema21": 160.3,
-    "emaGap": -0.22,
-    "vsSma50": -0.2,
-    "vsSma200": 8.5,
-    "relVol": 0.5,
+    "asOf": "2026-12-24",
+    "price": 164.39,
+    "chg1d": -0.01,
+    "chg1w": 3.2,
+    "chg1m": 4.72,
+    "rsi14": 55.0,
+    "sma50": 162.38,
+    "sma200": 149.51,
+    "ema8": 161.7,
+    "ema21": 161.01,
+    "emaGap": 0.43,
+    "vsSma50": 1.2,
+    "vsSma200": 10.0,
+    "relVol": 0.26,
     "vol1y": 33.7,
     "high52w": 170.74,
     "low52w": 123.3,
-    "rangePos": 81.0,
+    "rangePos": 87.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,32 +236,25 @@
         "c": 162.52
       },
       {
-        "d": "2026-12-22",
-        "c": 161.89
+        "d": "2026-12-24",
+        "c": 164.39
       }
     ],
-    "signals": [
-      {
-        "type": "lose_sma50",
-        "asof": "2026-12-22",
-        "label": "Lost the 50-day average",
-        "dir": "bear"
-      }
-    ],
+    "signals": [],
     "score": {
-      "label": "Buy",
-      "buys": 4,
-      "sells": 1,
-      "holds": 2,
-      "ratio": 0.429
+      "label": "Strong Buy",
+      "buys": 6,
+      "sells": 0,
+      "holds": 1,
+      "ratio": 0.857
     },
     "votes": {
       "ema_cross": {
-        "vote": 0,
-        "muted": true
+        "vote": 1,
+        "muted": false
       },
       "vs_sma50": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       },
       "vs_sma200": {
@@ -287,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 16,
-    "members": 8,
-    "congress": 8,
+    "trades": 20,
+    "members": 9,
+    "congress": 9,
     "executive": 0,
-    "whoLabel": "8 members of Congress",
-    "buys": 7,
-    "sells": 9,
+    "whoLabel": "9 members of Congress",
+    "buys": 10,
+    "sells": 10,
     "other": 0,
     "firstTx": "2023-03-15",
-    "lastTx": "2026-09-17",
-    "lastFiling": "2026-10-13",
-    "estBuyLabel": "$56K",
-    "estSellLabel": "$121K",
-    "pctLate": 31
+    "lastTx": "2026-10-05",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$80K",
+    "estSellLabel": "$129K",
+    "pctLate": 45
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 4,
+      "buys": 3,
+      "sells": 1,
+      "estLabel": "$32K",
+      "hasPage": false
+    },
     {
       "name": "Kevin Hern",
       "slug": "kevin-hern",
@@ -394,6 +398,18 @@
   ],
   "trades": [
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-10-05",
+      "filedDate": "2026-12-22",
+      "daysLate": 33,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Kevin Hern",
       "memberSlug": "kevin-hern",
       "hasPage": false,
@@ -442,6 +458,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035204.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-04-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 207,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Alan Armstrong",
       "memberSlug": "alan-armstrong",
       "hasPage": true,
@@ -478,6 +506,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032211.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-07-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 481,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Val T. Hoyle",
       "memberSlug": "val-t-hoyle",
       "hasPage": false,
@@ -500,6 +540,18 @@
       "filedDate": "2025-08-20",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030930.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-07-03",
+      "filedDate": "2026-12-22",
+      "daysLate": 492,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Bruce Westerman",
@@ -586,19 +638,19 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030699.pdf"
     }
   ],
-  "tradesShown": 16,
+  "tradesShown": 20,
   "faq": [
     {
       "q": "Who in Congress has traded EMR stock?",
-      "a": "8 members of Congress have disclosed 16 EMR trades since March 2023. The most active is Kevin Hern, with 3 trades, followed by Richard McCormick and Bruce Westerman. Each trade on this page links to the official filing it came from."
+      "a": "9 members of Congress have disclosed 20 EMR trades since March 2023. The most active is Lucia Kay Ms McBath, with 4 trades, followed by Kevin Hern and Richard McCormick. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling EMR?",
-      "a": "Of the 16 disclosed EMR trades, 7 were buys and 9 were sells. By the midpoint of each filed amount bracket, the buying comes to about $56K and the selling to about $121K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 20 disclosed EMR trades, 10 were buys and 10 were sells. By the midpoint of each filed amount bracket, the buying comes to about $80K and the selling to about $129K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are EMR trades disclosed?",
-      "a": "31% of the disclosed EMR trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Sep 17, 2026, and the newest filing arrived on Oct 13, 2026."
+      "a": "45% of the disclosed EMR trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 5, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

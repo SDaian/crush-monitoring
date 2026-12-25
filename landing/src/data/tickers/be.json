@@ -12,24 +12,24 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 207.01,
-    "chg1d": -1.76,
-    "chg1w": 16.19,
-    "chg1m": 45.38,
-    "rsi14": 54.1,
-    "sma50": 199.06,
-    "sma200": 227.92,
-    "ema8": 201.49,
-    "ema21": 196.33,
-    "emaGap": 2.63,
-    "vsSma50": 4.0,
-    "vsSma200": -9.2,
-    "relVol": 0.56,
-    "vol1y": 110.4,
+    "asOf": "2026-12-24",
+    "price": 212.42,
+    "chg1d": -2.34,
+    "chg1w": 0.1,
+    "chg1m": 35.81,
+    "rsi14": 55.4,
+    "sma50": 197.61,
+    "sma200": 228.5,
+    "ema8": 206.69,
+    "ema21": 199.54,
+    "emaGap": 3.58,
+    "vsSma50": 7.5,
+    "vsSma200": -7.0,
+    "relVol": 0.33,
+    "vol1y": 110.5,
     "high52w": 345.85,
     "low52w": 86.89,
-    "rangePos": 46.0,
+    "rangePos": 48.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 212.87
       },
       {
-        "d": "2026-12-22",
-        "c": 207.01
+        "d": "2026-12-24",
+        "c": 212.42
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 13,
-    "members": 4,
-    "congress": 3,
+    "trades": 14,
+    "members": 5,
+    "congress": 4,
     "executive": 1,
-    "whoLabel": "3 members of Congress and 1 executive-branch filer",
-    "buys": 9,
+    "whoLabel": "4 members of Congress and 1 executive-branch filer",
+    "buys": 10,
     "sells": 4,
     "other": 0,
     "firstTx": "2024-07-15",
     "lastTx": "2026-11-20",
-    "lastFiling": "2026-12-15",
+    "lastFiling": "2026-12-22",
     "estBuyLabel": "$7.5M",
     "estSellLabel": "$32K",
-    "pctLate": 8
+    "pctLate": 14
   },
   "topMembers": [
     {
@@ -339,6 +339,17 @@
       "sells": 1,
       "estLabel": "$8K",
       "hasPage": true
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": false
     }
   ],
   "trades": [
@@ -413,6 +424,18 @@
       "filedDate": "2026-08-21",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035143.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-07-07",
+      "filedDate": "2026-12-22",
+      "daysLate": 123,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Donald J. Trump",
@@ -499,19 +522,19 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030902.pdf"
     }
   ],
-  "tradesShown": 13,
+  "tradesShown": 14,
   "faq": [
     {
       "q": "Who in Congress has traded BE stock?",
-      "a": "3 members of Congress and 1 executive-branch filer have disclosed 13 BE trades since July 2024. The most active is Gilbert Ray Cisneros, Jr., with 7 trades, followed by Nancy Pelosi and Austin Scott. Each trade on this page links to the official filing it came from."
+      "a": "4 members of Congress and 1 executive-branch filer have disclosed 14 BE trades since July 2024. The most active is Gilbert Ray Cisneros, Jr., with 7 trades, followed by Nancy Pelosi and Austin Scott. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling BE?",
-      "a": "Of the 13 disclosed BE trades, 9 were buys and 4 were sells. By the midpoint of each filed amount bracket, the buying comes to about $7.5M and the selling to about $32K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 14 disclosed BE trades, 10 were buys and 4 were sells. By the midpoint of each filed amount bracket, the buying comes to about $7.5M and the selling to about $32K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are BE trades disclosed?",
-      "a": "8% of the disclosed BE trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 15, 2026."
+      "a": "14% of the disclosed BE trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

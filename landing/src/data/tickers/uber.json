@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 60.92,
-    "chg1d": 0.83,
-    "chg1w": 5.75,
-    "chg1m": -4.02,
-    "rsi14": 40.8,
-    "sma50": 65.9,
-    "sma200": 71.26,
-    "ema8": 60.3,
-    "ema21": 62.23,
-    "emaGap": -3.09,
-    "vsSma50": -7.6,
-    "vsSma200": -14.5,
-    "relVol": 0.76,
-    "vol1y": 34.2,
+    "asOf": "2026-12-24",
+    "price": 61.67,
+    "chg1d": 0.74,
+    "chg1w": 4.65,
+    "chg1m": -4.68,
+    "rsi14": 44.6,
+    "sma50": 65.55,
+    "sma200": 71.14,
+    "ema8": 60.77,
+    "ema21": 62.09,
+    "emaGap": -2.14,
+    "vsSma50": -5.9,
+    "vsSma200": -13.3,
+    "relVol": 0.3,
+    "vol1y": 34.1,
     "high52w": 87.59,
     "low52w": 57.61,
-    "rangePos": 11.0,
+    "rangePos": 14.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 59.83
       },
       {
-        "d": "2026-12-22",
-        "c": 60.92
+        "d": "2026-12-24",
+        "c": 61.67
       }
     ],
     "signals": [],
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 45,
-    "members": 17,
-    "congress": 17,
+    "trades": 68,
+    "members": 18,
+    "congress": 18,
     "executive": 0,
-    "whoLabel": "17 members of Congress",
-    "buys": 22,
-    "sells": 23,
+    "whoLabel": "18 members of Congress",
+    "buys": 35,
+    "sells": 33,
     "other": 0,
-    "firstTx": "2024-10-29",
+    "firstTx": "2022-03-14",
     "lastTx": "2026-10-20",
-    "lastFiling": "2026-11-23",
-    "estBuyLabel": "$1.1M",
-    "estSellLabel": "$318K",
-    "pctLate": 13
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$1.2M",
+    "estSellLabel": "$398K",
+    "pctLate": 43
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 23,
+      "buys": 13,
+      "sells": 10,
+      "estLabel": "$184K",
+      "hasPage": false
+    },
     {
       "name": "Gilbert Ray Cisneros, Jr.",
       "slug": "gilbert-ray-cisneros-jr",
@@ -394,17 +405,6 @@
       "sells": 1,
       "estLabel": "$16K",
       "hasPage": false
-    },
-    {
-      "name": "Nancy Pelosi",
-      "slug": "nancy-pelosi",
-      "party": "D",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 1,
-      "sells": 0,
-      "estLabel": "$750K",
-      "hasPage": true
     }
   ],
   "trades": [
@@ -479,6 +479,30 @@
       "filedDate": "2026-06-08",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034713.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-05-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 177,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-04-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 207,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Gilbert Ray Cisneros, Jr.",
@@ -613,6 +637,30 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033616.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-12-02",
+      "filedDate": "2026-12-22",
+      "daysLate": 340,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-11-19",
+      "filedDate": "2026-12-22",
+      "daysLate": 353,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Gilbert Ray Cisneros, Jr.",
       "memberSlug": "gilbert-ray-cisneros-jr",
       "hasPage": true,
@@ -623,6 +671,18 @@
       "filedDate": "2025-12-15",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033619.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-11-12",
+      "filedDate": "2026-12-22",
+      "daysLate": 360,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Lisa C. McClain",
@@ -647,81 +707,21 @@
       "filedDate": "2025-11-21",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-10-30",
-      "filedDate": "2025-11-21",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
-    },
-    {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-10-17",
-      "filedDate": "2025-11-18",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033455.pdf"
-    },
-    {
-      "member": "Val T. Hoyle",
-      "memberSlug": "val-t-hoyle",
-      "hasPage": false,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-09-23",
-      "filedDate": "2025-10-10",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032211.pdf"
-    },
-    {
-      "member": "Cleo Fields",
-      "memberSlug": "cleo-fields",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-09-10",
-      "filedDate": "2025-09-30",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032106.pdf"
-    },
-    {
-      "member": "Val T. Hoyle",
-      "memberSlug": "val-t-hoyle",
-      "hasPage": false,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-08-19",
-      "filedDate": "2025-09-12",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032070.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded UBER stock?",
-      "a": "17 members of Congress have disclosed 45 UBER trades since October 2024. The most active is Gilbert Ray Cisneros, Jr., with 10 trades, followed by Josh Gottheimer and Lisa C. McClain. Each trade on this page links to the official filing it came from."
+      "a": "18 members of Congress have disclosed 68 UBER trades since March 2022. The most active is Lucia Kay Ms McBath, with 23 trades, followed by Gilbert Ray Cisneros, Jr. and Josh Gottheimer. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling UBER?",
-      "a": "Of the 45 disclosed UBER trades, 22 were buys and 23 were sells. By the midpoint of each filed amount bracket, the buying comes to about $1.1M and the selling to about $318K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 68 disclosed UBER trades, 35 were buys and 33 were sells. By the midpoint of each filed amount bracket, the buying comes to about $1.2M and the selling to about $398K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are UBER trades disclosed?",
-      "a": "13% of the disclosed UBER trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 20, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "43% of the disclosed UBER trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 20, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 173.94,
-    "chg1d": 0.51,
-    "chg1w": 1.22,
-    "chg1m": 2.7,
-    "rsi14": 57.1,
-    "sma50": 167.85,
-    "sma200": 151.68,
-    "ema8": 173.43,
-    "ema21": 172.58,
-    "emaGap": 0.5,
-    "vsSma50": 3.6,
-    "vsSma200": 14.7,
-    "relVol": 0.77,
+    "asOf": "2026-12-24",
+    "price": 176.49,
+    "chg1d": 0.78,
+    "chg1w": 2.67,
+    "chg1m": 2.33,
+    "rsi14": 63.2,
+    "sma50": 168.69,
+    "sma200": 151.89,
+    "ema8": 174.4,
+    "ema21": 173.14,
+    "emaGap": 0.73,
+    "vsSma50": 4.6,
+    "vsSma200": 16.2,
+    "relVol": 0.24,
     "vol1y": 20.3,
     "high52w": 177.08,
     "low52w": 138.04,
-    "rangePos": 92.0,
+    "rangePos": 98.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 174.28
       },
       {
-        "d": "2026-12-22",
-        "c": 173.94
+        "d": "2026-12-24",
+        "c": 176.49
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 74,
-    "members": 33,
-    "congress": 32,
+    "trades": 82,
+    "members": 34,
+    "congress": 33,
     "executive": 1,
-    "whoLabel": "32 members of Congress and 1 executive-branch filer",
-    "buys": 36,
-    "sells": 38,
+    "whoLabel": "33 members of Congress and 1 executive-branch filer",
+    "buys": 43,
+    "sells": 39,
     "other": 0,
-    "firstTx": "2024-08-07",
-    "lastTx": "2026-11-24",
-    "lastFiling": "2026-12-04",
-    "estBuyLabel": "$337K",
-    "estSellLabel": "$868K",
-    "pctLate": 18
+    "firstTx": "2019-08-23",
+    "lastTx": "2026-11-25",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$393K",
+    "estSellLabel": "$876K",
+    "pctLate": 24
   },
   "topMembers": [
     {
@@ -305,6 +305,17 @@
       "buys": 11,
       "sells": 5,
       "estLabel": "$128K",
+      "hasPage": false
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 8,
+      "buys": 7,
+      "sells": 1,
+      "estLabel": "$64K",
       "hasPage": false
     },
     {
@@ -394,20 +405,21 @@
       "sells": 2,
       "estLabel": "$83K",
       "hasPage": false
-    },
-    {
-      "name": "Katherine M. Clark",
-      "slug": "katherine-m-clark",
-      "party": "D",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 0,
-      "sells": 2,
-      "estLabel": "$65K",
-      "hasPage": false
     }
   ],
   "trades": [
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-11-25",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
     {
       "member": "David J. Taylor",
       "memberSlug": "david-j-taylor",
@@ -695,33 +707,21 @@
       "filedDate": "2026-03-06",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034138.pdf"
-    },
-    {
-      "member": "John Boozman",
-      "memberSlug": "john-boozman",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-02-26",
-      "filedDate": "2026-03-06",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/2b56957f-6859-43e2-a447-898509c7f142/"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded PG stock?",
-      "a": "32 members of Congress and 1 executive-branch filer have disclosed 74 PG trades since August 2024. The most active is David J. Taylor, with 16 trades, followed by Lloyd Doggett and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "33 members of Congress and 1 executive-branch filer have disclosed 82 PG trades since August 2019. The most active is David J. Taylor, with 16 trades, followed by Lucia Kay Ms McBath and Lloyd Doggett. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling PG?",
-      "a": "Of the 74 disclosed PG trades, 36 were buys and 38 were sells. By the midpoint of each filed amount bracket, the buying comes to about $337K and the selling to about $868K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 82 disclosed PG trades, 43 were buys and 39 were sells. By the midpoint of each filed amount bracket, the buying comes to about $393K and the selling to about $876K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are PG trades disclosed?",
-      "a": "18% of the disclosed PG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 24, 2026, and the newest filing arrived on Dec 4, 2026."
+      "a": "24% of the disclosed PG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 25, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

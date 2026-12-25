@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 113.19,
-    "chg1d": 0.76,
-    "chg1w": 5.62,
-    "chg1m": 6.56,
-    "rsi14": 56.2,
-    "sma50": 108.59,
-    "sma200": 104.52,
-    "ema8": 111.07,
-    "ema21": 111.16,
-    "emaGap": -0.08,
-    "vsSma50": 4.2,
-    "vsSma200": 8.3,
-    "relVol": 0.69,
+    "asOf": "2026-12-24",
+    "price": 115.13,
+    "chg1d": 1.01,
+    "chg1w": 5.47,
+    "chg1m": 3.88,
+    "rsi14": 60.3,
+    "sma50": 109.36,
+    "sma200": 104.66,
+    "ema8": 112.48,
+    "ema21": 111.75,
+    "emaGap": 0.65,
+    "vsSma50": 5.3,
+    "vsSma200": 10.0,
+    "relVol": 0.29,
     "vol1y": 30.4,
     "high52w": 120.0,
     "low52w": 92.05,
-    "rangePos": 76.0,
+    "rangePos": 83.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,22 +236,22 @@
         "c": 109.9
       },
       {
-        "d": "2026-12-22",
-        "c": 113.19
+        "d": "2026-12-24",
+        "c": 115.13
       }
     ],
     "signals": [],
     "score": {
       "label": "Strong Buy",
-      "buys": 5,
+      "buys": 6,
       "sells": 0,
-      "holds": 2,
-      "ratio": 0.714
+      "holds": 1,
+      "ratio": 0.857
     },
     "votes": {
       "ema_cross": {
-        "vote": 0,
-        "muted": true
+        "vote": 1,
+        "muted": false
       },
       "vs_sma50": {
         "vote": 1,
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 53,
-    "members": 19,
-    "congress": 18,
+    "trades": 66,
+    "members": 20,
+    "congress": 19,
     "executive": 1,
-    "whoLabel": "18 members of Congress and 1 executive-branch filer",
-    "buys": 21,
-    "sells": 32,
+    "whoLabel": "19 members of Congress and 1 executive-branch filer",
+    "buys": 32,
+    "sells": 34,
     "other": 0,
-    "firstTx": "2024-08-07",
+    "firstTx": "2022-03-14",
     "lastTx": "2026-07-10",
-    "lastFiling": "2026-11-23",
-    "estBuyLabel": "$260K",
-    "estSellLabel": "$421K",
-    "pctLate": 15
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$348K",
+    "estSellLabel": "$437K",
+    "pctLate": 32
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 13,
+      "buys": 11,
+      "sells": 2,
+      "estLabel": "$104K",
+      "hasPage": false
+    },
     {
       "name": "Marjorie Taylor Greene",
       "slug": "marjorie-taylor-greene",
@@ -394,17 +405,6 @@
       "sells": 1,
       "estLabel": "$16K",
       "hasPage": false
-    },
-    {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
     }
   ],
   "trades": [
@@ -419,6 +419,18 @@
       "filedDate": "2026-07-17",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034998.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-05-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 177,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Donald J. Trump",
@@ -505,6 +517,30 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033983.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-12-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 312,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-11-19",
+      "filedDate": "2026-12-22",
+      "daysLate": 353,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Gilbert Ray Cisneros, Jr.",
       "memberSlug": "gilbert-ray-cisneros-jr",
       "hasPage": true,
@@ -515,6 +551,18 @@
       "filedDate": "2025-12-15",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033619.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-11-12",
+      "filedDate": "2026-12-22",
+      "daysLate": 360,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Katie Boyd Britt",
@@ -613,6 +661,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030868.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-08-07",
+      "filedDate": "2026-12-22",
+      "daysLate": 457,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Gilbert Ray Cisneros, Jr.",
       "memberSlug": "gilbert-ray-cisneros-jr",
       "hasPage": true,
@@ -647,81 +707,21 @@
       "filedDate": "2025-08-15",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030924.pdf"
-    },
-    {
-      "member": "Scott Franklin",
-      "memberSlug": "scott-franklin",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-07-22",
-      "filedDate": "2025-07-31",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030778.pdf"
-    },
-    {
-      "member": "Scott Franklin",
-      "memberSlug": "scott-franklin",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-07-22",
-      "filedDate": "2025-07-31",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030778.pdf"
-    },
-    {
-      "member": "Scott Franklin",
-      "memberSlug": "scott-franklin",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$50K – $100K",
-      "txDate": "2025-07-22",
-      "filedDate": "2025-07-31",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030778.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-07-16",
-      "filedDate": "2025-08-13",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-06-17",
-      "filedDate": "2025-08-13",
-      "daysLate": 12,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded UPS stock?",
-      "a": "18 members of Congress and 1 executive-branch filer have disclosed 53 UPS trades since August 2024. The most active is Marjorie Taylor Greene, with 9 trades, followed by Kelly Morrison and Scott Franklin. Each trade on this page links to the official filing it came from."
+      "a": "19 members of Congress and 1 executive-branch filer have disclosed 66 UPS trades since March 2022. The most active is Lucia Kay Ms McBath, with 13 trades, followed by Marjorie Taylor Greene and Kelly Morrison. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling UPS?",
-      "a": "Of the 53 disclosed UPS trades, 21 were buys and 32 were sells. By the midpoint of each filed amount bracket, the buying comes to about $260K and the selling to about $421K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 66 disclosed UPS trades, 32 were buys and 34 were sells. By the midpoint of each filed amount bracket, the buying comes to about $348K and the selling to about $437K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are UPS trades disclosed?",
-      "a": "15% of the disclosed UPS trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Jul 10, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "32% of the disclosed UPS trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Jul 10, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

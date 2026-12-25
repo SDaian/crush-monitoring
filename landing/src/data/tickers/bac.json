@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 46.53,
-    "chg1d": -0.79,
-    "chg1w": 5.25,
-    "chg1m": -1.08,
-    "rsi14": 44.1,
-    "sma50": 48.93,
-    "sma200": 54.18,
-    "ema8": 46.15,
-    "ema21": 46.86,
-    "emaGap": -1.53,
-    "vsSma50": -4.9,
-    "vsSma200": -14.1,
-    "relVol": 0.64,
+    "asOf": "2026-12-24",
+    "price": 47.45,
+    "chg1d": 1.19,
+    "chg1w": 2.91,
+    "chg1m": -2.29,
+    "rsi14": 51.0,
+    "sma50": 48.71,
+    "sma200": 54.17,
+    "ema8": 46.56,
+    "ema21": 46.92,
+    "emaGap": -0.76,
+    "vsSma50": -2.6,
+    "vsSma200": -12.4,
+    "relVol": 0.31,
     "vol1y": 23.1,
     "high52w": 64.81,
     "low52w": 44.21,
-    "rangePos": 11.0,
+    "rangePos": 16.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 46.56
       },
       {
-        "d": "2026-12-22",
-        "c": 46.53
+        "d": "2026-12-24",
+        "c": 47.45
       }
     ],
     "signals": [],
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 31,
-    "members": 16,
-    "congress": 16,
+    "trades": 47,
+    "members": 17,
+    "congress": 17,
     "executive": 0,
-    "whoLabel": "16 members of Congress",
-    "buys": 10,
-    "sells": 21,
+    "whoLabel": "17 members of Congress",
+    "buys": 19,
+    "sells": 28,
     "other": 0,
-    "firstTx": "2024-10-29",
-    "lastTx": "2026-08-27",
-    "lastFiling": "2026-11-23",
-    "estBuyLabel": "$154K",
-    "estSellLabel": "$400K",
-    "pctLate": 35
+    "firstTx": "2019-08-23",
+    "lastTx": "2026-10-20",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$226K",
+    "estSellLabel": "$456K",
+    "pctLate": 57
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 16,
+      "buys": 9,
+      "sells": 7,
+      "estLabel": "$128K",
+      "hasPage": false
+    },
     {
       "name": "Harriet M. Hageman",
       "slug": "harriet-m-hageman",
@@ -394,20 +405,33 @@
       "sells": 0,
       "estLabel": "$33K",
       "hasPage": true
-    },
-    {
-      "name": "George Whitesides",
-      "slug": "george-whitesides",
-      "party": "D",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$33K",
-      "hasPage": false
     }
   ],
   "trades": [
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-10-20",
+      "filedDate": "2026-12-22",
+      "daysLate": 18,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-10-05",
+      "filedDate": "2026-12-22",
+      "daysLate": 33,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
     {
       "member": "Harriet M. Hageman",
       "memberSlug": "harriet-m-hageman",
@@ -481,6 +505,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034694.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-05-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 177,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Harriet M. Hageman",
       "memberSlug": "harriet-m-hageman",
       "hasPage": false,
@@ -503,6 +539,30 @@
       "filedDate": "2026-07-21",
       "daysLate": 71,
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/fda235b3-bad7-4637-8fa1-053f354d929c/"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-02-05",
+      "filedDate": "2026-12-22",
+      "daysLate": 275,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-12-19",
+      "filedDate": "2026-12-22",
+      "daysLate": 323,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Julie Johnson",
@@ -637,91 +697,31 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032070.pdf"
     },
     {
-      "member": "Jefferson Shreve",
-      "memberSlug": "jefferson-shreve",
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
       "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-05-12",
-      "filedDate": "2025-06-22",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030387.pdf"
-    },
-    {
-      "member": "Jefferson Shreve",
-      "memberSlug": "jefferson-shreve",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-05-08",
-      "filedDate": "2025-06-22",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030387.pdf"
-    },
-    {
-      "member": "Marjorie Taylor Greene",
-      "memberSlug": "marjorie-taylor-greene",
-      "hasPage": true,
-      "party": "R",
+      "party": null,
       "side": "BUY",
       "amountBucket": "$1K – $15K",
-      "txDate": "2025-05-05",
-      "filedDate": "2025-05-06",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030295.pdf"
-    },
-    {
-      "member": "Bruce Westerman",
-      "memberSlug": "bruce-westerman",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-21",
-      "filedDate": "2025-05-12",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030332.pdf"
-    },
-    {
-      "member": "John Boozman",
-      "memberSlug": "john-boozman",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-14",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/52c9fa8c-a4fa-4f74-9013-0e1076574cfa/"
-    },
-    {
-      "member": "Robert P. Bresnahan, Jr.",
-      "memberSlug": "robert-p-bresnahan-jr",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-08",
-      "filedDate": "2025-05-08",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030291.pdf"
+      "txDate": "2025-05-21",
+      "filedDate": "2026-12-22",
+      "daysLate": 535,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded BAC stock?",
-      "a": "16 members of Congress have disclosed 31 BAC trades since October 2024. The most active is Harriet M. Hageman, with 4 trades, followed by Lisa C. McClain and Jefferson Shreve. Each trade on this page links to the official filing it came from."
+      "a": "17 members of Congress have disclosed 47 BAC trades since August 2019. The most active is Lucia Kay Ms McBath, with 16 trades, followed by Harriet M. Hageman and Lisa C. McClain. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling BAC?",
-      "a": "Of the 31 disclosed BAC trades, 10 were buys and 21 were sells. By the midpoint of each filed amount bracket, the buying comes to about $154K and the selling to about $400K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 47 disclosed BAC trades, 19 were buys and 28 were sells. By the midpoint of each filed amount bracket, the buying comes to about $226K and the selling to about $456K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are BAC trades disclosed?",
-      "a": "35% of the disclosed BAC trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Aug 27, 2026, and the newest filing arrived on Nov 23, 2026."
+      "a": "57% of the disclosed BAC trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 20, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

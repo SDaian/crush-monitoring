@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 93.28,
-    "chg1d": 0.54,
-    "chg1w": -0.05,
-    "chg1m": -3.83,
-    "rsi14": 43.0,
-    "sma50": 94.94,
-    "sma200": 85.55,
-    "ema8": 93.54,
-    "ema21": 94.48,
-    "emaGap": -1.0,
-    "vsSma50": -1.7,
-    "vsSma200": 9.0,
-    "relVol": 0.76,
+    "asOf": "2026-12-24",
+    "price": 94.07,
+    "chg1d": 0.51,
+    "chg1w": 1.38,
+    "chg1m": -3.64,
+    "rsi14": 47.7,
+    "sma50": 95.05,
+    "sma200": 85.71,
+    "ema8": 93.67,
+    "ema21": 94.37,
+    "emaGap": -0.74,
+    "vsSma50": -1.0,
+    "vsSma200": 9.8,
+    "relVol": 0.38,
     "vol1y": 19.0,
     "high52w": 99.48,
     "low52w": 67.54,
-    "rangePos": 81.0,
+    "rangePos": 83.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,17 +236,17 @@
         "c": 93.38
       },
       {
-        "d": "2026-12-22",
-        "c": 93.28
+        "d": "2026-12-24",
+        "c": 94.07
       }
     ],
     "signals": [],
     "score": {
       "label": "Hold",
-      "buys": 2,
-      "sells": 3,
+      "buys": 3,
+      "sells": 2,
       "holds": 2,
-      "ratio": -0.143
+      "ratio": 0.143
     },
     "votes": {
       "ema_cross": {
@@ -274,26 +274,26 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": -1,
+        "vote": 1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 39,
-    "members": 20,
-    "congress": 19,
+    "trades": 46,
+    "members": 21,
+    "congress": 20,
     "executive": 1,
-    "whoLabel": "19 members of Congress and 1 executive-branch filer",
-    "buys": 23,
-    "sells": 16,
+    "whoLabel": "20 members of Congress and 1 executive-branch filer",
+    "buys": 26,
+    "sells": 20,
     "other": 0,
-    "firstTx": "2024-09-26",
-    "lastTx": "2026-11-27",
-    "lastFiling": "2026-12-21",
-    "estBuyLabel": "$233K",
-    "estSellLabel": "$487K",
-    "pctLate": 18
+    "firstTx": "2019-08-23",
+    "lastTx": "2026-12-17",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$257K",
+    "estSellLabel": "$519K",
+    "pctLate": 28
   },
   "topMembers": [
     {
@@ -311,6 +311,17 @@
       "name": "Lisa C. McClain",
       "slug": "lisa-c-mcclain",
       "party": "R",
+      "chamber": "House",
+      "trades": 6,
+      "buys": 3,
+      "sells": 3,
+      "estLabel": "$48K",
+      "hasPage": false
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
       "chamber": "House",
       "trades": 6,
       "buys": 3,
@@ -352,6 +363,17 @@
       "hasPage": false
     },
     {
+      "name": "Kevin Hern",
+      "slug": "kevin-hern",
+      "party": null,
+      "chamber": "House",
+      "trades": 2,
+      "buys": 1,
+      "sells": 1,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
       "name": "Ritchie Torres",
       "slug": "ritchie-torres",
       "party": "D",
@@ -383,31 +405,21 @@
       "sells": 1,
       "estLabel": "$16K",
       "hasPage": false
-    },
-    {
-      "name": "George Whitesides",
-      "slug": "george-whitesides",
-      "party": "D",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$175K",
-      "hasPage": false
-    },
-    {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
-      "party": "R",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$175K",
-      "hasPage": false
     }
   ],
   "trades": [
+    {
+      "member": "Kevin Hern",
+      "memberSlug": "kevin-hern",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-12-17",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+    },
     {
       "member": "Jared Moskowitz",
       "memberSlug": "jared-moskowitz",
@@ -673,6 +685,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032211.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-07-14",
+      "filedDate": "2026-12-22",
+      "daysLate": 481,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Ritchie Torres",
       "memberSlug": "ritchie-torres",
       "hasPage": false,
@@ -683,45 +707,21 @@
       "filedDate": "2025-08-20",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030930.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-07-10",
-      "filedDate": "2025-08-13",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf"
-    },
-    {
-      "member": "Lloyd Doggett",
-      "memberSlug": "lloyd-doggett",
-      "hasPage": false,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-07-01",
-      "filedDate": "2025-08-04",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030820.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded KO stock?",
-      "a": "19 members of Congress and 1 executive-branch filer have disclosed 39 KO trades since September 2024. The most active is Lloyd Doggett, with 7 trades, followed by Lisa C. McClain and Josh Gottheimer. Each trade on this page links to the official filing it came from."
+      "a": "20 members of Congress and 1 executive-branch filer have disclosed 46 KO trades since August 2019. The most active is Lloyd Doggett, with 7 trades, followed by Lisa C. McClain and Lucia Kay Ms McBath. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling KO?",
-      "a": "Of the 39 disclosed KO trades, 23 were buys and 16 were sells. By the midpoint of each filed amount bracket, the buying comes to about $233K and the selling to about $487K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 46 disclosed KO trades, 26 were buys and 20 were sells. By the midpoint of each filed amount bracket, the buying comes to about $257K and the selling to about $519K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are KO trades disclosed?",
-      "a": "18% of the disclosed KO trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 27, 2026, and the newest filing arrived on Dec 21, 2026."
+      "a": "28% of the disclosed KO trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 17, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

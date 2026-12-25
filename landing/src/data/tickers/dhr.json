@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 237.43,
-    "chg1d": -0.45,
-    "chg1w": 6.98,
-    "chg1m": 7.75,
-    "rsi14": 59.1,
-    "sma50": 229.82,
-    "sma200": 203.3,
-    "ema8": 232.84,
-    "ema21": 230.41,
-    "emaGap": 1.05,
-    "vsSma50": 3.3,
-    "vsSma200": 16.8,
-    "relVol": 0.74,
+    "asOf": "2026-12-24",
+    "price": 239.49,
+    "chg1d": 1.2,
+    "chg1w": 2.28,
+    "chg1m": 4.54,
+    "rsi14": 60.9,
+    "sma50": 230.39,
+    "sma200": 203.73,
+    "ema8": 234.97,
+    "ema21": 231.75,
+    "emaGap": 1.39,
+    "vsSma50": 3.9,
+    "vsSma200": 17.6,
+    "relVol": 0.31,
     "vol1y": 31.2,
     "high52w": 242.05,
     "low52w": 161.91,
-    "rangePos": 94.0,
+    "rangePos": 97.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 233.17
       },
       {
-        "d": "2026-12-22",
-        "c": 237.43
+        "d": "2026-12-24",
+        "c": 239.49
       }
     ],
     "signals": [],
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 30,
-    "members": 17,
-    "congress": 16,
+    "trades": 41,
+    "members": 18,
+    "congress": 17,
     "executive": 1,
-    "whoLabel": "16 members of Congress and 1 executive-branch filer",
-    "buys": 10,
-    "sells": 20,
+    "whoLabel": "17 members of Congress and 1 executive-branch filer",
+    "buys": 17,
+    "sells": 24,
     "other": 0,
     "firstTx": "2015-05-08",
     "lastTx": "2026-12-11",
-    "lastFiling": "2026-12-18",
-    "estBuyLabel": "$129K",
-    "estSellLabel": "$350K",
-    "pctLate": 13
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$185K",
+    "estSellLabel": "$382K",
+    "pctLate": 37
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 11,
+      "buys": 7,
+      "sells": 4,
+      "estLabel": "$88K",
+      "hasPage": false
+    },
     {
       "name": "Julie Johnson",
       "slug": "julie-johnson",
@@ -394,17 +405,6 @@
       "sells": 0,
       "estLabel": "$16K",
       "hasPage": false
-    },
-    {
-      "name": "Pete Sessions",
-      "slug": "pete-sessions",
-      "party": "R",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$75K",
-      "hasPage": false
     }
   ],
   "trades": [
@@ -443,6 +443,18 @@
       "filedDate": "2026-09-25",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-06-30",
+      "filedDate": "2026-12-22",
+      "daysLate": 130,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Donald J. Trump",
@@ -695,33 +707,21 @@
       "filedDate": "2025-04-16",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030146.pdf"
-    },
-    {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-02-26",
-      "filedDate": "2025-03-06",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027891.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded DHR stock?",
-      "a": "16 members of Congress and 1 executive-branch filer have disclosed 30 DHR trades since May 2015. The most active is Julie Johnson, with 4 trades, followed by Jefferson Shreve and Robert P. Bresnahan, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "17 members of Congress and 1 executive-branch filer have disclosed 41 DHR trades since May 2015. The most active is Lucia Kay Ms McBath, with 11 trades, followed by Julie Johnson and Jefferson Shreve. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling DHR?",
-      "a": "Of the 30 disclosed DHR trades, 10 were buys and 20 were sells. By the midpoint of each filed amount bracket, the buying comes to about $129K and the selling to about $350K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 41 disclosed DHR trades, 17 were buys and 24 were sells. By the midpoint of each filed amount bracket, the buying comes to about $185K and the selling to about $382K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are DHR trades disclosed?",
-      "a": "13% of the disclosed DHR trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 18, 2026."
+      "a": "37% of the disclosed DHR trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

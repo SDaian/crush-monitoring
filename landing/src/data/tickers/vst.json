@@ -12,20 +12,20 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 148.22,
-    "chg1d": -0.46,
-    "chg1w": 14.53,
-    "chg1m": 28.61,
-    "rsi14": 64.5,
-    "sma50": 134.92,
-    "sma200": 147.61,
-    "ema8": 139.08,
-    "ema21": 134.2,
-    "emaGap": 3.63,
-    "vsSma50": 9.9,
-    "vsSma200": 0.4,
-    "relVol": 0.78,
+    "asOf": "2026-12-24",
+    "price": 148.74,
+    "chg1d": 0.55,
+    "chg1w": 9.77,
+    "chg1m": 23.21,
+    "rsi14": 64.7,
+    "sma50": 134.57,
+    "sma200": 147.47,
+    "ema8": 142.75,
+    "ema21": 136.65,
+    "emaGap": 4.46,
+    "vsSma50": 10.5,
+    "vsSma200": 0.9,
+    "relVol": 0.27,
     "vol1y": 54.1,
     "high52w": 180.18,
     "low52w": 112.89,
@@ -236,8 +236,8 @@
         "c": 139.86
       },
       {
-        "d": "2026-12-22",
-        "c": 148.22
+        "d": "2026-12-24",
+        "c": 148.74
       }
     ],
     "signals": [],
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 11,
-    "members": 5,
-    "congress": 5,
+    "trades": 17,
+    "members": 6,
+    "congress": 6,
     "executive": 0,
-    "whoLabel": "5 members of Congress",
-    "buys": 7,
-    "sells": 4,
+    "whoLabel": "6 members of Congress",
+    "buys": 10,
+    "sells": 7,
     "other": 0,
     "firstTx": "2025-01-14",
-    "lastTx": "2026-02-17",
-    "lastFiling": "2026-03-12",
-    "estBuyLabel": "$990K",
-    "estSellLabel": "$57K",
-    "pctLate": 9
+    "lastTx": "2026-02-19",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$1.0M",
+    "estSellLabel": "$81K",
+    "pctLate": 41
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 6,
+      "buys": 3,
+      "sells": 3,
+      "estLabel": "$48K",
+      "hasPage": false
+    },
     {
       "name": "Lisa C. McClain",
       "slug": "lisa-c-mcclain",
@@ -354,6 +365,18 @@
   ],
   "trades": [
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-02-19",
+      "filedDate": "2026-12-22",
+      "daysLate": 261,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Julia Letlow",
       "memberSlug": "julia-letlow",
       "hasPage": false,
@@ -364,6 +387,66 @@
       "filedDate": "2026-03-12",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034106.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-02-12",
+      "filedDate": "2026-12-22",
+      "daysLate": 268,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-02-12",
+      "filedDate": "2026-12-22",
+      "daysLate": 268,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-02-05",
+      "filedDate": "2026-12-22",
+      "daysLate": 275,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-01-26",
+      "filedDate": "2026-12-22",
+      "daysLate": 285,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-01-26",
+      "filedDate": "2026-12-22",
+      "daysLate": 285,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Nancy Pelosi",
@@ -486,19 +569,19 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026590.pdf"
     }
   ],
-  "tradesShown": 11,
+  "tradesShown": 17,
   "faq": [
     {
       "q": "Who in Congress has traded VST stock?",
-      "a": "5 members of Congress have disclosed 11 VST trades since January 2025. The most active is Lisa C. McClain, with 4 trades, followed by Nancy Pelosi and Jefferson Shreve. Each trade on this page links to the official filing it came from."
+      "a": "6 members of Congress have disclosed 17 VST trades since January 2025. The most active is Lucia Kay Ms McBath, with 6 trades, followed by Lisa C. McClain and Nancy Pelosi. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling VST?",
-      "a": "Of the 11 disclosed VST trades, 7 were buys and 4 were sells. By the midpoint of each filed amount bracket, the buying comes to about $990K and the selling to about $57K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 17 disclosed VST trades, 10 were buys and 7 were sells. By the midpoint of each filed amount bracket, the buying comes to about $1.0M and the selling to about $81K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are VST trades disclosed?",
-      "a": "9% of the disclosed VST trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Feb 17, 2026, and the newest filing arrived on Mar 12, 2026."
+      "a": "41% of the disclosed VST trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Feb 19, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

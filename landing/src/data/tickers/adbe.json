@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 205.89,
-    "chg1d": 1.62,
-    "chg1w": 3.92,
-    "chg1m": -5.43,
-    "rsi14": 39.7,
-    "sma50": 232.05,
-    "sma200": 241.11,
-    "ema8": 205.28,
-    "ema21": 213.32,
-    "emaGap": -3.77,
-    "vsSma50": -11.3,
-    "vsSma200": -14.6,
-    "relVol": 0.64,
+    "asOf": "2026-12-24",
+    "price": 209.3,
+    "chg1d": 2.07,
+    "chg1w": 3.38,
+    "chg1m": -9.82,
+    "rsi14": 43.9,
+    "sma50": 230.8,
+    "sma200": 240.44,
+    "ema8": 206.14,
+    "ema21": 212.27,
+    "emaGap": -2.89,
+    "vsSma50": -9.3,
+    "vsSma200": -13.0,
+    "relVol": 0.38,
     "vol1y": 42.4,
-    "high52w": 357.53,
+    "high52w": 353.8,
     "low52w": 193.41,
-    "rangePos": 8.0,
+    "rangePos": 10.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 205.09
       },
       {
-        "d": "2026-12-22",
-        "c": 205.89
+        "d": "2026-12-24",
+        "c": 209.3
       }
     ],
     "signals": [],
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 42,
-    "members": 15,
-    "congress": 15,
+    "trades": 54,
+    "members": 16,
+    "congress": 16,
     "executive": 0,
-    "whoLabel": "15 members of Congress",
-    "buys": 20,
-    "sells": 22,
+    "whoLabel": "16 members of Congress",
+    "buys": 27,
+    "sells": 27,
     "other": 0,
-    "firstTx": "2025-01-13",
+    "firstTx": "2019-08-23",
     "lastTx": "2026-11-12",
-    "lastFiling": "2026-12-15",
-    "estBuyLabel": "$332K",
-    "estSellLabel": "$323K",
-    "pctLate": 17
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$388K",
+    "estSellLabel": "$363K",
+    "pctLate": 35
   },
   "topMembers": [
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 12,
+      "buys": 7,
+      "sells": 5,
+      "estLabel": "$96K",
+      "hasPage": false
+    },
     {
       "name": "Markwayne Mullin",
       "slug": "markwayne-mullin",
@@ -389,17 +400,6 @@
       "slug": "john-boozman",
       "party": "R",
       "chamber": "Senate",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
-    },
-    {
-      "name": "Julia Letlow",
-      "slug": "julia-letlow",
-      "party": "R",
-      "chamber": "House",
       "trades": 2,
       "buys": 1,
       "sells": 1,
@@ -527,6 +527,18 @@
       "filedDate": "2026-03-02",
       "daysLate": 0,
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/315cd41e-0e2e-492b-9fc6-32bb92100734/"
+    },
+    {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-01-08",
+      "filedDate": "2026-12-22",
+      "daysLate": 303,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
       "member": "Markwayne Mullin",
@@ -696,33 +708,21 @@
       "filedDate": "2025-08-13",
       "daysLate": 6,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf"
-    },
-    {
-      "member": "Marjorie Taylor Greene",
-      "memberSlug": "marjorie-taylor-greene",
-      "hasPage": true,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-06-06",
-      "filedDate": "2025-06-18",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030539.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded ADBE stock?",
-      "a": "15 members of Congress have disclosed 42 ADBE trades since January 2025. The most active is Markwayne Mullin, with 6 trades, followed by Marjorie Taylor Greene and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "16 members of Congress have disclosed 54 ADBE trades since August 2019. The most active is Lucia Kay Ms McBath, with 12 trades, followed by Markwayne Mullin and Marjorie Taylor Greene. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling ADBE?",
-      "a": "Of the 42 disclosed ADBE trades, 20 were buys and 22 were sells. By the midpoint of each filed amount bracket, the buying comes to about $332K and the selling to about $323K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 54 disclosed ADBE trades, 27 were buys and 27 were sells. By the midpoint of each filed amount bracket, the buying comes to about $388K and the selling to about $363K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are ADBE trades disclosed?",
-      "a": "17% of the disclosed ADBE trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 12, 2026, and the newest filing arrived on Dec 15, 2026."
+      "a": "35% of the disclosed ADBE trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 12, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-22",
-    "price": 330.44,
-    "chg1d": 0.88,
-    "chg1w": 0.03,
-    "chg1m": -2.54,
-    "rsi14": 40.7,
-    "sma50": 336.94,
-    "sma200": 328.35,
-    "ema8": 333.75,
-    "ema21": 339.6,
-    "emaGap": -1.72,
-    "vsSma50": -1.9,
-    "vsSma200": 0.6,
-    "relVol": 0.59,
+    "asOf": "2026-12-24",
+    "price": 332.4,
+    "chg1d": 0.3,
+    "chg1w": 0.69,
+    "chg1m": -6.02,
+    "rsi14": 43.0,
+    "sma50": 338.42,
+    "sma200": 328.13,
+    "ema8": 333.05,
+    "ema21": 338.27,
+    "emaGap": -1.54,
+    "vsSma50": -1.8,
+    "vsSma200": 1.3,
+    "relVol": 0.26,
     "vol1y": 26.8,
     "high52w": 391.05,
     "low52w": 281.15,
-    "rangePos": 45.0,
+    "rangePos": 47.0,
     "series": [
       {
         "d": "2026-01-02",
@@ -236,8 +236,8 @@
         "c": 332.2
       },
       {
-        "d": "2026-12-22",
-        "c": 330.44
+        "d": "2026-12-24",
+        "c": 332.4
       }
     ],
     "signals": [],
@@ -280,22 +280,33 @@
     }
   },
   "summary": {
-    "trades": 92,
-    "members": 27,
-    "congress": 26,
+    "trades": 100,
+    "members": 28,
+    "congress": 27,
     "executive": 1,
-    "whoLabel": "26 members of Congress and 1 executive-branch filer",
-    "buys": 45,
-    "sells": 47,
+    "whoLabel": "27 members of Congress and 1 executive-branch filer",
+    "buys": 50,
+    "sells": 50,
     "other": 0,
-    "firstTx": "2023-03-15",
-    "lastTx": "2026-11-24",
-    "lastFiling": "2026-11-29",
-    "estBuyLabel": "$458K",
-    "estSellLabel": "$989K",
-    "pctLate": 9
+    "firstTx": "2019-08-23",
+    "lastTx": "2026-11-27",
+    "lastFiling": "2026-12-22",
+    "estBuyLabel": "$498K",
+    "estSellLabel": "$1.0M",
+    "pctLate": 15
   },
   "topMembers": [
+    {
+      "name": "Kevin Hern",
+      "slug": "kevin-hern",
+      "party": null,
+      "chamber": "House",
+      "trades": 12,
+      "buys": 1,
+      "sells": 11,
+      "estLabel": "$310K",
+      "hasPage": false
+    },
     {
       "name": "David J. Taylor",
       "slug": "david-j-taylor",
@@ -308,17 +319,6 @@
       "hasPage": false
     },
     {
-      "name": "Kevin Hern",
-      "slug": "kevin-hern",
-      "party": "R",
-      "chamber": "House",
-      "trades": 11,
-      "buys": 1,
-      "sells": 10,
-      "estLabel": "$278K",
-      "hasPage": false
-    },
-    {
       "name": "Lloyd Doggett",
       "slug": "lloyd-doggett",
       "party": "D",
@@ -326,6 +326,17 @@
       "trades": 7,
       "buys": 7,
       "sells": 0,
+      "estLabel": "$56K",
+      "hasPage": false
+    },
+    {
+      "name": "Lucia Kay Ms McBath",
+      "slug": "lucia-kay-ms-mcbath",
+      "party": null,
+      "chamber": "House",
+      "trades": 7,
+      "buys": 5,
+      "sells": 2,
       "estLabel": "$56K",
       "hasPage": false
     },
@@ -394,20 +405,21 @@
       "sells": 4,
       "estLabel": "$32K",
       "hasPage": false
-    },
-    {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 2,
-      "sells": 2,
-      "estLabel": "$32K",
-      "hasPage": false
     }
   ],
   "trades": [
+    {
+      "member": "Kevin Hern",
+      "memberSlug": "kevin-hern",
+      "hasPage": false,
+      "party": null,
+      "side": "SELL",
+      "amountBucket": "$15K – $50K",
+      "txDate": "2026-11-27",
+      "filedDate": "2026-12-22",
+      "daysLate": 0,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+    },
     {
       "member": "David J. Taylor",
       "memberSlug": "david-j-taylor",
@@ -661,6 +673,18 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034963.pdf"
     },
     {
+      "member": "Lucia Kay Ms McBath",
+      "memberSlug": "lucia-kay-ms-mcbath",
+      "hasPage": false,
+      "party": null,
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2026-06-09",
+      "filedDate": "2026-12-22",
+      "daysLate": 151,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
       "member": "Donald J. Trump",
       "memberSlug": "donald-j-trump",
       "hasPage": true,
@@ -683,45 +707,21 @@
       "filedDate": "2026-06-25",
       "daysLate": 0,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F9CA13B970439E8F85258E27002DDF15/$FILE/Donald-J-Trump-06.25.2026-278T%20%282%29.pdf"
-    },
-    {
-      "member": "Donald J. Trump",
-      "memberSlug": "donald-j-trump",
-      "hasPage": true,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-05-18",
-      "filedDate": "2026-06-25",
-      "daysLate": 0,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F9CA13B970439E8F85258E27002DDF15/$FILE/Donald-J-Trump-06.25.2026-278T%20%282%29.pdf"
-    },
-    {
-      "member": "Donald J. Trump",
-      "memberSlug": "donald-j-trump",
-      "hasPage": true,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2026-05-15",
-      "filedDate": "2026-06-25",
-      "daysLate": 0,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F9CA13B970439E8F85258E27002DDF15/$FILE/Donald-J-Trump-06.25.2026-278T%20%282%29.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded HD stock?",
-      "a": "26 members of Congress and 1 executive-branch filer have disclosed 92 HD trades since March 2023. The most active is David J. Taylor, with 12 trades, followed by Kevin Hern and Lloyd Doggett. Each trade on this page links to the official filing it came from."
+      "a": "27 members of Congress and 1 executive-branch filer have disclosed 100 HD trades since August 2019. The most active is Kevin Hern, with 12 trades, followed by David J. Taylor and Lloyd Doggett. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling HD?",
-      "a": "Of the 92 disclosed HD trades, 45 were buys and 47 were sells. By the midpoint of each filed amount bracket, the buying comes to about $458K and the selling to about $989K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 100 disclosed HD trades, 50 were buys and 50 were sells. By the midpoint of each filed amount bracket, the buying comes to about $498K and the selling to about $1.0M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are HD trades disclosed?",
-      "a": "9% of the disclosed HD trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 24, 2026, and the newest filing arrived on Nov 29, 2026."
+      "a": "15% of the disclosed HD trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 27, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }
