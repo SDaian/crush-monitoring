@@ -110,6 +110,11 @@ jobs:
     # GitHub would skip it too.
     if: ${{ !cancelled() && needs.gate.outputs.run != 'false' }}
     runs-on: ubuntu-latest
+    env:
+      # The indicators step and the price step want mostly the same symbols
+      # (87 of 104). Each history is fetched once and kept here for the other:
+      # the source allows 8 calls a minute, so a repeat costs 8 seconds.
+      PRICE_CACHE_DIR: /tmp/price-histories
     steps:
       - uses: actions/checkout@v4
 

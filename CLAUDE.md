@@ -421,8 +421,8 @@ sites, published on the Vercel site (`landing/`). Full details in
   symbol still shows on that ticker's page but never reaches the email.
   A missing/unreadable index falls back to the featured watchlist: a failed
   `landing` step costs a few readings, never the run. Cost is one API call per
-  symbol per day (8/min, 800/day tier); 118 readings + 103 priced tickers
-  (10 Nov 2026) sit well inside it.
+  symbol per day (8/min, 800/day tier); the 140 symbols of both steps
+  together (25 Dec 2026) sit well inside it.
 - **Featured-stocks tab is indicators + a mechanical summary, never advice:**
   `congress/indicators.py` + `congress ai` compute *mechanical* daily technical
   readings (RSI, moving averages, volume, 52-week range) for the
@@ -533,10 +533,17 @@ sites, published on the Vercel site (`landing/`). Full details in
   was removed on 10 Nov 2026, because our Twelve Data plan does not serve the
   earnings endpoint (the one live call, 27 Oct 2026, failed) and the switch
   that guarded it was off. Add it back only with a plan that serves it.
+- **One symbol, one call.** Both Twelve Data steps ask through
+  `prices.fetch_raw`, which keeps each history in `PRICE_CACHE_DIR` (set by the
+  workflow) and hands it to the next asker while no session has closed since
+  (`market.last_closed_session` again). `congress ai` and `congress prices`
+  want mostly the same symbols (87 of 104 on 25 Dec 2026), and until then the
+  second step fetched them all again, 11 of the run's 31 minutes. An error
+  body is never kept, and neither is the key.
 - **A paced fetch that cannot return new numbers must not run.** The two
-  Twelve Data steps sleep 8s between ~220 calls, so a run costs ~29 minutes of
-  GitHub runner time — 88% of the daily Action bill, spent waiting. `congress
-  prices` and `congress ai` take **`--skip-if-closed`**, which compares the
+  Twelve Data steps sleep 8s between ~140 calls, so a run spends ~19 minutes
+  waiting. `congress prices` and `congress ai` take **`--skip-if-closed`**,
+  which compares the
   newest `asof_date` the output already holds against
   `market.last_closed_session(now)`. **The test is the settled session, not
   the weekday**, and the run log says why: the daily run fires at 09:00

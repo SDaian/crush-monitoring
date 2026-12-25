@@ -857,7 +857,8 @@ def _cmd_prices(args: argparse.Namespace) -> int:
         tickers = tickers[: args.limit]
     if performance.BENCH_TICKER not in tickers:
         tickers = [performance.BENCH_TICKER, *tickers]
-    print(f"pricing {len(tickers)} tickers via Twelve Data (8/min)…")
+    print(f"pricing {len(tickers)} tickers via Twelve Data (8/min), "
+          f"{prices.count_cached(tickers)} already fetched…")
     session = prices.make_session()
     series_by_ticker = {}
     unlisted = 0
@@ -1086,7 +1087,8 @@ def _cmd_ai(args: argparse.Namespace) -> int:
     universe = _reading_universe(Path(args.index))
     featured_n = sum(1 for spec in universe if spec.get("featured"))
     print(f"computing indicators for {len(universe)} tickers "
-          f"({featured_n} featured) via Twelve Data (8/min)…")
+          f"({featured_n} featured) via Twelve Data (8/min), "
+          f"{prices.count_cached(s['ticker'] for s in universe)} already fetched…")
     for spec in universe:
         tk, name = spec["ticker"], spec["name"]
         try:
