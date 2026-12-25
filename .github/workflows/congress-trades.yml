@@ -119,18 +119,21 @@ jobs:
           cache: pip
           cache-dependency-path: congress/requirements.txt
 
-      # Node is only used by the social step's card renderer (Playwright lib
-      # + the runner's preinstalled Chrome — no browser download).
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "20"
-          cache: npm
-
-      - name: Install fetcher dependencies
-        run: pip install -r congress/requirements.txt
-
-      - name: Offline tests (parsers must be green before touching live sites)
-        run: python3 -m unittest discover -s tests/congress -p 'test_*.py'
+      # Three things that do not need each other, at once: the tests use the
+      # standard library only. The parsers must be green, and the fetcher's
+      # packages in place, before a live site is touched. Node is on the runner
+      # already; it only renders cards (with the runner's own Chrome), so a
+      # failed npm install is noted and does not stop the run.
+      - name: Offline tests and dependencies
+        run: |
+          pip install --quiet -r congress/requirements.txt &
+          fetcher=$!
+          scripts/optional.sh "npm ci failed; Open Graph and social cards cannot render" \
+            npm ci --ignore-scripts --no-audit --no-fund &
+          cards=$!
+          python3 -m unittest discover -s tests/congress -p 'test_*.py'
+          wait "$fetcher"
+          wait "$cards"
 
       - name: Refresh member roster (non-fatal)
         if: github.event.inputs.report_only != 'true'
@@ -210,8 +213,6 @@ jobs:
       - name: Render Open Graph cards for new pages (non-fatal)
         if: github.event.inputs.report_only != 'true'
         run: |
-          scripts/optional.sh "npm ci failed; new Open Graph cards cannot render" \
-            npm ci --ignore-scripts --no-audit --no-fund
           scripts/optional.sh "OG card render failed; pages keep the sitewide og.png" \
             node scripts/make_og.mjs
 
@@ -227,10 +228,6 @@ jobs:
           SOCIAL_LIVE: ${{ vars.SOCIAL_LIVE }}
           SOCIAL_CAP: ${{ vars.SOCIAL_CAP }}
         run: |
-          # Card rendering needs the playwright lib (browser = the runner's
-          # preinstalled Chrome, no download). npm ci is cached by setup-node.
-          scripts/optional.sh "npm ci failed; social cards cannot render" \
-            npm ci --ignore-scripts --no-audit --no-fund
           DRY=""
           if [ "${{ github.event.inputs.social_dry_run }}" = "true" ]; then
             DRY="--dry-run"
