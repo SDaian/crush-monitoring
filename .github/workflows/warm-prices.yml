@@ -13,6 +13,8 @@ name: Warm prices
 # repository's cron 10 hours late (the median of 30 runs), which is after the
 # morning run it is meant to help.
 on:
+  push: # LAB ONLY: a new workflow cannot be dispatched before it is on main
+    branches: [claude/ci-lab-warm]
   workflow_dispatch:
     inputs:
       scheduled:
