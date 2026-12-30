@@ -1,51 +1,13 @@
 {
   "_comment": "Generated from real official disclosures by congress/landing_data.py (daily Action). Do not edit by hand. 'filedDaysLate' counts days past the STOCK Act's 45-day statutory maximum; 0 = on time.",
   "windowDays": 45,
-  "from": "2026-11-08",
-  "to": "2026-12-23",
+  "from": "2026-11-13",
+  "to": "2026-12-28",
   "members": 22,
-  "buys": 2032,
+  "buys": 1989,
   "options": 3,
-  "companies": 591,
+  "companies": 577,
   "rows": [
-    {
-      "ticker": "GOOGL",
-      "tickerLabel": "GOOGL and GOOG",
-      "slug": "googl",
-      "company": "Alphabet Inc.",
-      "members": 6,
-      "buyers": [
-        {
-          "name": "Lucy McBath",
-          "slug": null
-        },
-        {
-          "name": "David J. Taylor",
-          "slug": null
-        },
-        {
-          "name": "Grace Meng",
-          "slug": null
-        },
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        },
-        {
-          "name": "Jared Moskowitz",
-          "slug": null
-        },
-        {
-          "name": "John Boozman",
-          "slug": null
-        }
-      ],
-      "buys": 45,
-      "options": 0,
-      "estLabel": "$385K",
-      "est": 384522,
-      "lastFiling": "2026-12-22"
-    },
     {
       "ticker": "MSFT",
       "tickerLabel": "MSFT",
@@ -123,10 +85,10 @@
       "lastFiling": "2026-12-22"
     },
     {
-      "ticker": "AVGO",
-      "tickerLabel": "AVGO",
-      "slug": "avgo",
-      "company": "Broadcom Inc.",
+      "ticker": "GOOGL",
+      "tickerLabel": "GOOGL and GOOG",
+      "slug": "googl",
+      "company": "Alphabet Inc.",
       "members": 5,
       "buyers": [
         {
@@ -134,11 +96,41 @@
           "slug": null
         },
         {
-          "name": "Dan Newhouse",
+          "name": "Grace Meng",
           "slug": null
         },
         {
-          "name": "David J. Taylor",
+          "name": "Harriet M. Hageman",
+          "slug": null
+        },
+        {
+          "name": "Jared Moskowitz",
+          "slug": null
+        },
+        {
+          "name": "John Boozman",
+          "slug": null
+        }
+      ],
+      "buys": 43,
+      "options": 0,
+      "estLabel": "$369K",
+      "est": 368522,
+      "lastFiling": "2026-12-22"
+    },
+    {
+      "ticker": "AVGO",
+      "tickerLabel": "AVGO",
+      "slug": "avgo",
+      "company": "Broadcom Inc.",
+      "members": 4,
+      "buyers": [
+        {
+          "name": "Lucy McBath",
+          "slug": null
+        },
+        {
+          "name": "Dan Newhouse",
           "slug": null
         },
         {
@@ -150,10 +142,10 @@
           "slug": "john-j-mcguire-iii"
         }
       ],
-      "buys": 19,
+      "buys": 18,
       "options": 0,
-      "estLabel": "$152K",
-      "est": 152010,
+      "estLabel": "$144K",
+      "est": 144009,
       "lastFiling": "2026-12-22"
     },
     {
@@ -206,32 +198,6 @@
       "options": 0,
       "estLabel": "$273K",
       "est": 273014,
-      "lastFiling": "2026-12-22"
-    },
-    {
-      "ticker": "META",
-      "tickerLabel": "META",
-      "slug": "meta",
-      "company": "Meta Platforms, Inc.",
-      "members": 3,
-      "buyers": [
-        {
-          "name": "Lucy McBath",
-          "slug": null
-        },
-        {
-          "name": "Maria Elvira Salazar",
-          "slug": null
-        },
-        {
-          "name": "Gilbert Ray Cisneros, Jr.",
-          "slug": "gilbert-ray-cisneros-jr"
-        }
-      ],
-      "buys": 25,
-      "options": 0,
-      "estLabel": "$200K",
-      "est": 200012,
       "lastFiling": "2026-12-22"
     },
     {
@@ -365,32 +331,6 @@
       "lastFiling": "2026-12-22"
     },
     {
-      "ticker": "LLY",
-      "tickerLabel": "LLY",
-      "slug": "lly",
-      "company": "Eli Lilly and Company",
-      "members": 3,
-      "buyers": [
-        {
-          "name": "Lucy McBath",
-          "slug": null
-        },
-        {
-          "name": "Gilbert Ray Cisneros, Jr.",
-          "slug": "gilbert-ray-cisneros-jr"
-        },
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        }
-      ],
-      "buys": 12,
-      "options": 0,
-      "estLabel": "$96K",
-      "est": 96006,
-      "lastFiling": "2026-12-22"
-    },
-    {
       "ticker": "PG",
       "tickerLabel": "PG",
       "slug": "pg",
@@ -443,32 +383,6 @@
       "lastFiling": "2026-12-22"
     },
     {
-      "ticker": "WFC",
-      "tickerLabel": "WFC",
-      "slug": "wfc",
-      "company": "Wells Fargo & Company",
-      "members": 3,
-      "buyers": [
-        {
-          "name": "Lucy McBath",
-          "slug": null
-        },
-        {
-          "name": "Gilbert Ray Cisneros, Jr.",
-          "slug": "gilbert-ray-cisneros-jr"
-        },
-        {
-          "name": "Mitch McConnell",
-          "slug": null
-        }
-      ],
-      "buys": 9,
-      "options": 0,
-      "estLabel": "$97K",
-      "est": 96504,
-      "lastFiling": "2026-12-22"
-    },
-    {
       "ticker": "KLAC",
       "tickerLabel": "KLAC",
       "slug": "klac",
@@ -492,58 +406,6 @@
       "options": 0,
       "estLabel": "$72K",
       "est": 72004,
-      "lastFiling": "2026-12-22"
-    },
-    {
-      "ticker": "T",
-      "tickerLabel": "T",
-      "slug": "t",
-      "company": "AT&T Inc.",
-      "members": 3,
-      "buyers": [
-        {
-          "name": "Lucy McBath",
-          "slug": null
-        },
-        {
-          "name": "David J. Taylor",
-          "slug": null
-        },
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        }
-      ],
-      "buys": 9,
-      "options": 0,
-      "estLabel": "$72K",
-      "est": 72004,
-      "lastFiling": "2026-12-22"
-    },
-    {
-      "ticker": "NOW",
-      "tickerLabel": "NOW",
-      "slug": "now",
-      "company": "ServiceNow, Inc.",
-      "members": 3,
-      "buyers": [
-        {
-          "name": "Lucy McBath",
-          "slug": null
-        },
-        {
-          "name": "Gilbert Ray Cisneros, Jr.",
-          "slug": "gilbert-ray-cisneros-jr"
-        },
-        {
-          "name": "Harriet M. Hageman",
-          "slug": null
-        }
-      ],
-      "buys": 8,
-      "options": 0,
-      "estLabel": "$64K",
-      "est": 64004,
       "lastFiling": "2026-12-22"
     },
     {
@@ -571,6 +433,132 @@
       "estLabel": "$56K",
       "est": 56004,
       "lastFiling": "2026-12-22"
+    },
+    {
+      "ticker": "MRVL",
+      "tickerLabel": "MRVL",
+      "slug": "mrvl",
+      "company": "Marvell Technology, Inc.",
+      "members": 3,
+      "buyers": [
+        {
+          "name": "Lucy McBath",
+          "slug": null
+        },
+        {
+          "name": "Harriet M. Hageman",
+          "slug": null
+        },
+        {
+          "name": "Maria Elvira Salazar",
+          "slug": null
+        }
+      ],
+      "buys": 7,
+      "options": 0,
+      "estLabel": "$56K",
+      "est": 56004,
+      "lastFiling": "2026-12-22"
+    },
+    {
+      "ticker": "DELL",
+      "tickerLabel": "DELL",
+      "slug": "dell",
+      "company": "Dell Technologies Inc.",
+      "members": 3,
+      "buyers": [
+        {
+          "name": "Lucy McBath",
+          "slug": null
+        },
+        {
+          "name": "Dan Newhouse",
+          "slug": null
+        },
+        {
+          "name": "Gilbert Ray Cisneros, Jr.",
+          "slug": "gilbert-ray-cisneros-jr"
+        }
+      ],
+      "buys": 6,
+      "options": 0,
+      "estLabel": "$48K",
+      "est": 48003,
+      "lastFiling": "2026-12-22"
+    },
+    {
+      "ticker": "ANT",
+      "tickerLabel": "ANT",
+      "slug": null,
+      "company": "Anthropic, PBC",
+      "members": 3,
+      "buyers": [
+        {
+          "name": "Jared Moskowitz",
+          "slug": null
+        },
+        {
+          "name": "John James",
+          "slug": null
+        },
+        {
+          "name": "Lucy McBath",
+          "slug": null
+        }
+      ],
+      "buys": 5,
+      "options": 0,
+      "estLabel": "$40K",
+      "est": 40002,
+      "lastFiling": "2026-12-22"
+    },
+    {
+      "ticker": "COST",
+      "tickerLabel": "COST",
+      "slug": "cost",
+      "company": "Costco Wholesale Corporation",
+      "members": 3,
+      "buyers": [
+        {
+          "name": "Lucy McBath",
+          "slug": null
+        },
+        {
+          "name": "Gilbert Ray Cisneros, Jr.",
+          "slug": "gilbert-ray-cisneros-jr"
+        },
+        {
+          "name": "Harriet M. Hageman",
+          "slug": null
+        }
+      ],
+      "buys": 5,
+      "options": 0,
+      "estLabel": "$40K",
+      "est": 40002,
+      "lastFiling": "2026-12-22"
+    },
+    {
+      "ticker": "META",
+      "tickerLabel": "META",
+      "slug": "meta",
+      "company": "Meta Platforms, Inc.",
+      "members": 2,
+      "buyers": [
+        {
+          "name": "Lucy McBath",
+          "slug": null
+        },
+        {
+          "name": "Maria Elvira Salazar",
+          "slug": null
+        }
+      ],
+      "buys": 24,
+      "options": 0,
+      "estLabel": "$192K",
+      "est": 192012,
+      "lastFiling": "2026-12-22"
     }
   ],
   "largest": {
@@ -591,7 +579,7 @@
   "faq": [
     {
       "q": "What stocks is Congress buying?",
-      "a": "In filings from the last 45 days, to Dec 23, 2026, 22 members of Congress disclosed 2,032 purchases, 3 of them options, across 591 companies. The most widely bought stocks were GOOGL and GOOG (6 members), MSFT (6 members) and NVDA (6 members). Filings arrive up to 45 days after the trade: this is recent disclosure, not live trading."
+      "a": "In filings from the last 45 days, to Dec 28, 2026, 22 members of Congress disclosed 1,989 purchases, 3 of them options, across 577 companies. The most widely bought stocks were MSFT (6 members), NVDA (6 members) and GOOGL and GOOG (5 members). Filings arrive up to 45 days after the trade: this is recent disclosure, not live trading."
     },
     {
       "q": "What is the largest stock purchase Congress disclosed recently?",

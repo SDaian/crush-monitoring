@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-28",
-    "price": 204.34,
-    "chg1d": 0.02,
-    "chg1w": 3.07,
-    "chg1m": 10.7,
-    "rsi14": 73.6,
-    "sma50": 188.66,
-    "sma200": 178.79,
-    "ema8": 199.88,
-    "ema21": 194.23,
-    "emaGap": 2.91,
-    "vsSma50": 8.3,
-    "vsSma200": 14.3,
-    "relVol": 0.55,
+    "asOf": "2026-12-29",
+    "price": 200.89,
+    "chg1d": -1.69,
+    "chg1w": 0.91,
+    "chg1m": 8.63,
+    "rsi14": 64.6,
+    "sma50": 188.97,
+    "sma200": 178.87,
+    "ema8": 200.11,
+    "ema21": 194.84,
+    "emaGap": 2.7,
+    "vsSma50": 6.3,
+    "vsSma200": 12.3,
+    "relVol": 0.63,
     "vol1y": 28.8,
     "high52w": 204.34,
     "low52w": 161.06,
-    "rangePos": 100.0,
+    "rangePos": 92.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,24 +236,17 @@
         "c": 204.29
       },
       {
-        "d": "2026-12-28",
-        "c": 204.34
+        "d": "2026-12-29",
+        "c": 200.89
       }
     ],
-    "signals": [
-      {
-        "type": "new_52w_high",
-        "asof": "2026-12-28",
-        "label": "New 52-week high",
-        "dir": "bull"
-      }
-    ],
+    "signals": [],
     "score": {
       "label": "Strong Buy",
       "buys": 6,
-      "sells": 1,
-      "holds": 0,
-      "ratio": 0.714
+      "sells": 0,
+      "holds": 1,
+      "ratio": 0.857
     },
     "votes": {
       "ema_cross": {
@@ -273,7 +266,7 @@
         "muted": false
       },
       "rsi": {
-        "vote": -1,
+        "vote": 0,
         "muted": false
       },
       "chg_1m": {
