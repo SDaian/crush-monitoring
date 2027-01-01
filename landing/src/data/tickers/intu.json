@@ -12,22 +12,22 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 275.7,
-    "chg1d": -0.77,
-    "chg1w": -0.83,
-    "chg1m": 1.91,
-    "rsi14": 41.7,
-    "sma50": 304.79,
-    "sma200": 328.65,
-    "ema8": 278.03,
-    "ema21": 281.42,
-    "emaGap": -1.2,
-    "vsSma50": -9.5,
+    "asOf": "2026-12-31",
+    "price": 275.02,
+    "chg1d": -0.25,
+    "chg1w": -1.43,
+    "chg1m": 0.47,
+    "rsi14": 41.2,
+    "sma50": 303.59,
+    "sma200": 327.73,
+    "ema8": 277.36,
+    "ema21": 280.84,
+    "emaGap": -1.24,
+    "vsSma50": -9.4,
     "vsSma200": -16.1,
-    "relVol": 0.58,
+    "relVol": 0.38,
     "vol1y": 54.0,
-    "high52w": 669.88,
+    "high52w": 662.42,
     "low52w": 255.07,
     "rangePos": 5.0,
     "series": [
@@ -236,8 +236,8 @@
         "c": 284.41
       },
       {
-        "d": "2026-12-30",
-        "c": 275.7
+        "d": "2026-12-31",
+        "c": 275.02
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 52,
-    "members": 17,
-    "congress": 17,
+    "trades": 31,
+    "members": 11,
+    "congress": 11,
     "executive": 0,
-    "whoLabel": "17 members of Congress",
-    "buys": 20,
-    "sells": 32,
+    "whoLabel": "11 members of Congress",
+    "buys": 8,
+    "sells": 23,
     "other": 0,
     "firstTx": "2022-03-14",
     "lastTx": "2026-11-06",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$543K",
-    "estSellLabel": "$546K",
-    "pctLate": 42
+    "estBuyLabel": "$89K",
+    "estSellLabel": "$282K",
+    "pctLate": 52
   },
   "topMembers": [
     {
@@ -308,58 +308,14 @@
       "hasPage": false
     },
     {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 3,
-      "sells": 3,
-      "estLabel": "$48K",
-      "hasPage": false
-    },
-    {
       "name": "Rick W. Allen",
       "slug": "rick-w-allen",
       "party": "R",
       "chamber": "House",
-      "trades": 5,
-      "buys": 1,
+      "trades": 4,
+      "buys": 0,
       "sells": 4,
-      "estLabel": "$114K",
-      "hasPage": false
-    },
-    {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 5,
-      "buys": 4,
-      "sells": 1,
-      "estLabel": "$40K",
-      "hasPage": false
-    },
-    {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
-      "party": "R",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 1,
-      "sells": 2,
-      "estLabel": "$383K",
-      "hasPage": false
-    },
-    {
-      "name": "Markwayne Mullin",
-      "slug": "markwayne-mullin",
-      "party": "R",
-      "chamber": "Senate",
-      "trades": 3,
-      "buys": 2,
-      "sells": 1,
-      "estLabel": "$98K",
+      "estLabel": "$106K",
       "hasPage": false
     },
     {
@@ -374,19 +330,19 @@
       "hasPage": true
     },
     {
-      "name": "Byron Donalds",
-      "slug": "byron-donalds",
+      "name": "Markwayne Mullin",
+      "slug": "markwayne-mullin",
       "party": "R",
-      "chamber": "House",
+      "chamber": "Senate",
       "trades": 2,
-      "buys": 0,
-      "sells": 2,
-      "estLabel": "$16K",
+      "buys": 1,
+      "sells": 1,
+      "estLabel": "$65K",
       "hasPage": false
     },
     {
-      "name": "Dan Newhouse",
-      "slug": "dan-newhouse",
+      "name": "Byron Donalds",
+      "slug": "byron-donalds",
       "party": "R",
       "chamber": "House",
       "trades": 2,
@@ -405,6 +361,50 @@
       "sells": 2,
       "estLabel": "$16K",
       "hasPage": true
+    },
+    {
+      "name": "Julia Letlow",
+      "slug": "julia-letlow",
+      "party": "R",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 1,
+      "sells": 1,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": true
+    },
+    {
+      "name": "Dan Newhouse",
+      "slug": "dan-newhouse",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
+      "name": "Harriet M. Hageman",
+      "slug": "harriet-m-hageman",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
+      "hasPage": false
     }
   ],
   "trades": [
@@ -673,18 +673,6 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20030977.pdf"
     },
     {
-      "member": "Markwayne Mullin",
-      "memberSlug": "markwayne-mullin",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-09-24",
-      "filedDate": "2025-10-01",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f53ff465-1c6b-4a71-82b6-a7245a6a53b1/"
-    },
-    {
       "member": "Lucy McBath",
       "memberSlug": "lucy-mcbath",
       "hasPage": false,
@@ -697,31 +685,43 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
       "hasPage": false,
-      "party": "R",
+      "party": "D",
       "side": "SELL",
       "amountBucket": "$1K – $15K",
-      "txDate": "2025-09-11",
-      "filedDate": "2025-10-22",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032129.pdf"
+      "txDate": "2025-07-25",
+      "filedDate": "2026-12-22",
+      "daysLate": 470,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-02-28",
+      "filedDate": "2026-12-22",
+      "daysLate": 617,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded INTU stock?",
-      "a": "17 members of Congress have disclosed 52 INTU trades since March 2022. The most active is Lucy McBath, with 12 trades, followed by Lisa C. McClain and Rick W. Allen. Each trade on this page links to the official filing it came from."
+      "a": "11 members of Congress have disclosed 31 INTU trades since March 2022. The most active is Lucy McBath, with 12 trades, followed by Rick W. Allen and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling INTU?",
-      "a": "Of the 52 disclosed INTU trades, 20 were buys and 32 were sells. By the midpoint of each filed amount bracket, the buying comes to about $543K and the selling to about $546K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 31 disclosed INTU trades, 8 were buys and 23 were sells. By the midpoint of each filed amount bracket, the buying comes to about $89K and the selling to about $282K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are INTU trades disclosed?",
-      "a": "42% of the disclosed INTU trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "52% of the disclosed INTU trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

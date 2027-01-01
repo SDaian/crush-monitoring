@@ -12,20 +12,20 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 85.55,
-    "chg1d": -1.12,
-    "chg1w": -0.91,
-    "chg1m": -4.76,
-    "rsi14": 40.4,
-    "sma50": 110.24,
-    "sma200": 162.32,
-    "ema8": 87.62,
-    "ema21": 91.72,
-    "emaGap": -4.47,
-    "vsSma50": -22.4,
-    "vsSma200": -47.3,
-    "relVol": 0.69,
+    "asOf": "2026-12-31",
+    "price": 83.76,
+    "chg1d": -2.09,
+    "chg1w": -4.07,
+    "chg1m": -10.77,
+    "rsi14": 39.0,
+    "sma50": 108.49,
+    "sma200": 162.3,
+    "ema8": 86.76,
+    "ema21": 91.0,
+    "emaGap": -4.65,
+    "vsSma50": -22.8,
+    "vsSma200": -48.4,
+    "relVol": 0.61,
     "vol1y": 111.9,
     "high52w": 291.88,
     "low52w": 29.67,
@@ -236,8 +236,8 @@
         "c": 87.46
       },
       {
-        "d": "2026-12-30",
-        "c": 85.55
+        "d": "2026-12-31",
+        "c": 83.76
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 18,
-    "members": 7,
-    "congress": 7,
+    "trades": 11,
+    "members": 4,
+    "congress": 4,
     "executive": 0,
-    "whoLabel": "7 members of Congress",
-    "buys": 10,
-    "sells": 7,
-    "other": 1,
-    "firstTx": "2025-02-24",
+    "whoLabel": "4 members of Congress",
+    "buys": 9,
+    "sells": 2,
+    "other": 0,
+    "firstTx": "2026-01-09",
     "lastTx": "2026-11-25",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$80K",
-    "estSellLabel": "$81K",
-    "pctLate": 39
+    "estBuyLabel": "$72K",
+    "estSellLabel": "$16K",
+    "pctLate": 64
   },
   "topMembers": [
     {
@@ -308,28 +308,6 @@
       "hasPage": false
     },
     {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 1,
-      "sells": 2,
-      "estLabel": "$24K",
-      "hasPage": false
-    },
-    {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$41K",
-      "hasPage": false
-    },
-    {
       "name": "Gilbert Ray Cisneros, Jr.",
       "slug": "gilbert-ray-cisneros-jr",
       "party": "D",
@@ -339,17 +317,6 @@
       "sells": 0,
       "estLabel": "$16K",
       "hasPage": true
-    },
-    {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 0,
-      "sells": 2,
-      "estLabel": "$16K",
-      "hasPage": false
     },
     {
       "name": "Alan Armstrong",
@@ -506,105 +473,21 @@
       "filedDate": "2026-02-13",
       "daysLate": 0,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033983.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-10-31",
-      "filedDate": "2025-11-21",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-10-30",
-      "filedDate": "2025-11-21",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-10-30",
-      "filedDate": "2025-11-21",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf"
-    },
-    {
-      "member": "Robert P. Bresnahan, Jr.",
-      "memberSlug": "robert-p-bresnahan-jr",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-08",
-      "filedDate": "2025-05-08",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030291.pdf"
-    },
-    {
-      "member": "Jefferson Shreve",
-      "memberSlug": "jefferson-shreve",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-07",
-      "filedDate": "2025-05-08",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf"
-    },
-    {
-      "member": "Robert P. Bresnahan, Jr.",
-      "memberSlug": "robert-p-bresnahan-jr",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-04",
-      "filedDate": "2025-04-22",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030212.pdf"
-    },
-    {
-      "member": "Jefferson Shreve",
-      "memberSlug": "jefferson-shreve",
-      "hasPage": false,
-      "party": "R",
-      "side": "EXCHANGE",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-02-24",
-      "filedDate": "2025-03-09",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027879.pdf"
     }
   ],
-  "tradesShown": 18,
+  "tradesShown": 11,
   "faq": [
     {
       "q": "Who in Congress has traded SNDK stock?",
-      "a": "7 members of Congress have disclosed 18 SNDK trades since February 2025. The most active is Lucy McBath, with 7 trades, followed by Lisa C. McClain and Jefferson Shreve. Each trade on this page links to the official filing it came from."
+      "a": "4 members of Congress have disclosed 11 SNDK trades since January 2026. The most active is Lucy McBath, with 7 trades, followed by Gilbert Ray Cisneros, Jr. and Alan Armstrong. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling SNDK?",
-      "a": "Of the 18 disclosed SNDK trades, 10 were buys and 7 were sells. By the midpoint of each filed amount bracket, the buying comes to about $80K and the selling to about $81K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 11 disclosed SNDK trades, 9 were buys and 2 were sells. By the midpoint of each filed amount bracket, the buying comes to about $72K and the selling to about $16K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are SNDK trades disclosed?",
-      "a": "39% of the disclosed SNDK trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 25, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "64% of the disclosed SNDK trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 25, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

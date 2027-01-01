@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 56.57,
-    "chg1d": -1.62,
-    "chg1w": -0.53,
-    "chg1m": -4.44,
-    "rsi14": 45.7,
-    "sma50": 62.79,
-    "sma200": 88.99,
-    "ema8": 57.2,
-    "ema21": 57.73,
-    "emaGap": -0.9,
-    "vsSma50": -9.9,
-    "vsSma200": -36.4,
-    "relVol": 0.65,
+    "asOf": "2026-12-31",
+    "price": 55.51,
+    "chg1d": -1.87,
+    "chg1w": -4.29,
+    "chg1m": -11.24,
+    "rsi14": 44.0,
+    "sma50": 62.07,
+    "sma200": 89.04,
+    "ema8": 56.83,
+    "ema21": 57.52,
+    "emaGap": -1.21,
+    "vsSma50": -10.6,
+    "vsSma200": -37.7,
+    "relVol": 0.53,
     "vol1y": 88.3,
     "high52w": 140.94,
     "low52w": 36.9,
-    "rangePos": 19.0,
+    "rangePos": 18.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,8 +236,8 @@
         "c": 57.07
       },
       {
-        "d": "2026-12-30",
-        "c": 56.57
+        "d": "2026-12-31",
+        "c": 55.51
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 58,
-    "members": 18,
-    "congress": 18,
+    "trades": 31,
+    "members": 11,
+    "congress": 11,
     "executive": 0,
-    "whoLabel": "18 members of Congress",
-    "buys": 33,
-    "sells": 25,
+    "whoLabel": "11 members of Congress",
+    "buys": 14,
+    "sells": 17,
     "other": 0,
     "firstTx": "2019-08-23",
     "lastTx": "2026-12-11",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$4.5M",
-    "estSellLabel": "$606K",
-    "pctLate": 29
+    "estBuyLabel": "$4.2M",
+    "estSellLabel": "$234K",
+    "pctLate": 55
   },
   "topMembers": [
     {
@@ -308,50 +308,6 @@
       "hasPage": false
     },
     {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 10,
-      "buys": 8,
-      "sells": 2,
-      "estLabel": "$80K",
-      "hasPage": false
-    },
-    {
-      "name": "Tim Moore",
-      "slug": "tim-moore",
-      "party": "R",
-      "chamber": "House",
-      "trades": 5,
-      "buys": 4,
-      "sells": 1,
-      "estLabel": "$305K",
-      "hasPage": false
-    },
-    {
-      "name": "Kevin Hern",
-      "slug": "kevin-hern",
-      "party": "R",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 0,
-      "sells": 4,
-      "estLabel": "$173K",
-      "hasPage": false
-    },
-    {
-      "name": "Marjorie Taylor Greene",
-      "slug": "marjorie-taylor-greene",
-      "party": "R",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 4,
-      "sells": 0,
-      "estLabel": "$32K",
-      "hasPage": true
-    },
-    {
       "name": "Nancy Pelosi",
       "slug": "nancy-pelosi",
       "party": "D",
@@ -363,37 +319,26 @@
       "hasPage": true
     },
     {
+      "name": "Kevin Hern",
+      "slug": "kevin-hern",
+      "party": "R",
+      "chamber": "House",
+      "trades": 3,
+      "buys": 0,
+      "sells": 3,
+      "estLabel": "$98K",
+      "hasPage": false
+    },
+    {
       "name": "Dwight Evans",
       "slug": "dwight-evans",
       "party": "D",
       "chamber": "House",
-      "trades": 3,
-      "buys": 1,
+      "trades": 2,
+      "buys": 0,
       "sells": 2,
-      "estLabel": "$24K",
-      "hasPage": false
-    },
-    {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$65K",
-      "hasPage": false
-    },
-    {
-      "name": "Gilbert Ray Cisneros, Jr.",
-      "slug": "gilbert-ray-cisneros-jr",
-      "party": "D",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 2,
-      "sells": 0,
       "estLabel": "$16K",
-      "hasPage": true
+      "hasPage": false
     },
     {
       "name": "Gary C. Peters",
@@ -404,6 +349,61 @@
       "buys": 0,
       "sells": 1,
       "estLabel": "$33K",
+      "hasPage": false
+    },
+    {
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": true
+    },
+    {
+      "name": "Cliff Bentz",
+      "slug": "cliff-bentz",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
+      "name": "Gilbert Ray Cisneros, Jr.",
+      "slug": "gilbert-ray-cisneros-jr",
+      "party": "D",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": true
+    },
+    {
+      "name": "Julia Letlow",
+      "slug": "julia-letlow",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
+      "name": "Matt Van Epps",
+      "slug": "matt-van-epps",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
       "hasPage": false
     }
   ],
@@ -673,18 +673,6 @@
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0dbb004e-a36f-4554-986d-d8b1a9a4769a/"
     },
     {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
-      "party": "D",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-11-18",
-      "filedDate": "2025-12-15",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033619.pdf"
-    },
-    {
       "member": "Julia Letlow",
       "memberSlug": "julia-letlow",
       "hasPage": false,
@@ -697,31 +685,43 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20030977.pdf"
     },
     {
-      "member": "Tim Moore",
-      "memberSlug": "tim-moore",
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
       "hasPage": false,
-      "party": "R",
+      "party": "D",
       "side": "SELL",
-      "amountBucket": "$100K – $250K",
-      "txDate": "2025-08-13",
-      "filedDate": "2025-09-03",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031020.pdf"
+      "amountBucket": "$1K – $15K",
+      "txDate": "2024-08-07",
+      "filedDate": "2026-12-22",
+      "daysLate": 822,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
+      "hasPage": false,
+      "party": "D",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2022-10-05",
+      "filedDate": "2026-12-22",
+      "daysLate": 1494,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded INTC stock?",
-      "a": "18 members of Congress have disclosed 58 INTC trades since August 2019. The most active is Lucy McBath, with 16 trades, followed by Robert P. Bresnahan, Jr. and Tim Moore. Each trade on this page links to the official filing it came from."
+      "a": "11 members of Congress have disclosed 31 INTC trades since August 2019. The most active is Lucy McBath, with 16 trades, followed by Nancy Pelosi and Kevin Hern. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling INTC?",
-      "a": "Of the 58 disclosed INTC trades, 33 were buys and 25 were sells. By the midpoint of each filed amount bracket, the buying comes to about $4.5M and the selling to about $606K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 31 disclosed INTC trades, 14 were buys and 17 were sells. By the midpoint of each filed amount bracket, the buying comes to about $4.2M and the selling to about $234K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are INTC trades disclosed?",
-      "a": "29% of the disclosed INTC trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "55% of the disclosed INTC trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

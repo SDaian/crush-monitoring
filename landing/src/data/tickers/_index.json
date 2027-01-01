@@ -6,29 +6,12 @@
       "ticker": "MSFT",
       "aliases": [],
       "company": "Microsoft Corporation",
-      "trades": 266,
-      "members": 47,
-      "buys": 142,
-      "sells": 124,
+      "trades": 136,
+      "members": 30,
+      "buys": 79,
+      "sells": 57,
       "lastTx": "2026-12-15",
       "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "nvda",
-      "ticker": "NVDA",
-      "aliases": [],
-      "company": "NVIDIA Corporation",
-      "trades": 255,
-      "members": 40,
-      "buys": 149,
-      "sells": 106,
-      "lastTx": "2026-12-11",
-      "lastFiling": "2026-12-23",
       "indexable": true,
       "industry": {
         "key": "tech",
@@ -42,12 +25,29 @@
         "GOOG"
       ],
       "company": "Alphabet Inc.",
-      "trades": 248,
-      "members": 47,
-      "buys": 134,
-      "sells": 114,
+      "trades": 135,
+      "members": 29,
+      "buys": 68,
+      "sells": 67,
       "lastTx": "2026-11-20",
       "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
+      "slug": "nvda",
+      "ticker": "NVDA",
+      "aliases": [],
+      "company": "NVIDIA Corporation",
+      "trades": 124,
+      "members": 26,
+      "buys": 54,
+      "sells": 70,
+      "lastTx": "2026-12-11",
+      "lastFiling": "2026-12-23",
       "indexable": true,
       "industry": {
         "key": "tech",
@@ -59,10 +59,10 @@
       "ticker": "AAPL",
       "aliases": [],
       "company": "Apple Inc.",
-      "trades": 193,
-      "members": 48,
-      "buys": 102,
-      "sells": 91,
+      "trades": 106,
+      "members": 30,
+      "buys": 59,
+      "sells": 47,
       "lastTx": "2026-12-11",
       "lastFiling": "2026-12-22",
       "indexable": true,
@@ -76,10 +76,10 @@
       "ticker": "AMZN",
       "aliases": [],
       "company": "Amazon.com, Inc.",
-      "trades": 179,
-      "members": 39,
-      "buys": 122,
-      "sells": 57,
+      "trades": 95,
+      "members": 24,
+      "buys": 55,
+      "sells": 40,
       "lastTx": "2026-11-20",
       "lastFiling": "2026-12-22",
       "indexable": true,
@@ -95,45 +95,11 @@
         "FB"
       ],
       "company": "Meta Platforms, Inc.",
-      "trades": 139,
-      "members": 28,
-      "buys": 89,
-      "sells": 50,
+      "trades": 71,
+      "members": 16,
+      "buys": 43,
+      "sells": 28,
       "lastTx": "2026-11-30",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "unh",
-      "ticker": "UNH",
-      "aliases": [],
-      "company": "UnitedHealth Group Incorporated",
-      "trades": 125,
-      "members": 31,
-      "buys": 61,
-      "sells": 64,
-      "lastTx": "2026-11-06",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "avgo",
-      "ticker": "AVGO",
-      "aliases": [],
-      "company": "Broadcom Inc.",
-      "trades": 123,
-      "members": 27,
-      "buys": 70,
-      "sells": 53,
-      "lastTx": "2026-12-11",
       "lastFiling": "2026-12-22",
       "indexable": true,
       "industry": {
@@ -146,10 +112,10 @@
       "ticker": "JPM",
       "aliases": [],
       "company": "JP Morgan Chase & Co.",
-      "trades": 110,
-      "members": 32,
-      "buys": 48,
-      "sells": 62,
+      "trades": 63,
+      "members": 16,
+      "buys": 26,
+      "sells": 37,
       "lastTx": "2026-12-15",
       "lastFiling": "2026-12-22",
       "indexable": true,
@@ -159,14 +125,48 @@
       }
     },
     {
+      "slug": "avgo",
+      "ticker": "AVGO",
+      "aliases": [],
+      "company": "Broadcom Inc.",
+      "trades": 59,
+      "members": 12,
+      "buys": 31,
+      "sells": 28,
+      "lastTx": "2026-12-11",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
+      "slug": "unh",
+      "ticker": "UNH",
+      "aliases": [],
+      "company": "UnitedHealth Group Incorporated",
+      "trades": 58,
+      "members": 15,
+      "buys": 31,
+      "sells": 27,
+      "lastTx": "2026-11-06",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "health",
+        "label": "Health care & pharma"
+      }
+    },
+    {
       "slug": "hd",
       "ticker": "HD",
       "aliases": [],
       "company": "Home Depot, Inc.",
-      "trades": 100,
-      "members": 28,
-      "buys": 50,
-      "sells": 50,
+      "trades": 54,
+      "members": 18,
+      "buys": 23,
+      "sells": 31,
       "lastTx": "2026-11-27",
       "lastFiling": "2026-12-22",
       "indexable": true,
@@ -176,49 +176,66 @@
       }
     },
     {
+      "slug": "mu",
+      "ticker": "MU",
+      "aliases": [],
+      "company": "Micron Technology, Inc.",
+      "trades": 54,
+      "members": 14,
+      "buys": 27,
+      "sells": 27,
+      "lastTx": "2026-11-25",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
+      "slug": "acn",
+      "ticker": "ACN",
+      "aliases": [],
+      "company": "Accenture plc",
+      "trades": 52,
+      "members": 15,
+      "buys": 23,
+      "sells": 29,
+      "lastTx": "2026-12-11",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
+      "slug": "xom",
+      "ticker": "XOM",
+      "aliases": [],
+      "company": "ExxonMobil Holdings Corporation",
+      "trades": 50,
+      "members": 13,
+      "buys": 18,
+      "sells": 28,
+      "lastTx": "2026-12-17",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "energy",
+        "label": "Energy & utilities"
+      }
+    },
+    {
       "slug": "brk-b",
       "ticker": "BRK.B",
       "aliases": [],
       "company": "Berkshire Hathaway Inc. New",
-      "trades": 91,
-      "members": 25,
-      "buys": 44,
-      "sells": 47,
+      "trades": 46,
+      "members": 14,
+      "buys": 21,
+      "sells": 25,
       "lastTx": "2026-11-06",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "lly",
-      "ticker": "LLY",
-      "aliases": [],
-      "company": "Eli Lilly and Company",
-      "trades": 87,
-      "members": 24,
-      "buys": 38,
-      "sells": 49,
-      "lastTx": "2026-11-17",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "v",
-      "ticker": "V",
-      "aliases": [],
-      "company": "Visa Inc.",
-      "trades": 83,
-      "members": 27,
-      "buys": 47,
-      "sells": 36,
-      "lastTx": "2026-12-17",
       "lastFiling": "2026-12-22",
       "indexable": true,
       "industry": {
@@ -231,10 +248,10 @@
       "ticker": "PG",
       "aliases": [],
       "company": "Procter & Gamble Company",
-      "trades": 82,
-      "members": 34,
-      "buys": 43,
-      "sells": 39,
+      "trades": 45,
+      "members": 18,
+      "buys": 26,
+      "sells": 19,
       "lastTx": "2026-11-25",
       "lastFiling": "2026-12-22",
       "indexable": true,
@@ -244,134 +261,32 @@
       }
     },
     {
-      "slug": "acn",
-      "ticker": "ACN",
+      "slug": "csco",
+      "ticker": "CSCO",
       "aliases": [],
-      "company": "Accenture plc",
-      "trades": 78,
-      "members": 21,
-      "buys": 28,
-      "sells": 50,
+      "company": "Cisco Systems, Inc.",
+      "trades": 43,
+      "members": 11,
+      "buys": 18,
+      "sells": 25,
+      "lastTx": "2026-11-24",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
+      "slug": "bkng",
+      "ticker": "BKNG",
+      "aliases": [],
+      "company": "Booking Holdings Inc.",
+      "trades": 42,
+      "members": 6,
+      "buys": 21,
+      "sells": 21,
       "lastTx": "2026-12-11",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "jnj",
-      "ticker": "JNJ",
-      "aliases": [],
-      "company": "Johnson & Johnson",
-      "trades": 78,
-      "members": 24,
-      "buys": 36,
-      "sells": 42,
-      "lastTx": "2026-10-27",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "tsla",
-      "ticker": "TSLA",
-      "aliases": [],
-      "company": "Tesla, Inc.",
-      "trades": 77,
-      "members": 16,
-      "buys": 51,
-      "sells": 26,
-      "lastTx": "2026-11-20",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "autos",
-        "label": "Autos & mobility"
-      }
-    },
-    {
-      "slug": "xom",
-      "ticker": "XOM",
-      "aliases": [],
-      "company": "ExxonMobil Holdings Corporation",
-      "trades": 75,
-      "members": 24,
-      "buys": 29,
-      "sells": 41,
-      "lastTx": "2026-12-17",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "energy",
-        "label": "Energy & utilities"
-      }
-    },
-    {
-      "slug": "nflx",
-      "ticker": "NFLX",
-      "aliases": [],
-      "company": "Netflix, Inc.",
-      "trades": 74,
-      "members": 23,
-      "buys": 41,
-      "sells": 33,
-      "lastTx": "2026-10-02",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "telecom",
-        "label": "Telecom & media"
-      }
-    },
-    {
-      "slug": "amd",
-      "ticker": "AMD",
-      "aliases": [],
-      "company": "Advanced Micro Devices, Inc.",
-      "trades": 71,
-      "members": 17,
-      "buys": 54,
-      "sells": 17,
-      "lastTx": "2026-12-11",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "tsm",
-      "ticker": "TSM",
-      "aliases": [],
-      "company": "Taiwan Semiconductor Manufacturing Company Ltd.",
-      "trades": 71,
-      "members": 14,
-      "buys": 49,
-      "sells": 22,
-      "lastTx": "2026-10-09",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "uber",
-      "ticker": "UBER",
-      "aliases": [],
-      "company": "Uber Technologies, Inc.",
-      "trades": 68,
-      "members": 18,
-      "buys": 35,
-      "sells": 33,
-      "lastTx": "2026-10-20",
       "lastFiling": "2026-12-22",
       "indexable": true,
       "industry": {
@@ -384,232 +299,11 @@
       "ticker": "LRCX",
       "aliases": [],
       "company": "Lam Research Corporation",
-      "trades": 67,
-      "members": 16,
-      "buys": 27,
-      "sells": 40,
+      "trades": 40,
+      "members": 7,
+      "buys": 19,
+      "sells": 21,
       "lastTx": "2026-11-24",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "pep",
-      "ticker": "PEP",
-      "aliases": [],
-      "company": "Pepsico, Inc.",
-      "trades": 67,
-      "members": 28,
-      "buys": 28,
-      "sells": 39,
-      "lastTx": "2026-11-09",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "agriculture",
-        "label": "Agriculture & food"
-      }
-    },
-    {
-      "slug": "mu",
-      "ticker": "MU",
-      "aliases": [],
-      "company": "Micron Technology, Inc.",
-      "trades": 66,
-      "members": 20,
-      "buys": 30,
-      "sells": 36,
-      "lastTx": "2026-11-25",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "ups",
-      "ticker": "UPS",
-      "aliases": [],
-      "company": "United Parcel Service, Inc.",
-      "trades": 66,
-      "members": 20,
-      "buys": 32,
-      "sells": 34,
-      "lastTx": "2026-07-10",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "transport",
-        "label": "Transport & logistics"
-      }
-    },
-    {
-      "slug": "crm",
-      "ticker": "CRM",
-      "aliases": [],
-      "company": "Salesforce, Inc.",
-      "trades": 65,
-      "members": 22,
-      "buys": 33,
-      "sells": 32,
-      "lastTx": "2026-11-06",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "gs",
-      "ticker": "GS",
-      "aliases": [],
-      "company": "Goldman Sachs Group, Inc.",
-      "trades": 64,
-      "members": 21,
-      "buys": 34,
-      "sells": 30,
-      "lastTx": "2026-11-11",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "orcl",
-      "ticker": "ORCL",
-      "aliases": [],
-      "company": "Oracle Corporation",
-      "trades": 64,
-      "members": 19,
-      "buys": 28,
-      "sells": 36,
-      "lastTx": "2026-09-16",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "mrk",
-      "ticker": "MRK",
-      "aliases": [],
-      "company": "Merck & Company, Inc.",
-      "trades": 62,
-      "members": 20,
-      "buys": 30,
-      "sells": 32,
-      "lastTx": "2026-11-06",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "panw",
-      "ticker": "PANW",
-      "aliases": [],
-      "company": "Palo Alto Networks, Inc.",
-      "trades": 61,
-      "members": 20,
-      "buys": 36,
-      "sells": 25,
-      "lastTx": "2026-12-11",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "ibm",
-      "ticker": "IBM",
-      "aliases": [],
-      "company": "International Business Machines Corporation",
-      "trades": 61,
-      "members": 18,
-      "buys": 32,
-      "sells": 29,
-      "lastTx": "2026-11-20",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "csco",
-      "ticker": "CSCO",
-      "aliases": [],
-      "company": "Cisco Systems, Inc.",
-      "trades": 60,
-      "members": 20,
-      "buys": 26,
-      "sells": 34,
-      "lastTx": "2026-11-24",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "abt",
-      "ticker": "ABT",
-      "aliases": [],
-      "company": "Abbott Laboratories",
-      "trades": 60,
-      "members": 23,
-      "buys": 27,
-      "sells": 32,
-      "lastTx": "2026-10-02",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "pltr",
-      "ticker": "PLTR",
-      "aliases": [],
-      "company": "Palantir Technologies Inc.",
-      "trades": 59,
-      "members": 17,
-      "buys": 40,
-      "sells": 19,
-      "lastTx": "2026-10-30",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "defense",
-        "label": "Defense & aerospace"
-      }
-    },
-    {
-      "slug": "intc",
-      "ticker": "INTC",
-      "aliases": [],
-      "company": "Intel Corporation",
-      "trades": 58,
-      "members": 18,
-      "buys": 33,
-      "sells": 25,
-      "lastTx": "2026-12-11",
       "lastFiling": "2026-12-22",
       "indexable": true,
       "industry": {
@@ -622,10 +316,10 @@
       "ticker": "DIS",
       "aliases": [],
       "company": "Walt Disney Company",
-      "trades": 57,
-      "members": 22,
-      "buys": 20,
-      "sells": 37,
+      "trades": 40,
+      "members": 12,
+      "buys": 17,
+      "sells": 23,
       "lastTx": "2026-11-12",
       "lastFiling": "2026-12-22",
       "indexable": true,
@@ -635,99 +329,14 @@
       }
     },
     {
-      "slug": "vz",
-      "ticker": "VZ",
+      "slug": "amd",
+      "ticker": "AMD",
       "aliases": [],
-      "company": "Verizon Communications Inc.",
-      "trades": 57,
-      "members": 20,
-      "buys": 21,
-      "sells": 36,
-      "lastTx": "2026-11-20",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "telecom",
-        "label": "Telecom & media"
-      }
-    },
-    {
-      "slug": "now",
-      "ticker": "NOW",
-      "aliases": [],
-      "company": "ServiceNow, Inc.",
-      "trades": 56,
-      "members": 19,
-      "buys": 28,
-      "sells": 28,
-      "lastTx": "2026-11-06",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "cvx",
-      "ticker": "CVX",
-      "aliases": [],
-      "company": "Chevron Corporation",
-      "trades": 55,
-      "members": 25,
-      "buys": 22,
-      "sells": 32,
-      "lastTx": "2026-12-17",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "energy",
-        "label": "Energy & utilities"
-      }
-    },
-    {
-      "slug": "cmcsa",
-      "ticker": "CMCSA",
-      "aliases": [],
-      "company": "Comcast Corporation",
-      "trades": 55,
-      "members": 18,
-      "buys": 19,
-      "sells": 36,
-      "lastTx": "2026-11-20",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "telecom",
-        "label": "Telecom & media"
-      }
-    },
-    {
-      "slug": "adbe",
-      "ticker": "ADBE",
-      "aliases": [],
-      "company": "Adobe Inc.",
-      "trades": 54,
-      "members": 16,
-      "buys": 27,
-      "sells": 27,
-      "lastTx": "2026-11-12",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "amat",
-      "ticker": "AMAT",
-      "aliases": [],
-      "company": "Applied Materials, Inc.",
-      "trades": 53,
-      "members": 14,
-      "buys": 33,
-      "sells": 20,
+      "company": "Advanced Micro Devices, Inc.",
+      "trades": 39,
+      "members": 10,
+      "buys": 30,
+      "sells": 9,
       "lastTx": "2026-12-11",
       "lastFiling": "2026-12-22",
       "indexable": true,
@@ -737,65 +346,31 @@
       }
     },
     {
-      "slug": "etn",
-      "ticker": "ETN",
+      "slug": "lly",
+      "ticker": "LLY",
       "aliases": [],
-      "company": "Eaton Corporation, PLC",
-      "trades": 52,
-      "members": 16,
-      "buys": 24,
-      "sells": 28,
-      "lastTx": "2026-12-15",
+      "company": "Eli Lilly and Company",
+      "trades": 39,
+      "members": 12,
+      "buys": 20,
+      "sells": 19,
+      "lastTx": "2026-11-17",
       "lastFiling": "2026-12-22",
       "indexable": true,
       "industry": {
-        "key": "industrial",
-        "label": "Manufacturing"
+        "key": "health",
+        "label": "Health care & pharma"
       }
     },
     {
-      "slug": "wmt",
-      "ticker": "WMT",
+      "slug": "ibm",
+      "ticker": "IBM",
       "aliases": [],
-      "company": "Walmart Inc.",
-      "trades": 52,
-      "members": 22,
-      "buys": 25,
-      "sells": 27,
-      "lastTx": "2026-12-17",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "consumer",
-        "label": "Consumer & retail"
-      }
-    },
-    {
-      "slug": "ba",
-      "ticker": "BA",
-      "aliases": [],
-      "company": "Boeing Company",
-      "trades": 52,
-      "members": 16,
-      "buys": 31,
+      "company": "International Business Machines Corporation",
+      "trades": 39,
+      "members": 13,
+      "buys": 18,
       "sells": 21,
-      "lastTx": "2026-10-20",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "defense",
-        "label": "Defense & aerospace"
-      }
-    },
-    {
-      "slug": "anet",
-      "ticker": "ANET",
-      "aliases": [],
-      "company": "Arista Networks, Inc.",
-      "trades": 52,
-      "members": 16,
-      "buys": 27,
-      "sells": 25,
       "lastTx": "2026-11-20",
       "lastFiling": "2026-12-22",
       "indexable": true,
@@ -805,15 +380,15 @@
       }
     },
     {
-      "slug": "intu",
-      "ticker": "INTU",
+      "slug": "uber",
+      "ticker": "UBER",
       "aliases": [],
-      "company": "Intuit Inc.",
-      "trades": 52,
-      "members": 17,
+      "company": "Uber Technologies, Inc.",
+      "trades": 39,
+      "members": 10,
       "buys": 20,
-      "sells": 32,
-      "lastTx": "2026-11-06",
+      "sells": 19,
+      "lastTx": "2026-10-20",
       "lastFiling": "2026-12-22",
       "indexable": true,
       "industry": {
@@ -822,31 +397,14 @@
       }
     },
     {
-      "slug": "wfc",
-      "ticker": "WFC",
+      "slug": "panw",
+      "ticker": "PANW",
       "aliases": [],
-      "company": "Wells Fargo & Company",
-      "trades": 51,
-      "members": 15,
-      "buys": 26,
-      "sells": 25,
-      "lastTx": "2026-12-01",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "bkng",
-      "ticker": "BKNG",
-      "aliases": [],
-      "company": "Booking Holdings Inc.",
-      "trades": 50,
-      "members": 8,
-      "buys": 26,
-      "sells": 24,
+      "company": "Palo Alto Networks, Inc.",
+      "trades": 37,
+      "members": 11,
+      "buys": 23,
+      "sells": 14,
       "lastTx": "2026-12-11",
       "lastFiling": "2026-12-22",
       "indexable": true,
@@ -860,10 +418,10 @@
       "ticker": "T",
       "aliases": [],
       "company": "AT&T Inc.",
-      "trades": 50,
-      "members": 17,
-      "buys": 29,
-      "sells": 21,
+      "trades": 36,
+      "members": 11,
+      "buys": 22,
+      "sells": 14,
       "lastTx": "2026-12-09",
       "lastFiling": "2026-12-22",
       "indexable": true,
@@ -873,88 +431,156 @@
       }
     },
     {
-      "slug": "cost",
-      "ticker": "COST",
+      "slug": "vz",
+      "ticker": "VZ",
       "aliases": [],
-      "company": "Costco Wholesale Corporation",
-      "trades": 48,
-      "members": 21,
-      "buys": 21,
-      "sells": 27,
-      "lastTx": "2026-12-17",
+      "company": "Verizon Communications Inc.",
+      "trades": 36,
+      "members": 13,
+      "buys": 13,
+      "sells": 23,
+      "lastTx": "2026-11-20",
       "lastFiling": "2026-12-22",
       "indexable": true,
       "industry": {
-        "key": "consumer",
-        "label": "Consumer & retail"
+        "key": "telecom",
+        "label": "Telecom & media"
       }
     },
     {
-      "slug": "bsx",
-      "ticker": "BSX",
+      "slug": "ba",
+      "ticker": "BA",
       "aliases": [],
-      "company": "Boston Scientific Corporation",
-      "trades": 48,
-      "members": 12,
-      "buys": 21,
-      "sells": 27,
-      "lastTx": "2026-09-09",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "blk",
-      "ticker": "BLK",
-      "aliases": [],
-      "company": "BlackRock, Inc.",
-      "trades": 48,
-      "members": 17,
-      "buys": 17,
-      "sells": 31,
-      "lastTx": "2026-07-30",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "bac",
-      "ticker": "BAC",
-      "aliases": [],
-      "company": "Bank of America Corporation",
-      "trades": 47,
-      "members": 17,
-      "buys": 19,
-      "sells": 28,
+      "company": "Boeing Company",
+      "trades": 35,
+      "members": 11,
+      "buys": 23,
+      "sells": 12,
       "lastTx": "2026-10-20",
       "lastFiling": "2026-12-22",
       "indexable": true,
       "industry": {
+        "key": "defense",
+        "label": "Defense & aerospace"
+      }
+    },
+    {
+      "slug": "nflx",
+      "ticker": "NFLX",
+      "aliases": [],
+      "company": "Netflix, Inc.",
+      "trades": 35,
+      "members": 11,
+      "buys": 18,
+      "sells": 17,
+      "lastTx": "2026-10-02",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "telecom",
+        "label": "Telecom & media"
+      }
+    },
+    {
+      "slug": "wfc",
+      "ticker": "WFC",
+      "aliases": [],
+      "company": "Wells Fargo & Company",
+      "trades": 34,
+      "members": 10,
+      "buys": 16,
+      "sells": 18,
+      "lastTx": "2026-12-01",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
         "key": "finance",
         "label": "Banks & finance"
       }
     },
     {
-      "slug": "pfe",
-      "ticker": "PFE",
+      "slug": "v",
+      "ticker": "V",
       "aliases": [],
-      "company": "Pfizer, Inc.",
-      "trades": 47,
-      "members": 19,
-      "buys": 21,
-      "sells": 26,
-      "lastTx": "2026-11-05",
+      "company": "Visa Inc.",
+      "trades": 34,
+      "members": 13,
+      "buys": 19,
+      "sells": 15,
+      "lastTx": "2026-12-17",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "finance",
+        "label": "Banks & finance"
+      }
+    },
+    {
+      "slug": "tsm",
+      "ticker": "TSM",
+      "aliases": [],
+      "company": "Taiwan Semiconductor Manufacturing Company Ltd.",
+      "trades": 34,
+      "members": 6,
+      "buys": 25,
+      "sells": 9,
+      "lastTx": "2026-10-09",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
+      "slug": "abt",
+      "ticker": "ABT",
+      "aliases": [],
+      "company": "Abbott Laboratories",
+      "trades": 34,
+      "members": 16,
+      "buys": 14,
+      "sells": 19,
+      "lastTx": "2026-10-02",
       "lastFiling": "2026-12-22",
       "indexable": true,
       "industry": {
         "key": "health",
         "label": "Health care & pharma"
+      }
+    },
+    {
+      "slug": "pep",
+      "ticker": "PEP",
+      "aliases": [],
+      "company": "Pepsico, Inc.",
+      "trades": 34,
+      "members": 15,
+      "buys": 14,
+      "sells": 20,
+      "lastTx": "2026-11-09",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "agriculture",
+        "label": "Agriculture & food"
+      }
+    },
+    {
+      "slug": "amat",
+      "ticker": "AMAT",
+      "aliases": [],
+      "company": "Applied Materials, Inc.",
+      "trades": 33,
+      "members": 8,
+      "buys": 20,
+      "sells": 13,
+      "lastTx": "2026-12-11",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
       }
     },
     {
@@ -962,10 +588,10 @@
       "ticker": "GE",
       "aliases": [],
       "company": "GE Aerospace",
-      "trades": 47,
-      "members": 14,
-      "buys": 14,
-      "sells": 33,
+      "trades": 33,
+      "members": 9,
+      "buys": 9,
+      "sells": 24,
       "lastTx": "2026-09-24",
       "lastFiling": "2026-12-22",
       "indexable": true,
@@ -975,150 +601,31 @@
       }
     },
     {
-      "slug": "pypl",
-      "ticker": "PYPL",
+      "slug": "cmcsa",
+      "ticker": "CMCSA",
       "aliases": [],
-      "company": "PayPal Holdings, Inc.",
-      "trades": 47,
-      "members": 18,
-      "buys": 24,
-      "sells": 23,
-      "lastTx": "2026-07-30",
+      "company": "Comcast Corporation",
+      "trades": 32,
+      "members": 9,
+      "buys": 14,
+      "sells": 18,
+      "lastTx": "2026-11-20",
       "lastFiling": "2026-12-22",
       "indexable": true,
       "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
+        "key": "telecom",
+        "label": "Telecom & media"
       }
     },
     {
-      "slug": "tmo",
-      "ticker": "TMO",
+      "slug": "intc",
+      "ticker": "INTC",
       "aliases": [],
-      "company": "Thermo Fisher Scientific Inc",
-      "trades": 47,
-      "members": 20,
-      "buys": 20,
-      "sells": 27,
-      "lastTx": "2026-11-06",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "ko",
-      "ticker": "KO",
-      "aliases": [],
-      "company": "Coca-Cola Company",
-      "trades": 46,
-      "members": 21,
-      "buys": 26,
-      "sells": 20,
-      "lastTx": "2026-12-17",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "agriculture",
-        "label": "Agriculture & food"
-      }
-    },
-    {
-      "slug": "abbv",
-      "ticker": "ABBV",
-      "aliases": [],
-      "company": "AbbVie Inc.",
-      "trades": 45,
-      "members": 16,
-      "buys": 25,
-      "sells": 20,
-      "lastTx": "2026-11-05",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "asml",
-      "ticker": "ASML",
-      "aliases": [],
-      "company": "ASML Holding N.V. - New York Registry Shares",
-      "trades": 45,
-      "members": 13,
-      "buys": 26,
-      "sells": 19,
-      "lastTx": "2026-12-15",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "bro",
-      "ticker": "BRO",
-      "aliases": [],
-      "company": "Brown & Brown, Inc.",
-      "trades": 45,
+      "company": "Intel Corporation",
+      "trades": 31,
       "members": 11,
-      "buys": 24,
-      "sells": 21,
-      "lastTx": "2026-08-25",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "pwr",
-      "ticker": "PWR",
-      "aliases": [],
-      "company": "Quanta Services, Inc.",
-      "trades": 43,
-      "members": 13,
-      "buys": 15,
-      "sells": 28,
-      "lastTx": "2026-12-14",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "industrial",
-        "label": "Manufacturing"
-      }
-    },
-    {
-      "slug": "pgr",
-      "ticker": "PGR",
-      "aliases": [],
-      "company": "Progressive Corporation",
-      "trades": 43,
-      "members": 13,
-      "buys": 24,
-      "sells": 19,
-      "lastTx": "2026-09-23",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "txn",
-      "ticker": "TXN",
-      "aliases": [],
-      "company": "Texas Instruments Incorporated",
-      "trades": 42,
-      "members": 17,
-      "buys": 20,
-      "sells": 22,
+      "buys": 14,
+      "sells": 17,
       "lastTx": "2026-12-11",
       "lastFiling": "2026-12-22",
       "indexable": true,
@@ -1128,20 +635,88 @@
       }
     },
     {
-      "slug": "lmt",
-      "ticker": "LMT",
+      "slug": "intu",
+      "ticker": "INTU",
       "aliases": [],
-      "company": "Lockheed Martin Corporation",
-      "trades": 42,
-      "members": 18,
-      "buys": 20,
-      "sells": 22,
-      "lastTx": "2026-09-23",
+      "company": "Intuit Inc.",
+      "trades": 31,
+      "members": 11,
+      "buys": 8,
+      "sells": 23,
+      "lastTx": "2026-11-06",
       "lastFiling": "2026-12-22",
       "indexable": true,
       "industry": {
-        "key": "defense",
-        "label": "Defense & aerospace"
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
+      "slug": "crm",
+      "ticker": "CRM",
+      "aliases": [],
+      "company": "Salesforce, Inc.",
+      "trades": 31,
+      "members": 9,
+      "buys": 18,
+      "sells": 13,
+      "lastTx": "2026-11-06",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
+      "slug": "cvx",
+      "ticker": "CVX",
+      "aliases": [],
+      "company": "Chevron Corporation",
+      "trades": 30,
+      "members": 17,
+      "buys": 12,
+      "sells": 18,
+      "lastTx": "2026-12-17",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "energy",
+        "label": "Energy & utilities"
+      }
+    },
+    {
+      "slug": "jnj",
+      "ticker": "JNJ",
+      "aliases": [],
+      "company": "Johnson & Johnson",
+      "trades": 29,
+      "members": 7,
+      "buys": 11,
+      "sells": 18,
+      "lastTx": "2026-10-27",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "health",
+        "label": "Health care & pharma"
+      }
+    },
+    {
+      "slug": "now",
+      "ticker": "NOW",
+      "aliases": [],
+      "company": "ServiceNow, Inc.",
+      "trades": 29,
+      "members": 10,
+      "buys": 13,
+      "sells": 16,
+      "lastTx": "2026-11-06",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
       }
     },
     {
@@ -1149,725 +724,11 @@
       "ticker": "ADI",
       "aliases": [],
       "company": "Analog Devices, Inc.",
-      "trades": 42,
-      "members": 14,
-      "buys": 18,
-      "sells": 24,
-      "lastTx": "2026-10-08",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "mcd",
-      "ticker": "MCD",
-      "aliases": [],
-      "company": "McDonald's Corporation",
-      "trades": 42,
-      "members": 19,
-      "buys": 20,
-      "sells": 22,
-      "lastTx": "2026-11-12",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "consumer",
-        "label": "Consumer & retail"
-      }
-    },
-    {
-      "slug": "dhr",
-      "ticker": "DHR",
-      "aliases": [],
-      "company": "Danaher Corporation",
-      "trades": 41,
-      "members": 18,
-      "buys": 17,
-      "sells": 24,
-      "lastTx": "2026-12-11",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "amgn",
-      "ticker": "AMGN",
-      "aliases": [],
-      "company": "Amgen Inc.",
-      "trades": 41,
-      "members": 19,
-      "buys": 18,
-      "sells": 23,
-      "lastTx": "2026-11-03",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "zts",
-      "ticker": "ZTS",
-      "aliases": [],
-      "company": "Zoetis Inc.",
-      "trades": 41,
-      "members": 12,
-      "buys": 17,
-      "sells": 24,
-      "lastTx": "2026-10-21",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "ma",
-      "ticker": "MA",
-      "aliases": [],
-      "company": "Mastercard Incorporated",
-      "trades": 39,
-      "members": 17,
-      "buys": 18,
-      "sells": 21,
-      "lastTx": "2026-11-06",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "cop",
-      "ticker": "COP",
-      "aliases": [],
-      "company": "ConocoPhillips",
-      "trades": 39,
-      "members": 12,
-      "buys": 20,
-      "sells": 19,
-      "lastTx": "2026-10-05",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "energy",
-        "label": "Energy & utilities"
-      }
-    },
-    {
-      "slug": "ms",
-      "ticker": "MS",
-      "aliases": [],
-      "company": "Morgan Stanley",
-      "trades": 39,
-      "members": 13,
-      "buys": 17,
-      "sells": 22,
-      "lastTx": "2026-09-23",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "axp",
-      "ticker": "AXP",
-      "aliases": [],
-      "company": "American Express Company",
-      "trades": 39,
-      "members": 14,
-      "buys": 24,
-      "sells": 15,
-      "lastTx": "2026-12-11",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "low",
-      "ticker": "LOW",
-      "aliases": [],
-      "company": "Lowe's Companies, Inc.",
-      "trades": 38,
-      "members": 19,
-      "buys": 15,
-      "sells": 23,
-      "lastTx": "2026-12-15",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "consumer",
-        "label": "Consumer & retail"
-      }
-    },
-    {
-      "slug": "wab",
-      "ticker": "WAB",
-      "aliases": [],
-      "company": "Westinghouse Air Brake Technologies Corporation",
-      "trades": 38,
-      "members": 9,
-      "buys": 14,
-      "sells": 24,
-      "lastTx": "2026-08-25",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "transport",
-        "label": "Transport & logistics"
-      }
-    },
-    {
-      "slug": "mck",
-      "ticker": "MCK",
-      "aliases": [],
-      "company": "McKesson Corporation",
-      "trades": 38,
-      "members": 14,
-      "buys": 22,
-      "sells": 16,
-      "lastTx": "2026-11-06",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "nee",
-      "ticker": "NEE",
-      "aliases": [],
-      "company": "NextEra Energy, Inc.",
-      "trades": 38,
-      "members": 17,
-      "buys": 14,
-      "sells": 24,
-      "lastTx": "2026-10-02",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "energy",
-        "label": "Energy & utilities"
-      }
-    },
-    {
-      "slug": "ci",
-      "ticker": "CI",
-      "aliases": [],
-      "company": "The Cigna Group",
-      "trades": 38,
-      "members": 10,
-      "buys": 16,
-      "sells": 22,
-      "lastTx": "2026-05-18",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "payx",
-      "ticker": "PAYX",
-      "aliases": [],
-      "company": "Paychex, Inc.",
-      "trades": 38,
-      "members": 14,
-      "buys": 18,
-      "sells": 20,
-      "lastTx": "2026-08-25",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "business",
-        "label": "Business services"
-      }
-    },
-    {
-      "slug": "mdt",
-      "ticker": "MDT",
-      "aliases": [],
-      "company": "Medtronic plc.",
-      "trades": 38,
-      "members": 14,
-      "buys": 13,
-      "sells": 25,
-      "lastTx": "2026-10-29",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "sbux",
-      "ticker": "SBUX",
-      "aliases": [],
-      "company": "Starbucks Corporation",
-      "trades": 38,
-      "members": 21,
-      "buys": 12,
-      "sells": 26,
-      "lastTx": "2026-10-02",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "consumer",
-        "label": "Consumer & retail"
-      }
-    },
-    {
-      "slug": "app",
-      "ticker": "APP",
-      "aliases": [],
-      "company": "Applovin Corporation",
-      "trades": 37,
-      "members": 7,
-      "buys": 20,
-      "sells": 17,
-      "lastTx": "2026-11-20",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "bmy",
-      "ticker": "BMY",
-      "aliases": [],
-      "company": "Bristol-Myers Squibb Company",
-      "trades": 37,
-      "members": 12,
-      "buys": 15,
-      "sells": 22,
-      "lastTx": "2026-10-30",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "ttd",
-      "ticker": "TTD",
-      "aliases": [],
-      "company": "The Trade Desk, Inc.",
-      "trades": 37,
-      "members": 7,
-      "buys": 18,
-      "sells": 19,
-      "lastTx": "2026-10-20",
-      "lastFiling": "2026-11-10",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "mrvl",
-      "ticker": "MRVL",
-      "aliases": [],
-      "company": "Marvell Technology, Inc.",
-      "trades": 36,
-      "members": 10,
-      "buys": 16,
-      "sells": 20,
-      "lastTx": "2026-11-20",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "hood",
-      "ticker": "HOOD",
-      "aliases": [],
-      "company": "Robinhood Markets, Inc.",
-      "trades": 35,
-      "members": 8,
-      "buys": 18,
-      "sells": 17,
-      "lastTx": "2026-11-20",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "de",
-      "ticker": "DE",
-      "aliases": [],
-      "company": "Deere & Company",
-      "trades": 35,
-      "members": 12,
-      "buys": 15,
-      "sells": 20,
-      "lastTx": "2026-07-10",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "agriculture",
-        "label": "Agriculture & food"
-      }
-    },
-    {
-      "slug": "unp",
-      "ticker": "UNP",
-      "aliases": [],
-      "company": "Union Pacific Corporation",
-      "trades": 35,
-      "members": 15,
-      "buys": 17,
-      "sells": 18,
-      "lastTx": "2026-11-24",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "transport",
-        "label": "Transport & logistics"
-      }
-    },
-    {
-      "slug": "hog",
-      "ticker": "HOG",
-      "aliases": [],
-      "company": "Harley-Davidson, Inc.",
-      "trades": 35,
-      "members": 2,
-      "buys": 22,
-      "sells": 13,
-      "lastTx": "2026-04-07",
-      "lastFiling": "2026-04-28",
-      "indexable": true,
-      "industry": {
-        "key": "autos",
-        "label": "Autos & mobility"
-      }
-    },
-    {
-      "slug": "cvs",
-      "ticker": "CVS",
-      "aliases": [],
-      "company": "CVS Health Corporation",
-      "trades": 34,
-      "members": 13,
-      "buys": 13,
-      "sells": 21,
-      "lastTx": "2026-11-09",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "f",
-      "ticker": "F",
-      "aliases": [],
-      "company": "Ford Motor Company",
-      "trades": 34,
-      "members": 9,
-      "buys": 21,
-      "sells": 13,
-      "lastTx": "2026-11-25",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "autos",
-        "label": "Autos & mobility"
-      }
-    },
-    {
-      "slug": "mdlz",
-      "ticker": "MDLZ",
-      "aliases": [],
-      "company": "Mondelez International, Inc.",
-      "trades": 34,
-      "members": 15,
-      "buys": 10,
-      "sells": 24,
-      "lastTx": "2026-10-29",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "agriculture",
-        "label": "Agriculture & food"
-      }
-    },
-    {
-      "slug": "dash",
-      "ticker": "DASH",
-      "aliases": [],
-      "company": "DoorDash, Inc.",
-      "trades": 34,
-      "members": 9,
-      "buys": 24,
-      "sells": 10,
-      "lastTx": "2026-08-28",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "tdg",
-      "ticker": "TDG",
-      "aliases": [],
-      "company": "Transdigm Group Incorporated",
-      "trades": 34,
-      "members": 10,
-      "buys": 22,
-      "sells": 12,
-      "lastTx": "2026-11-06",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "defense",
-        "label": "Defense & aerospace"
-      }
-    },
-    {
-      "slug": "ceg",
-      "ticker": "CEG",
-      "aliases": [],
-      "company": "Constellation Energy Corporation - Common Stock When-Issued",
-      "trades": 33,
-      "members": 7,
-      "buys": 18,
-      "sells": 15,
-      "lastTx": "2026-12-11",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "energy",
-        "label": "Energy & utilities"
-      }
-    },
-    {
-      "slug": "qcom",
-      "ticker": "QCOM",
-      "aliases": [],
-      "company": "QUALCOMM Incorporated",
-      "trades": 33,
-      "members": 15,
-      "buys": 18,
-      "sells": 15,
-      "lastTx": "2026-12-11",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "shw",
-      "ticker": "SHW",
-      "aliases": [],
-      "company": "Sherwin-Williams Company",
-      "trades": 33,
-      "members": 11,
-      "buys": 15,
-      "sells": 18,
-      "lastTx": "2026-10-09",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "materials",
-        "label": "Materials & chemicals"
-      }
-    },
-    {
-      "slug": "hon",
-      "ticker": "HON",
-      "aliases": [],
-      "company": "Honeywell International Inc.",
-      "trades": 33,
-      "members": 21,
-      "buys": 10,
-      "sells": 23,
-      "lastTx": "2026-10-01",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "industrial",
-        "label": "Manufacturing"
-      }
-    },
-    {
-      "slug": "nvo",
-      "ticker": "NVO",
-      "aliases": [],
-      "company": "Novo Nordisk A/S",
-      "trades": 32,
-      "members": 9,
-      "buys": 19,
-      "sells": 13,
-      "lastTx": "2026-09-10",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "isrg",
-      "ticker": "ISRG",
-      "aliases": [],
-      "company": "Intuitive Surgical, Inc.",
-      "trades": 32,
-      "members": 12,
-      "buys": 15,
-      "sells": 17,
-      "lastTx": "2026-11-06",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "tjx",
-      "ticker": "TJX",
-      "aliases": [],
-      "company": "TJX Companies, Inc.",
-      "trades": 31,
+      "trades": 28,
       "members": 10,
       "buys": 11,
-      "sells": 20,
-      "lastTx": "2026-11-27",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "consumer",
-        "label": "Consumer & retail"
-      }
-    },
-    {
-      "slug": "mmm",
-      "ticker": "MMM",
-      "aliases": [],
-      "company": "3M Company",
-      "trades": 31,
-      "members": 10,
-      "buys": 18,
-      "sells": 13,
-      "lastTx": "2026-11-05",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "industrial",
-        "label": "Manufacturing"
-      }
-    },
-    {
-      "slug": "gddy",
-      "ticker": "GDDY",
-      "aliases": [],
-      "company": "GoDaddy Inc.",
-      "trades": 31,
-      "members": 7,
-      "buys": 13,
-      "sells": 18,
-      "lastTx": "2026-08-18",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "cat",
-      "ticker": "CAT",
-      "aliases": [],
-      "company": "Caterpillar, Inc.",
-      "trades": 30,
-      "members": 12,
-      "buys": 22,
-      "sells": 8,
-      "lastTx": "2026-12-11",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "industrial",
-        "label": "Manufacturing"
-      }
-    },
-    {
-      "slug": "kvue",
-      "ticker": "KVUE",
-      "aliases": [],
-      "company": "Kenvue Inc.",
-      "trades": 30,
-      "members": 9,
-      "buys": 14,
-      "sells": 15,
-      "lastTx": "2026-11-03",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "ph",
-      "ticker": "PH",
-      "aliases": [],
-      "company": "Parker-Hannifin Corporation",
-      "trades": 30,
-      "members": 10,
-      "buys": 13,
       "sells": 17,
-      "lastTx": "2026-10-30",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "industrial",
-        "label": "Manufacturing"
-      }
-    },
-    {
-      "slug": "snps",
-      "ticker": "SNPS",
-      "aliases": [],
-      "company": "Synopsys, Inc.",
-      "trades": 30,
-      "members": 10,
-      "buys": 14,
-      "sells": 15,
-      "lastTx": "2026-10-05",
+      "lastTx": "2026-10-08",
       "lastFiling": "2026-12-22",
       "indexable": true,
       "industry": {
@@ -1880,10 +741,10 @@
       "ticker": "CHRW",
       "aliases": [],
       "company": "C.H. Robinson Worldwide, Inc.",
-      "trades": 30,
-      "members": 5,
-      "buys": 21,
-      "sells": 9,
+      "trades": 28,
+      "members": 3,
+      "buys": 20,
+      "sells": 8,
       "lastTx": "2026-08-25",
       "lastFiling": "2026-12-22",
       "indexable": true,
@@ -1893,139 +754,224 @@
       }
     },
     {
-      "slug": "pm",
-      "ticker": "PM",
+      "slug": "adbe",
+      "ticker": "ADBE",
       "aliases": [],
-      "company": "Philip Morris International Inc",
-      "trades": 30,
-      "members": 10,
-      "buys": 16,
-      "sells": 14,
-      "lastTx": "2026-07-31",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "consumer",
-        "label": "Consumer & retail"
-      }
-    },
-    {
-      "slug": "tsco",
-      "ticker": "TSCO",
-      "aliases": [],
-      "company": "Tractor Supply Company",
-      "trades": 30,
-      "members": 6,
-      "buys": 14,
-      "sells": 16,
-      "lastTx": "2026-08-25",
-      "lastFiling": "2026-09-09",
-      "indexable": true,
-      "industry": {
-        "key": "agriculture",
-        "label": "Agriculture & food"
-      }
-    },
-    {
-      "slug": "baba",
-      "ticker": "BABA",
-      "aliases": [],
-      "company": "Alibaba Group Holding Limited American Depositary Shares each representing eight",
-      "trades": 29,
-      "members": 7,
-      "buys": 20,
-      "sells": 9,
-      "lastTx": "2026-11-05",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "dell",
-      "ticker": "DELL",
-      "aliases": [],
-      "company": "Dell Technologies Inc.",
-      "trades": 29,
-      "members": 11,
-      "buys": 18,
-      "sells": 11,
-      "lastTx": "2026-12-11",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "pld",
-      "ticker": "PLD",
-      "aliases": [],
-      "company": "Prologis, Inc.",
-      "trades": 29,
-      "members": 11,
-      "buys": 21,
-      "sells": 8,
-      "lastTx": "2026-10-15",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "realestate",
-        "label": "Real estate"
-      }
-    },
-    {
-      "slug": "gev",
-      "ticker": "GEV",
-      "aliases": [],
-      "company": "GE Vernova Inc.",
-      "trades": 29,
-      "members": 11,
-      "buys": 8,
-      "sells": 21,
-      "lastTx": "2026-12-11",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "energy",
-        "label": "Energy & utilities"
-      }
-    },
-    {
-      "slug": "cmg",
-      "ticker": "CMG",
-      "aliases": [],
-      "company": "Chipotle Mexican Grill, Inc.",
-      "trades": 29,
-      "members": 11,
-      "buys": 13,
-      "sells": 16,
-      "lastTx": "2026-10-20",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "consumer",
-        "label": "Consumer & retail"
-      }
-    },
-    {
-      "slug": "amt",
-      "ticker": "AMT",
-      "aliases": [],
-      "company": "American Tower Corporation",
+      "company": "Adobe Inc.",
       "trades": 28,
-      "members": 9,
+      "members": 10,
+      "buys": 14,
+      "sells": 14,
+      "lastTx": "2026-11-12",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
+      "slug": "bsx",
+      "ticker": "BSX",
+      "aliases": [],
+      "company": "Boston Scientific Corporation",
+      "trades": 27,
+      "members": 8,
+      "buys": 14,
+      "sells": 13,
+      "lastTx": "2026-09-09",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "health",
+        "label": "Health care & pharma"
+      }
+    },
+    {
+      "slug": "orcl",
+      "ticker": "ORCL",
+      "aliases": [],
+      "company": "Oracle Corporation",
+      "trades": 27,
+      "members": 7,
       "buys": 13,
+      "sells": 14,
+      "lastTx": "2026-09-16",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
+      "slug": "etn",
+      "ticker": "ETN",
+      "aliases": [],
+      "company": "Eaton Corporation, PLC",
+      "trades": 26,
+      "members": 11,
+      "buys": 13,
+      "sells": 13,
+      "lastTx": "2026-12-15",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "industrial",
+        "label": "Manufacturing"
+      }
+    },
+    {
+      "slug": "pltr",
+      "ticker": "PLTR",
+      "aliases": [],
+      "company": "Palantir Technologies Inc.",
+      "trades": 26,
+      "members": 10,
+      "buys": 15,
+      "sells": 11,
+      "lastTx": "2026-10-30",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "defense",
+        "label": "Defense & aerospace"
+      }
+    },
+    {
+      "slug": "bac",
+      "ticker": "BAC",
+      "aliases": [],
+      "company": "Bank of America Corporation",
+      "trades": 26,
+      "members": 7,
+      "buys": 11,
       "sells": 15,
       "lastTx": "2026-10-20",
       "lastFiling": "2026-12-22",
       "indexable": true,
       "industry": {
-        "key": "telecom",
-        "label": "Telecom & media"
+        "key": "finance",
+        "label": "Banks & finance"
+      }
+    },
+    {
+      "slug": "mdt",
+      "ticker": "MDT",
+      "aliases": [],
+      "company": "Medtronic plc.",
+      "trades": 26,
+      "members": 9,
+      "buys": 8,
+      "sells": 18,
+      "lastTx": "2026-10-29",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "health",
+        "label": "Health care & pharma"
+      }
+    },
+    {
+      "slug": "mrvl",
+      "ticker": "MRVL",
+      "aliases": [],
+      "company": "Marvell Technology, Inc.",
+      "trades": 25,
+      "members": 5,
+      "buys": 11,
+      "sells": 14,
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
+      "slug": "mrk",
+      "ticker": "MRK",
+      "aliases": [],
+      "company": "Merck & Company, Inc.",
+      "trades": 25,
+      "members": 8,
+      "buys": 14,
+      "sells": 11,
+      "lastTx": "2026-11-06",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "health",
+        "label": "Health care & pharma"
+      }
+    },
+    {
+      "slug": "bmy",
+      "ticker": "BMY",
+      "aliases": [],
+      "company": "Bristol-Myers Squibb Company",
+      "trades": 25,
+      "members": 7,
+      "buys": 11,
+      "sells": 14,
+      "lastTx": "2026-10-30",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "health",
+        "label": "Health care & pharma"
+      }
+    },
+    {
+      "slug": "tsla",
+      "ticker": "TSLA",
+      "aliases": [],
+      "company": "Tesla, Inc.",
+      "trades": 25,
+      "members": 6,
+      "buys": 19,
+      "sells": 6,
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "autos",
+        "label": "Autos & mobility"
+      }
+    },
+    {
+      "slug": "wab",
+      "ticker": "WAB",
+      "aliases": [],
+      "company": "Westinghouse Air Brake Technologies Corporation",
+      "trades": 25,
+      "members": 5,
+      "buys": 10,
+      "sells": 15,
+      "lastTx": "2026-08-25",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "transport",
+        "label": "Transport & logistics"
+      }
+    },
+    {
+      "slug": "pfe",
+      "ticker": "PFE",
+      "aliases": [],
+      "company": "Pfizer, Inc.",
+      "trades": 25,
+      "members": 11,
+      "buys": 12,
+      "sells": 13,
+      "lastTx": "2026-11-05",
+      "lastFiling": "2026-12-22",
+      "indexable": true,
+      "industry": {
+        "key": "health",
+        "label": "Health care & pharma"
       }
     },
     {
@@ -2033,9 +979,9 @@
       "ticker": "LPLA",
       "aliases": [],
       "company": "LPL Financial Holdings Inc.",
-      "trades": 28,
-      "members": 4,
-      "buys": 20,
+      "trades": 25,
+      "members": 3,
+      "buys": 17,
       "sells": 8,
       "lastTx": "2026-06-11",
       "lastFiling": "2026-12-22",
@@ -2046,156 +992,20 @@
       }
     },
     {
-      "slug": "cci",
-      "ticker": "CCI",
+      "slug": "pypl",
+      "ticker": "PYPL",
       "aliases": [],
-      "company": "Crown Castle Inc.",
-      "trades": 28,
-      "members": 13,
-      "buys": 10,
-      "sells": 18,
-      "lastTx": "2026-08-18",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "telecom",
-        "label": "Telecom & media"
-      }
-    },
-    {
-      "slug": "syk",
-      "ticker": "SYK",
-      "aliases": [],
-      "company": "Stryker Corporation",
-      "trades": 28,
-      "members": 9,
-      "buys": 9,
-      "sells": 19,
-      "lastTx": "2026-11-30",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "fis",
-      "ticker": "FIS",
-      "aliases": [],
-      "company": "Fidelity National Information Services, Inc.",
-      "trades": 28,
-      "members": 9,
-      "buys": 12,
-      "sells": 16,
-      "lastTx": "2026-11-20",
-      "lastFiling": "2026-12-17",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "mkl",
-      "ticker": "MKL",
-      "aliases": [],
-      "company": "Markel Group Inc.",
-      "trades": 28,
-      "members": 3,
-      "buys": 19,
-      "sells": 9,
-      "lastTx": "2026-08-25",
-      "lastFiling": "2026-09-09",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "wbd",
-      "ticker": "WBD",
-      "aliases": [],
-      "company": "Warner Bros. Discovery, Inc. - Series A",
-      "trades": 27,
-      "members": 12,
-      "buys": 7,
-      "sells": 20,
-      "lastTx": "2026-10-07",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "telecom",
-        "label": "Telecom & media"
-      }
-    },
-    {
-      "slug": "schw",
-      "ticker": "SCHW",
-      "aliases": [],
-      "company": "Charles Schwab Corporation",
-      "trades": 27,
-      "members": 14,
-      "buys": 15,
-      "sells": 12,
-      "lastTx": "2026-10-05",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "lhx",
-      "ticker": "LHX",
-      "aliases": [],
-      "company": "L3Harris Technologies, Inc.",
-      "trades": 27,
-      "members": 11,
-      "buys": 14,
-      "sells": 13,
-      "lastTx": "2026-11-16",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "defense",
-        "label": "Defense & aerospace"
-      }
-    },
-    {
-      "slug": "kkr",
-      "ticker": "KKR",
-      "aliases": [],
-      "company": "KKR & Co. Inc.",
-      "trades": 27,
+      "company": "PayPal Holdings, Inc.",
+      "trades": 24,
       "members": 8,
-      "buys": 12,
-      "sells": 15,
-      "lastTx": "2026-11-06",
+      "buys": 14,
+      "sells": 10,
+      "lastTx": "2026-07-30",
       "lastFiling": "2026-12-22",
-      "indexable": true,
+      "indexable": false,
       "industry": {
         "key": "finance",
         "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "cnc",
-      "ticker": "CNC",
-      "aliases": [],
-      "company": "Centene Corporation",
-      "trades": 27,
-      "members": 7,
-      "buys": 19,
-      "sells": 8,
-      "lastTx": "2025-08-18",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
       }
     },
     {
@@ -2203,237 +1013,16 @@
       "ticker": "KLAC",
       "aliases": [],
       "company": "KLA Corporation",
-      "trades": 26,
-      "members": 8,
-      "buys": 14,
-      "sells": 12,
-      "lastTx": "2026-11-20",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "sap",
-      "ticker": "SAP",
-      "aliases": [],
-      "company": "SAP SE ADS",
-      "trades": 26,
-      "members": 7,
-      "buys": 12,
-      "sells": 14,
-      "lastTx": "2026-05-14",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "azn",
-      "ticker": "AZN",
-      "aliases": [],
-      "company": "AstraZeneca PLC - American Depositary Shares",
-      "trades": 26,
-      "members": 8,
-      "buys": 17,
-      "sells": 9,
-      "lastTx": "2026-09-16",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "health",
-        "label": "Health care & pharma"
-      }
-    },
-    {
-      "slug": "c",
-      "ticker": "C",
-      "aliases": [],
-      "company": "Citigroup, Inc.",
-      "trades": 26,
-      "members": 12,
-      "buys": 17,
-      "sells": 9,
-      "lastTx": "2026-11-30",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "vrsk",
-      "ticker": "VRSK",
-      "aliases": [],
-      "company": "Verisk Analytics, Inc.",
-      "trades": 26,
-      "members": 7,
-      "buys": 15,
-      "sells": 11,
-      "lastTx": "2026-08-18",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "business",
-        "label": "Business services"
-      }
-    },
-    {
-      "slug": "bx",
-      "ticker": "BX",
-      "aliases": [],
-      "company": "Blackstone Inc.",
-      "trades": 26,
-      "members": 11,
-      "buys": 13,
-      "sells": 13,
-      "lastTx": "2026-05-15",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "lin",
-      "ticker": "LIN",
-      "aliases": [],
-      "company": "Linde plc",
-      "trades": 26,
-      "members": 14,
-      "buys": 11,
-      "sells": 15,
-      "lastTx": "2026-11-06",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "materials",
-        "label": "Materials & chemicals"
-      }
-    },
-    {
-      "slug": "wday",
-      "ticker": "WDAY",
-      "aliases": [],
-      "company": "Workday, Inc.",
-      "trades": 26,
-      "members": 8,
-      "buys": 14,
-      "sells": 12,
-      "lastTx": "2026-11-20",
-      "lastFiling": "2026-12-15",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "wdc",
-      "ticker": "WDC",
-      "aliases": [],
-      "company": "Western Digital Corporation",
-      "trades": 25,
-      "members": 6,
-      "buys": 16,
-      "sells": 9,
-      "lastTx": "2026-11-25",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "spgi",
-      "ticker": "SPGI",
-      "aliases": [],
-      "company": "S&P Global Inc.",
-      "trades": 25,
-      "members": 14,
-      "buys": 11,
-      "sells": 14,
-      "lastTx": "2026-11-02",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
-      }
-    },
-    {
-      "slug": "fdx",
-      "ticker": "FDX",
-      "aliases": [],
-      "company": "FedEx Corporation",
-      "trades": 25,
-      "members": 9,
-      "buys": 14,
-      "sells": 11,
-      "lastTx": "2026-10-08",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "transport",
-        "label": "Transport & logistics"
-      }
-    },
-    {
-      "slug": "nxpi",
-      "ticker": "NXPI",
-      "aliases": [],
-      "company": "NXP Semiconductors N.V.",
-      "trades": 25,
-      "members": 10,
-      "buys": 15,
-      "sells": 10,
-      "lastTx": "2026-09-17",
-      "lastFiling": "2026-12-22",
-      "indexable": true,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "meli",
-      "ticker": "MELI",
-      "aliases": [],
-      "company": "MercadoLibre, Inc.",
-      "trades": 23,
-      "members": 7,
-      "buys": 15,
-      "sells": 8,
-      "lastTx": "2026-08-20",
-      "lastFiling": "2026-12-22",
-      "indexable": false,
-      "industry": {
-        "key": "tech",
-        "label": "Technology"
-      }
-    },
-    {
-      "slug": "vrt",
-      "ticker": "VRT",
-      "aliases": [],
-      "company": "Vertiv Holdings, LLC",
       "trades": 20,
-      "members": 8,
-      "buys": 9,
-      "sells": 11,
-      "lastTx": "2026-12-11",
+      "members": 7,
+      "buys": 11,
+      "sells": 9,
+      "lastTx": "2026-11-20",
       "lastFiling": "2026-12-22",
       "indexable": false,
       "industry": {
-        "key": "industrial",
-        "label": "Manufacturing"
+        "key": "tech",
+        "label": "Technology"
       }
     },
     {
@@ -2454,32 +1043,32 @@
       }
     },
     {
-      "slug": "emr",
-      "ticker": "EMR",
+      "slug": "asml",
+      "ticker": "ASML",
       "aliases": [],
-      "company": "Emerson Electric Company",
-      "trades": 20,
-      "members": 9,
-      "buys": 10,
-      "sells": 10,
-      "lastTx": "2026-10-05",
+      "company": "ASML Holding N.V. - New York Registry Shares",
+      "trades": 19,
+      "members": 6,
+      "buys": 11,
+      "sells": 8,
+      "lastTx": "2026-12-15",
       "lastFiling": "2026-12-22",
       "indexable": false,
       "industry": {
-        "key": "industrial",
-        "label": "Manufacturing"
+        "key": "tech",
+        "label": "Technology"
       }
     },
     {
-      "slug": "sndk",
-      "ticker": "SNDK",
+      "slug": "dell",
+      "ticker": "DELL",
       "aliases": [],
-      "company": "Sandisk Corporation - Common Stock When-Issued",
-      "trades": 18,
-      "members": 7,
-      "buys": 10,
+      "company": "Dell Technologies Inc.",
+      "trades": 14,
+      "members": 6,
+      "buys": 7,
       "sells": 7,
-      "lastTx": "2026-11-25",
+      "lastTx": "2026-12-11",
       "lastFiling": "2026-12-22",
       "indexable": false,
       "industry": {
@@ -2492,11 +1081,96 @@
       "ticker": "ROK",
       "aliases": [],
       "company": "Rockwell Automation, Inc.",
-      "trades": 18,
-      "members": 5,
-      "buys": 4,
-      "sells": 14,
+      "trades": 14,
+      "members": 2,
+      "buys": 3,
+      "sells": 11,
       "lastTx": "2026-12-15",
+      "lastFiling": "2026-12-22",
+      "indexable": false,
+      "industry": {
+        "key": "industrial",
+        "label": "Manufacturing"
+      }
+    },
+    {
+      "slug": "meli",
+      "ticker": "MELI",
+      "aliases": [],
+      "company": "MercadoLibre, Inc.",
+      "trades": 13,
+      "members": 3,
+      "buys": 7,
+      "sells": 6,
+      "lastTx": "2026-08-20",
+      "lastFiling": "2026-12-22",
+      "indexable": false,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
+      "slug": "sndk",
+      "ticker": "SNDK",
+      "aliases": [],
+      "company": "Sandisk Corporation - Common Stock When-Issued",
+      "trades": 11,
+      "members": 4,
+      "buys": 9,
+      "sells": 2,
+      "lastTx": "2026-11-25",
+      "lastFiling": "2026-12-22",
+      "indexable": false,
+      "industry": {
+        "key": "tech",
+        "label": "Technology"
+      }
+    },
+    {
+      "slug": "vrt",
+      "ticker": "VRT",
+      "aliases": [],
+      "company": "Vertiv Holdings, LLC",
+      "trades": 10,
+      "members": 4,
+      "buys": 3,
+      "sells": 7,
+      "lastTx": "2026-12-11",
+      "lastFiling": "2026-12-22",
+      "indexable": false,
+      "industry": {
+        "key": "industrial",
+        "label": "Manufacturing"
+      }
+    },
+    {
+      "slug": "be",
+      "ticker": "BE",
+      "aliases": [],
+      "company": "Bloom Energy Corporation",
+      "trades": 10,
+      "members": 4,
+      "buys": 7,
+      "sells": 3,
+      "lastTx": "2026-11-20",
+      "lastFiling": "2026-12-22",
+      "indexable": false,
+      "industry": {
+        "key": "energy",
+        "label": "Energy & utilities"
+      }
+    },
+    {
+      "slug": "emr",
+      "ticker": "EMR",
+      "aliases": [],
+      "company": "Emerson Electric Company",
+      "trades": 9,
+      "members": 4,
+      "buys": 4,
+      "sells": 5,
+      "lastTx": "2026-10-05",
       "lastFiling": "2026-12-22",
       "indexable": false,
       "industry": {
@@ -2509,10 +1183,10 @@
       "ticker": "VST",
       "aliases": [],
       "company": "Vistra Corp.",
-      "trades": 17,
-      "members": 6,
-      "buys": 10,
-      "sells": 7,
+      "trades": 8,
+      "members": 3,
+      "buys": 5,
+      "sells": 3,
       "lastTx": "2026-02-19",
       "lastFiling": "2026-12-22",
       "indexable": false,
@@ -2526,10 +1200,10 @@
       "ticker": "SNOW",
       "aliases": [],
       "company": "Snowflake Inc.",
-      "trades": 17,
-      "members": 8,
-      "buys": 12,
-      "sells": 5,
+      "trades": 7,
+      "members": 4,
+      "buys": 4,
+      "sells": 3,
       "lastTx": "2026-10-14",
       "lastFiling": "2026-12-22",
       "indexable": false,
@@ -2539,54 +1213,20 @@
       }
     },
     {
-      "slug": "be",
-      "ticker": "BE",
-      "aliases": [],
-      "company": "Bloom Energy Corporation",
-      "trades": 14,
-      "members": 5,
-      "buys": 10,
-      "sells": 4,
-      "lastTx": "2026-11-20",
-      "lastFiling": "2026-12-22",
-      "indexable": false,
-      "industry": {
-        "key": "energy",
-        "label": "Energy & utilities"
-      }
-    },
-    {
       "slug": "smci",
       "ticker": "SMCI",
       "aliases": [],
       "company": "Super Micro Computer, Inc.",
-      "trades": 11,
-      "members": 5,
-      "buys": 5,
-      "sells": 6,
+      "trades": 2,
+      "members": 1,
+      "buys": 1,
+      "sells": 1,
       "lastTx": "2025-12-31",
       "lastFiling": "2026-01-13",
       "indexable": false,
       "industry": {
         "key": "tech",
         "label": "Technology"
-      }
-    },
-    {
-      "slug": "nu",
-      "ticker": "NU",
-      "aliases": [],
-      "company": "Nu Holdings Ltd.",
-      "trades": 4,
-      "members": 2,
-      "buys": 1,
-      "sells": 3,
-      "lastTx": "2025-05-23",
-      "lastFiling": "2025-06-23",
-      "indexable": false,
-      "industry": {
-        "key": "finance",
-        "label": "Banks & finance"
       }
     }
   ],

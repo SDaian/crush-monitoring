@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 698.22,
-    "chg1d": -1.98,
-    "chg1w": -9.78,
-    "chg1m": 1.12,
-    "rsi14": 43.3,
-    "sma50": 765.08,
-    "sma200": 814.46,
-    "ema8": 742.99,
-    "ema21": 748.52,
-    "emaGap": -0.74,
-    "vsSma50": -8.7,
-    "vsSma200": -14.3,
-    "relVol": 0.69,
+    "asOf": "2026-12-31",
+    "price": 680.21,
+    "chg1d": -2.58,
+    "chg1w": -11.78,
+    "chg1m": -7.02,
+    "rsi14": 41.5,
+    "sma50": 760.76,
+    "sma200": 815.55,
+    "ema8": 729.04,
+    "ema21": 742.31,
+    "emaGap": -1.79,
+    "vsSma50": -10.6,
+    "vsSma200": -16.6,
+    "relVol": 0.83,
     "vol1y": 88.1,
     "high52w": 1213.56,
     "low52w": 285.41,
-    "rangePos": 44.0,
+    "rangePos": 43.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,17 +236,17 @@
         "c": 760.19
       },
       {
-        "d": "2026-12-30",
-        "c": 698.22
+        "d": "2026-12-31",
+        "c": 680.21
       }
     ],
     "signals": [],
     "score": {
       "label": "Strong Sell",
-      "buys": 1,
-      "sells": 5,
+      "buys": 0,
+      "sells": 6,
       "holds": 1,
-      "ratio": -0.571
+      "ratio": -0.857
     },
     "votes": {
       "ema_cross": {
@@ -270,7 +270,7 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       },
       "chg_1w": {
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 66,
-    "members": 20,
-    "congress": 20,
+    "trades": 54,
+    "members": 14,
+    "congress": 14,
     "executive": 0,
-    "whoLabel": "20 members of Congress",
-    "buys": 30,
-    "sells": 36,
+    "whoLabel": "14 members of Congress",
+    "buys": 27,
+    "sells": 27,
     "other": 0,
     "firstTx": "2023-02-23",
     "lastTx": "2026-11-25",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$499K",
-    "estSellLabel": "$337K",
-    "pctLate": 52
+    "estBuyLabel": "$408K",
+    "estSellLabel": "$241K",
+    "pctLate": 61
   },
   "topMembers": [
     {
@@ -308,17 +308,6 @@
       "hasPage": false
     },
     {
-      "name": "John Boozman",
-      "slug": "john-boozman",
-      "party": "R",
-      "chamber": "Senate",
-      "trades": 8,
-      "buys": 0,
-      "sells": 8,
-      "estLabel": "$64K",
-      "hasPage": false
-    },
-    {
       "name": "Gilbert Ray Cisneros, Jr.",
       "slug": "gilbert-ray-cisneros-jr",
       "party": "D",
@@ -328,6 +317,17 @@
       "sells": 3,
       "estLabel": "$40K",
       "hasPage": true
+    },
+    {
+      "name": "John Boozman",
+      "slug": "john-boozman",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 4,
+      "buys": 0,
+      "sells": 4,
+      "estLabel": "$32K",
+      "hasPage": false
     },
     {
       "name": "John J. McGuire III",
@@ -352,28 +352,6 @@
       "hasPage": false
     },
     {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
-    },
-    {
-      "name": "Val T. Hoyle",
-      "slug": "val-t-hoyle",
-      "party": "D",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
-    },
-    {
       "name": "Cleo Fields",
       "slug": "cleo-fields",
       "party": "D",
@@ -385,17 +363,6 @@
       "hasPage": true
     },
     {
-      "name": "Ashley Moody",
-      "slug": "ashley-moody",
-      "party": "R",
-      "chamber": "Senate",
-      "trades": 1,
-      "buys": 1,
-      "sells": 0,
-      "estLabel": "$75K",
-      "hasPage": false
-    },
-    {
       "name": "Alan Armstrong",
       "slug": "alan-armstrong",
       "party": "R",
@@ -405,6 +372,39 @@
       "sells": 0,
       "estLabel": "$33K",
       "hasPage": true
+    },
+    {
+      "name": "Dwight Evans",
+      "slug": "dwight-evans",
+      "party": "D",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$33K",
+      "hasPage": false
+    },
+    {
+      "name": "Dan Newhouse",
+      "slug": "dan-newhouse",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
+      "name": "Harriet M. Hageman",
+      "slug": "harriet-m-hageman",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": false
     }
   ],
   "trades": [
@@ -713,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded MU stock?",
-      "a": "20 members of Congress have disclosed 66 MU trades since February 2023. The most active is Lucy McBath, with 28 trades, followed by John Boozman and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "14 members of Congress have disclosed 54 MU trades since February 2023. The most active is Lucy McBath, with 28 trades, followed by Gilbert Ray Cisneros, Jr. and John Boozman. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling MU?",
-      "a": "Of the 66 disclosed MU trades, 30 were buys and 36 were sells. By the midpoint of each filed amount bracket, the buying comes to about $499K and the selling to about $337K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 54 disclosed MU trades, 27 were buys and 27 were sells. By the midpoint of each filed amount bracket, the buying comes to about $408K and the selling to about $241K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are MU trades disclosed?",
-      "a": "52% of the disclosed MU trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 25, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "61% of the disclosed MU trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 25, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

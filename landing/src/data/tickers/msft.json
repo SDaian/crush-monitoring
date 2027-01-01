@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 462.17,
-    "chg1d": 0.07,
-    "chg1w": 0.71,
-    "chg1m": -5.14,
-    "rsi14": 47.7,
-    "sma50": 491.37,
-    "sma200": 451.42,
-    "ema8": 458.88,
-    "ema21": 462.03,
-    "emaGap": -0.68,
-    "vsSma50": -5.9,
-    "vsSma200": 2.4,
-    "relVol": 0.6,
-    "vol1y": 34.8,
+    "asOf": "2026-12-31",
+    "price": 456.99,
+    "chg1d": -1.12,
+    "chg1w": -0.7,
+    "chg1m": -3.88,
+    "rsi14": 45.0,
+    "sma50": 489.87,
+    "sma200": 451.71,
+    "ema8": 458.46,
+    "ema21": 461.57,
+    "emaGap": -0.67,
+    "vsSma50": -6.7,
+    "vsSma200": 1.2,
+    "relVol": 0.67,
+    "vol1y": 34.9,
     "high52w": 555.8,
     "low52w": 352.83,
-    "rangePos": 54.0,
+    "rangePos": 51.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,17 +236,17 @@
         "c": 466.63
       },
       {
-        "d": "2026-12-30",
-        "c": 462.17
+        "d": "2026-12-31",
+        "c": 456.99
       }
     ],
     "signals": [],
     "score": {
       "label": "Hold",
-      "buys": 3,
-      "sells": 2,
+      "buys": 2,
+      "sells": 3,
       "holds": 2,
-      "ratio": 0.143
+      "ratio": -0.143
     },
     "votes": {
       "ema_cross": {
@@ -274,39 +274,28 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 266,
-    "members": 47,
-    "congress": 46,
+    "trades": 136,
+    "members": 30,
+    "congress": 29,
     "executive": 1,
-    "whoLabel": "46 members of Congress and 1 executive-branch filer",
-    "buys": 142,
-    "sells": 124,
+    "whoLabel": "29 members of Congress and 1 executive-branch filer",
+    "buys": 79,
+    "sells": 57,
     "other": 0,
     "firstTx": "2019-08-23",
     "lastTx": "2026-12-15",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$30.4M",
-    "estSellLabel": "$26.8M",
-    "pctLate": 23
+    "estBuyLabel": "$5.4M",
+    "estSellLabel": "$4.7M",
+    "pctLate": 35
   },
   "topMembers": [
-    {
-      "name": "Josh Gottheimer",
-      "slug": "josh-gottheimer",
-      "party": "D",
-      "chamber": "House",
-      "trades": 44,
-      "buys": 21,
-      "sells": 23,
-      "estLabel": "$49.1M",
-      "hasPage": true
-    },
     {
       "name": "Lucy McBath",
       "slug": "lucy-mcbath",
@@ -319,69 +308,80 @@
       "hasPage": false
     },
     {
-      "name": "Cleo Fields",
-      "slug": "cleo-fields",
+      "name": "Josh Gottheimer",
+      "slug": "josh-gottheimer",
       "party": "D",
       "chamber": "House",
       "trades": 20,
-      "buys": 20,
-      "sells": 0,
-      "estLabel": "$1.5M",
+      "buys": 10,
+      "sells": 10,
+      "estLabel": "$8.1M",
       "hasPage": true
-    },
-    {
-      "name": "Gilbert Ray Cisneros, Jr.",
-      "slug": "gilbert-ray-cisneros-jr",
-      "party": "D",
-      "chamber": "House",
-      "trades": 16,
-      "buys": 11,
-      "sells": 5,
-      "estLabel": "$507K",
-      "hasPage": true
-    },
-    {
-      "name": "Shelley Moore Capito",
-      "slug": "shelley-moore-capito",
-      "party": "R",
-      "chamber": "Senate",
-      "trades": 12,
-      "buys": 0,
-      "sells": 12,
-      "estLabel": "$170K",
-      "hasPage": false
     },
     {
       "name": "David J. Taylor",
       "slug": "david-j-taylor",
       "party": "R",
       "chamber": "House",
-      "trades": 12,
+      "trades": 10,
       "buys": 8,
-      "sells": 4,
-      "estLabel": "$121K",
+      "sells": 2,
+      "estLabel": "$105K",
       "hasPage": false
     },
     {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
+      "name": "Gilbert Ray Cisneros, Jr.",
+      "slug": "gilbert-ray-cisneros-jr",
+      "party": "D",
       "chamber": "House",
-      "trades": 9,
-      "buys": 5,
-      "sells": 4,
-      "estLabel": "$170K",
-      "hasPage": false
-    },
-    {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 9,
+      "trades": 8,
       "buys": 4,
-      "sells": 5,
-      "estLabel": "$97K",
+      "sells": 4,
+      "estLabel": "$303K",
+      "hasPage": true
+    },
+    {
+      "name": "Cleo Fields",
+      "slug": "cleo-fields",
+      "party": "D",
+      "chamber": "House",
+      "trades": 6,
+      "buys": 6,
+      "sells": 0,
+      "estLabel": "$48K",
+      "hasPage": true
+    },
+    {
+      "name": "Julia Letlow",
+      "slug": "julia-letlow",
+      "party": "R",
+      "chamber": "House",
+      "trades": 5,
+      "buys": 3,
+      "sells": 2,
+      "estLabel": "$40K",
+      "hasPage": false
+    },
+    {
+      "name": "Michael A. Rulli",
+      "slug": "michael-a-rulli",
+      "party": "R",
+      "chamber": "House",
+      "trades": 5,
+      "buys": 2,
+      "sells": 3,
+      "estLabel": "$40K",
+      "hasPage": false
+    },
+    {
+      "name": "Thomas H. Kean, Jr.",
+      "slug": "thomas-h-kean-jr",
+      "party": "R",
+      "chamber": "House",
+      "trades": 4,
+      "buys": 0,
+      "sells": 4,
+      "estLabel": "$81K",
       "hasPage": false
     },
     {
@@ -389,22 +389,22 @@
       "slug": "john-boozman",
       "party": "R",
       "chamber": "Senate",
-      "trades": 8,
-      "buys": 7,
+      "trades": 4,
+      "buys": 3,
       "sells": 1,
-      "estLabel": "$64K",
+      "estLabel": "$32K",
       "hasPage": false
     },
     {
-      "name": "Julie Johnson",
-      "slug": "julie-johnson",
-      "party": "D",
+      "name": "John J. McGuire III",
+      "slug": "john-j-mcguire-iii",
+      "party": "R",
       "chamber": "House",
-      "trades": 7,
-      "buys": 0,
-      "sells": 7,
-      "estLabel": "$81K",
-      "hasPage": false
+      "trades": 4,
+      "buys": 3,
+      "sells": 1,
+      "estLabel": "$32K",
+      "hasPage": true
     }
   ],
   "trades": [
@@ -713,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded MSFT stock?",
-      "a": "46 members of Congress and 1 executive-branch filer have disclosed 266 MSFT trades since August 2019. The most active is Josh Gottheimer, with 44 trades, followed by Lucy McBath and Cleo Fields. Each trade on this page links to the official filing it came from."
+      "a": "29 members of Congress and 1 executive-branch filer have disclosed 136 MSFT trades since August 2019. The most active is Lucy McBath, with 37 trades, followed by Josh Gottheimer and David J. Taylor. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling MSFT?",
-      "a": "Of the 266 disclosed MSFT trades, 142 were buys and 124 were sells. By the midpoint of each filed amount bracket, the buying comes to about $30.4M and the selling to about $26.8M. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 136 disclosed MSFT trades, 79 were buys and 57 were sells. By the midpoint of each filed amount bracket, the buying comes to about $5.4M and the selling to about $4.7M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are MSFT trades disclosed?",
-      "a": "23% of the disclosed MSFT trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 15, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "35% of the disclosed MSFT trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 15, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

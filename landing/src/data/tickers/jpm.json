@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 308.22,
+    "asOf": "2026-12-31",
+    "price": 305.3,
     "chg1d": -0.95,
-    "chg1w": 0.23,
-    "chg1m": -4.37,
-    "rsi14": 45.0,
-    "sma50": 322.91,
-    "sma200": 326.49,
-    "ema8": 308.3,
-    "ema21": 310.22,
-    "emaGap": -0.62,
-    "vsSma50": -4.5,
-    "vsSma200": -5.6,
-    "relVol": 0.6,
+    "chg1w": -1.19,
+    "chg1m": -5.8,
+    "rsi14": 41.9,
+    "sma50": 322.31,
+    "sma200": 326.58,
+    "ema8": 307.64,
+    "ema21": 309.77,
+    "emaGap": -0.69,
+    "vsSma50": -5.3,
+    "vsSma200": -6.5,
+    "relVol": 0.57,
     "vol1y": 22.7,
     "high52w": 365.18,
     "low52w": 282.84,
-    "rangePos": 31.0,
+    "rangePos": 27.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,17 +236,17 @@
         "c": 311.5
       },
       {
-        "d": "2026-12-30",
-        "c": 308.22
+        "d": "2026-12-31",
+        "c": 305.3
       }
     ],
     "signals": [],
     "score": {
       "label": "Strong Sell",
-      "buys": 1,
-      "sells": 5,
+      "buys": 0,
+      "sells": 6,
       "holds": 1,
-      "ratio": -0.571
+      "ratio": -0.857
     },
     "votes": {
       "ema_cross": {
@@ -274,26 +274,26 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 110,
-    "members": 32,
-    "congress": 31,
+    "trades": 63,
+    "members": 16,
+    "congress": 15,
     "executive": 1,
-    "whoLabel": "31 members of Congress and 1 executive-branch filer",
-    "buys": 48,
-    "sells": 62,
+    "whoLabel": "15 members of Congress and 1 executive-branch filer",
+    "buys": 26,
+    "sells": 37,
     "other": 0,
     "firstTx": "2019-08-23",
     "lastTx": "2026-12-15",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$476K",
-    "estSellLabel": "$1000K",
-    "pctLate": 50
+    "estBuyLabel": "$275K",
+    "estSellLabel": "$468K",
+    "pctLate": 68
   },
   "topMembers": [
     {
@@ -312,65 +312,10 @@
       "slug": "david-j-taylor",
       "party": "R",
       "chamber": "House",
-      "trades": 8,
-      "buys": 6,
-      "sells": 2,
-      "estLabel": "$64K",
-      "hasPage": false
-    },
-    {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
-      "chamber": "House",
-      "trades": 7,
-      "buys": 4,
-      "sells": 3,
-      "estLabel": "$56K",
-      "hasPage": false
-    },
-    {
-      "name": "Marjorie Taylor Greene",
-      "slug": "marjorie-taylor-greene",
-      "party": "R",
-      "chamber": "House",
-      "trades": 7,
-      "buys": 7,
+      "trades": 5,
+      "buys": 5,
       "sells": 0,
-      "estLabel": "$56K",
-      "hasPage": true
-    },
-    {
-      "name": "Val T. Hoyle",
-      "slug": "val-t-hoyle",
-      "party": "D",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 2,
-      "sells": 4,
-      "estLabel": "$48K",
-      "hasPage": false
-    },
-    {
-      "name": "Scott Franklin",
-      "slug": "scott-franklin",
-      "party": "R",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 1,
-      "sells": 3,
-      "estLabel": "$57K",
-      "hasPage": false
-    },
-    {
-      "name": "John Boozman",
-      "slug": "john-boozman",
-      "party": "R",
-      "chamber": "Senate",
-      "trades": 4,
-      "buys": 0,
-      "sells": 4,
-      "estLabel": "$32K",
+      "estLabel": "$40K",
       "hasPage": false
     },
     {
@@ -396,15 +341,70 @@
       "hasPage": false
     },
     {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
+      "name": "Kevin Hern",
+      "slug": "kevin-hern",
       "party": "R",
       "chamber": "House",
       "trades": 2,
       "buys": 0,
       "sells": 2,
-      "estLabel": "$208K",
+      "estLabel": "$65K",
       "hasPage": false
+    },
+    {
+      "name": "Donald J. Trump",
+      "slug": "donald-j-trump",
+      "party": "R",
+      "chamber": "Executive",
+      "trades": 2,
+      "buys": 1,
+      "sells": 1,
+      "estLabel": "$16K",
+      "hasPage": true
+    },
+    {
+      "name": "Katie Boyd Britt",
+      "slug": "katie-boyd-britt",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 2,
+      "buys": 1,
+      "sells": 1,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Scott Franklin",
+      "slug": "scott-franklin",
+      "party": "R",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 0,
+      "sells": 2,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Markwayne Mullin",
+      "slug": "markwayne-mullin",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$75K",
+      "hasPage": false
+    },
+    {
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$33K",
+      "hasPage": true
     }
   ],
   "trades": [
@@ -713,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded JPM stock?",
-      "a": "31 members of Congress and 1 executive-branch filer have disclosed 110 JPM trades since August 2019. The most active is Lucy McBath, with 36 trades, followed by David J. Taylor and Lisa C. McClain. Each trade on this page links to the official filing it came from."
+      "a": "15 members of Congress and 1 executive-branch filer have disclosed 63 JPM trades since August 2019. The most active is Lucy McBath, with 36 trades, followed by David J. Taylor and Sheldon Whitehouse. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling JPM?",
-      "a": "Of the 110 disclosed JPM trades, 48 were buys and 62 were sells. By the midpoint of each filed amount bracket, the buying comes to about $476K and the selling to about $1000K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 63 disclosed JPM trades, 26 were buys and 37 were sells. By the midpoint of each filed amount bracket, the buying comes to about $275K and the selling to about $468K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are JPM trades disclosed?",
-      "a": "50% of the disclosed JPM trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 15, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "68% of the disclosed JPM trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 15, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

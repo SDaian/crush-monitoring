@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 136.67,
-    "chg1d": -2.46,
-    "chg1w": 1.29,
-    "chg1m": -10.41,
-    "rsi14": 43.8,
-    "sma50": 162.61,
-    "sma200": 197.43,
-    "ema8": 138.27,
-    "ema21": 140.83,
-    "emaGap": -1.82,
-    "vsSma50": -16.0,
-    "vsSma200": -30.8,
-    "relVol": 0.63,
+    "asOf": "2026-12-31",
+    "price": 134.78,
+    "chg1d": -1.38,
+    "chg1w": -4.28,
+    "chg1m": -13.97,
+    "rsi14": 42.5,
+    "sma50": 160.98,
+    "sma200": 197.19,
+    "ema8": 137.49,
+    "ema21": 140.28,
+    "emaGap": -1.98,
+    "vsSma50": -16.3,
+    "vsSma200": -31.7,
+    "relVol": 0.96,
     "vol1y": 53.0,
     "high52w": 239.24,
     "low52w": 119.22,
-    "rangePos": 15.0,
+    "rangePos": 13.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,17 +236,17 @@
         "c": 141.83
       },
       {
-        "d": "2026-12-30",
-        "c": 136.67
+        "d": "2026-12-31",
+        "c": 134.78
       }
     ],
     "signals": [],
     "score": {
       "label": "Strong Sell",
-      "buys": 1,
-      "sells": 5,
+      "buys": 0,
+      "sells": 6,
       "holds": 1,
-      "ratio": -0.571
+      "ratio": -0.857
     },
     "votes": {
       "ema_cross": {
@@ -274,39 +274,28 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 255,
-    "members": 40,
-    "congress": 39,
+    "trades": 124,
+    "members": 26,
+    "congress": 25,
     "executive": 1,
-    "whoLabel": "39 members of Congress and 1 executive-branch filer",
-    "buys": 149,
-    "sells": 106,
+    "whoLabel": "25 members of Congress and 1 executive-branch filer",
+    "buys": 54,
+    "sells": 70,
     "other": 0,
     "firstTx": "2019-08-23",
     "lastTx": "2026-12-11",
     "lastFiling": "2026-12-23",
-    "estBuyLabel": "$11.5M",
-    "estSellLabel": "$11.1M",
-    "pctLate": 29
+    "estBuyLabel": "$1.2M",
+    "estSellLabel": "$4.1M",
+    "pctLate": 44
   },
   "topMembers": [
-    {
-      "name": "Cleo Fields",
-      "slug": "cleo-fields",
-      "party": "D",
-      "chamber": "House",
-      "trades": 50,
-      "buys": 49,
-      "sells": 1,
-      "estLabel": "$9.0M",
-      "hasPage": true
-    },
     {
       "name": "Lucy McBath",
       "slug": "lucy-mcbath",
@@ -323,32 +312,21 @@
       "slug": "gilbert-ray-cisneros-jr",
       "party": "D",
       "chamber": "House",
-      "trades": 14,
-      "buys": 5,
+      "trades": 12,
+      "buys": 3,
       "sells": 9,
-      "estLabel": "$186K",
+      "estLabel": "$145K",
       "hasPage": true
-    },
-    {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 14,
-      "buys": 8,
-      "sells": 6,
-      "estLabel": "$112K",
-      "hasPage": false
     },
     {
       "name": "Daniel Meuser",
       "slug": "daniel-meuser",
       "party": "R",
       "chamber": "House",
-      "trades": 12,
+      "trades": 9,
       "buys": 0,
-      "sells": 12,
-      "estLabel": "$1.6M",
+      "sells": 9,
+      "estLabel": "$72K",
       "hasPage": false
     },
     {
@@ -356,55 +334,77 @@
       "slug": "sheldon-whitehouse",
       "party": "D",
       "chamber": "Senate",
-      "trades": 12,
+      "trades": 7,
       "buys": 0,
-      "sells": 12,
-      "estLabel": "$602K",
+      "sells": 7,
+      "estLabel": "$439K",
       "hasPage": false
     },
     {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
+      "name": "Cleo Fields",
+      "slug": "cleo-fields",
+      "party": "D",
+      "chamber": "House",
+      "trades": 6,
+      "buys": 6,
+      "sells": 0,
+      "estLabel": "$48K",
+      "hasPage": true
+    },
+    {
+      "name": "Maria Elvira Salazar",
+      "slug": "maria-elvira-salazar",
       "party": "R",
       "chamber": "House",
-      "trades": 12,
-      "buys": 8,
-      "sells": 4,
-      "estLabel": "$595K",
-      "hasPage": false
-    },
-    {
-      "name": "Jared Moskowitz",
-      "slug": "jared-moskowitz",
-      "party": "D",
-      "chamber": "House",
-      "trades": 7,
-      "buys": 7,
+      "trades": 5,
+      "buys": 5,
       "sells": 0,
-      "estLabel": "$56K",
+      "estLabel": "$40K",
       "hasPage": false
     },
     {
-      "name": "Josh Gottheimer",
-      "slug": "josh-gottheimer",
-      "party": "D",
+      "name": "John J. McGuire III",
+      "slug": "john-j-mcguire-iii",
+      "party": "R",
       "chamber": "House",
-      "trades": 7,
-      "buys": 1,
-      "sells": 6,
-      "estLabel": "$56K",
+      "trades": 4,
+      "buys": 3,
+      "sells": 1,
+      "estLabel": "$32K",
       "hasPage": true
+    },
+    {
+      "name": "Michael A. Rulli",
+      "slug": "michael-a-rulli",
+      "party": "R",
+      "chamber": "House",
+      "trades": 4,
+      "buys": 2,
+      "sells": 2,
+      "estLabel": "$32K",
+      "hasPage": false
     },
     {
       "name": "Nancy Pelosi",
       "slug": "nancy-pelosi",
       "party": "D",
       "chamber": "House",
-      "trades": 6,
-      "buys": 4,
-      "sells": 2,
-      "estLabel": "$7.7M",
+      "trades": 3,
+      "buys": 2,
+      "sells": 1,
+      "estLabel": "$3.6M",
       "hasPage": true
+    },
+    {
+      "name": "Katie Boyd Britt",
+      "slug": "katie-boyd-britt",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 3,
+      "buys": 2,
+      "sells": 1,
+      "estLabel": "$24K",
+      "hasPage": false
     }
   ],
   "trades": [
@@ -714,15 +714,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded NVDA stock?",
-      "a": "39 members of Congress and 1 executive-branch filer have disclosed 255 NVDA trades since August 2019. The most active is Cleo Fields, with 50 trades, followed by Lucy McBath and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "25 members of Congress and 1 executive-branch filer have disclosed 124 NVDA trades since August 2019. The most active is Lucy McBath, with 48 trades, followed by Gilbert Ray Cisneros, Jr. and Daniel Meuser. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling NVDA?",
-      "a": "Of the 255 disclosed NVDA trades, 149 were buys and 106 were sells. By the midpoint of each filed amount bracket, the buying comes to about $11.5M and the selling to about $11.1M. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 124 disclosed NVDA trades, 54 were buys and 70 were sells. By the midpoint of each filed amount bracket, the buying comes to about $1.2M and the selling to about $4.1M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are NVDA trades disclosed?",
-      "a": "29% of the disclosed NVDA trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 23, 2026."
+      "a": "44% of the disclosed NVDA trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 23, 2026."
     }
   ]
 }

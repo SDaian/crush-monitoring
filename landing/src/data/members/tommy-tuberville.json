@@ -10,9 +10,9 @@
   "former": false,
   "knownAs": [],
   "summary": {
-    "trades": 48,
-    "distinctTickers": 31,
-    "firstTx": "2025-01-10",
+    "trades": 19,
+    "distinctTickers": 15,
+    "firstTx": "2025-12-17",
     "lastTx": "2026-11-30",
     "lastFiling": "2026-12-07",
     "pctLate": 0,
@@ -20,45 +20,45 @@
   },
   "topTickers": [
     {
-      "ticker": "AAPL",
-      "count": 4,
-      "asset": "Apple Inc",
-      "slug": "aapl",
-      "hasPage": true
-    },
-    {
-      "ticker": "GOOGL",
-      "count": 3,
-      "asset": "Alphabet Cl A",
-      "slug": "googl",
-      "hasPage": true
-    },
-    {
-      "ticker": "MSFT",
-      "count": 3,
-      "asset": "Microsoft Corp",
-      "slug": "msft",
+      "ticker": "WAB",
+      "count": 1,
+      "asset": "Westinghouse Air Brake Technologies Corporation Common Stock",
+      "slug": "wab",
       "hasPage": true
     },
     {
       "ticker": "TSCO",
-      "count": 2,
+      "count": 1,
       "asset": "Tractor Supply Company - Common Stock",
       "slug": "tsco",
-      "hasPage": true
+      "hasPage": false
+    },
+    {
+      "ticker": "AWK",
+      "count": 1,
+      "asset": "American Water Works Company, Inc. Common Stock",
+      "slug": "awk",
+      "hasPage": false
     },
     {
       "ticker": "CSX",
-      "count": 2,
+      "count": 1,
       "asset": "CSX Corporation - Common Stock",
       "slug": "csx",
       "hasPage": false
     },
     {
       "ticker": "DUK",
-      "count": 2,
+      "count": 1,
       "asset": "Duke Energy Corporation (Holding Company) Common Stock",
       "slug": "duk",
+      "hasPage": false
+    },
+    {
+      "ticker": "LMT",
+      "count": 1,
+      "asset": "Lockheed Martin Corporation Common Stock",
+      "slug": "lmt",
       "hasPage": false
     }
   ],
@@ -128,8 +128,7 @@
       "filedDate": "2026-07-16",
       "daysLate": 0,
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/392ac3e5-07f6-4f8c-840f-84e9066ffb29/",
-      "bond": false,
-      "tickerSlug": "tsco"
+      "bond": false
     },
     {
       "ticker": "AWK",
@@ -173,8 +172,7 @@
       "filedDate": "2026-07-16",
       "daysLate": 0,
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/392ac3e5-07f6-4f8c-840f-84e9066ffb29/",
-      "bond": false,
-      "tickerSlug": "lmt"
+      "bond": false
     },
     {
       "ticker": "MA",
@@ -185,8 +183,7 @@
       "filedDate": "2026-07-16",
       "daysLate": 0,
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/392ac3e5-07f6-4f8c-840f-84e9066ffb29/",
-      "bond": false,
-      "tickerSlug": "ma"
+      "bond": false
     },
     {
       "ticker": "NEE",
@@ -197,8 +194,7 @@
       "filedDate": "2026-07-16",
       "daysLate": 0,
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/392ac3e5-07f6-4f8c-840f-84e9066ffb29/",
-      "bond": false,
-      "tickerSlug": "nee"
+      "bond": false
     },
     {
       "ticker": "PFE",
@@ -285,376 +281,9 @@
       "amended": "2026-08-05",
       "bond": false,
       "tickerSlug": "googl"
-    },
-    {
-      "ticker": "PEP",
-      "asset": "Pepsico Inc",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-10-07",
-      "filedDate": "2025-11-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1a5e6752-653a-4b11-82b6-efd51d466bb6/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "pep"
-    },
-    {
-      "ticker": "OC",
-      "asset": "Owens Corning Inc",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-10-07",
-      "filedDate": "2025-11-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1a5e6752-653a-4b11-82b6-efd51d466bb6/",
-      "amended": "2026-08-05",
-      "bond": false
-    },
-    {
-      "ticker": "MSFT",
-      "asset": "Microsoft Corp",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-10-07",
-      "filedDate": "2025-11-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1a5e6752-653a-4b11-82b6-efd51d466bb6/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "msft"
-    },
-    {
-      "ticker": "AAPL",
-      "asset": "Apple Inc",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-10-07",
-      "filedDate": "2025-11-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1a5e6752-653a-4b11-82b6-efd51d466bb6/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "aapl"
-    },
-    {
-      "ticker": "GOOGL",
-      "asset": "Alphabet Inc. - Class A Common Stock",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-10-07",
-      "filedDate": "2025-11-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1a5e6752-653a-4b11-82b6-efd51d466bb6/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "googl"
-    },
-    {
-      "ticker": "ORCL",
-      "asset": "Oracle Corporation Common Stock",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-10-07",
-      "filedDate": "2025-11-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1a5e6752-653a-4b11-82b6-efd51d466bb6/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "orcl"
-    },
-    {
-      "ticker": "—",
-      "asset": "BIRMINGHAM ALA GO WTS SER. 2018 B Rate/Coupon: 5.0% Matures: 12/01/2043",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-10-07",
-      "filedDate": "2025-11-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1a5e6752-653a-4b11-82b6-efd51d466bb6/",
-      "amended": "2026-08-05",
-      "bond": true
-    },
-    {
-      "ticker": "BMY",
-      "asset": "Bristol-Myers Squibb Company",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "bmy"
-    },
-    {
-      "ticker": "PYPL",
-      "asset": "Paypal Holdings",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "pypl"
-    },
-    {
-      "ticker": "DUK",
-      "asset": "Duke Energy Corp",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
-      "amended": "2026-08-05",
-      "bond": false
-    },
-    {
-      "ticker": "GS",
-      "asset": "Goldman Sachs Group",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "gs"
-    },
-    {
-      "ticker": "LLY",
-      "asset": "Eli Lilly and Company",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "lly"
-    },
-    {
-      "ticker": "MA",
-      "asset": "Mastercard Inc",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "ma"
-    },
-    {
-      "ticker": "MSFT",
-      "asset": "Microsoft Corp",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "msft"
-    },
-    {
-      "ticker": "—",
-      "asset": "Qualcomm Inc",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
-      "amended": "2026-08-05",
-      "bond": false
-    },
-    {
-      "ticker": "USIG",
-      "asset": "iShares Broad USD Investment Grade Corporate Bond",
-      "side": "BUY",
-      "amountBucket": "$50K – $100K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
-      "amended": "2026-08-05",
-      "bond": false
-    },
-    {
-      "ticker": "JPM",
-      "asset": "JP Morgan Chase & Company",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "jpm"
-    },
-    {
-      "ticker": "GOOGL",
-      "asset": "Alphabet Cl A",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "googl"
-    },
-    {
-      "ticker": "AMGN",
-      "asset": "Amgen Inc",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "amgn"
-    },
-    {
-      "ticker": "AAPL",
-      "asset": "Apple Inc",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "aapl"
-    },
-    {
-      "ticker": "ADM",
-      "asset": "Archer Daniels Midland",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
-      "amended": "2026-08-05",
-      "bond": false
-    },
-    {
-      "ticker": "CSX",
-      "asset": "CSX Corp",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
-      "amended": "2026-08-05",
-      "bond": false
-    },
-    {
-      "ticker": "STZ",
-      "asset": "Constellation Brands Inc",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-04-15",
-      "filedDate": "2025-05-15",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/014817f0-9809-457f-8ac5-048948608e02/",
-      "amended": "2026-08-05",
-      "bond": false
-    },
-    {
-      "ticker": "TSCO",
-      "asset": "Tractor Supply Company",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-01-10",
-      "filedDate": "2025-02-14",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/d1afafd0-a78f-44ef-ae47-da99dfb01317/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "tsco"
-    },
-    {
-      "ticker": "CARR",
-      "asset": "Carrier Global Corp",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-01-10",
-      "filedDate": "2025-02-14",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/d1afafd0-a78f-44ef-ae47-da99dfb01317/",
-      "amended": "2026-08-05",
-      "bond": false
-    },
-    {
-      "ticker": "TXN",
-      "asset": "Texas Instruments Incorporated - Common Stock",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-01-10",
-      "filedDate": "2025-02-14",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/d1afafd0-a78f-44ef-ae47-da99dfb01317/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "txn"
-    },
-    {
-      "ticker": "DEO",
-      "asset": "Diageo Plc ADR",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-01-10",
-      "filedDate": "2025-02-14",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/d1afafd0-a78f-44ef-ae47-da99dfb01317/",
-      "amended": "2026-08-05",
-      "bond": false
-    },
-    {
-      "ticker": "MSFT",
-      "asset": "Microsoft Corp",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-01-10",
-      "filedDate": "2025-02-14",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/d1afafd0-a78f-44ef-ae47-da99dfb01317/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "msft"
-    },
-    {
-      "ticker": "AAPL",
-      "asset": "Apple Inc",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-01-10",
-      "filedDate": "2025-02-14",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/d1afafd0-a78f-44ef-ae47-da99dfb01317/",
-      "amended": "2026-08-05",
-      "bond": false,
-      "tickerSlug": "aapl"
     }
   ],
-  "tradesShown": 48,
+  "tradesShown": 19,
   "holdings": {
     "available": true,
     "filingDate": "2026-08-11",
@@ -695,7 +324,7 @@
         "expiration": null,
         "contracts": null,
         "firstBuy": null,
-        "tickerSlug": "c"
+        "tickerSlug": null
       },
       {
         "kind": "stock",
@@ -785,7 +414,7 @@
         "expiration": null,
         "contracts": null,
         "firstBuy": null,
-        "tickerSlug": "pm"
+        "tickerSlug": null
       },
       {
         "kind": "stock",
@@ -815,7 +444,7 @@
         "expiration": null,
         "contracts": null,
         "firstBuy": null,
-        "tickerSlug": "wmt"
+        "tickerSlug": null
       },
       {
         "kind": "stock",
@@ -830,7 +459,7 @@
         "expiration": null,
         "contracts": null,
         "firstBuy": null,
-        "tickerSlug": "abbv"
+        "tickerSlug": null
       },
       {
         "kind": "stock",
@@ -845,7 +474,7 @@
         "expiration": null,
         "contracts": null,
         "firstBuy": null,
-        "tickerSlug": "gs"
+        "tickerSlug": null
       },
       {
         "kind": "stock",
@@ -890,7 +519,7 @@
         "expiration": null,
         "contracts": null,
         "firstBuy": null,
-        "tickerSlug": "qcom"
+        "tickerSlug": null
       },
       {
         "kind": "stock",
@@ -905,7 +534,7 @@
         "expiration": null,
         "contracts": null,
         "firstBuy": null,
-        "tickerSlug": "tsco"
+        "tickerSlug": null
       }
     ],
     "options": []
@@ -914,7 +543,7 @@
     "available": false,
     "reason": "no_benchmark",
     "pricedBuys": 0,
-    "stockBuys": 4
+    "stockBuys": 3
   },
   "committees": {
     "reason": "assigned",
@@ -971,58 +600,12 @@
         "tickers": [
           {
             "ticker": "TSCO",
-            "count": 2
-          },
-          {
-            "ticker": "PEP",
-            "count": 1
-          },
-          {
-            "ticker": "ADM",
-            "count": 1
-          },
-          {
-            "ticker": "STZ",
-            "count": 1
-          },
-          {
-            "ticker": "DEO",
             "count": 1
           }
         ],
         "more": 0,
-        "symbols": 5,
-        "trades": 6
-      },
-      {
-        "sector": "health",
-        "label": "Health care & pharma",
-        "committees": [
-          "Senate Health, Education, Labor & Pensions",
-          "Senate Veterans' Affairs",
-          "Senate Aging"
-        ],
-        "tickers": [
-          {
-            "ticker": "PFE",
-            "count": 1
-          },
-          {
-            "ticker": "BMY",
-            "count": 1
-          },
-          {
-            "ticker": "LLY",
-            "count": 1
-          },
-          {
-            "ticker": "AMGN",
-            "count": 1
-          }
-        ],
-        "more": 0,
-        "symbols": 4,
-        "trades": 4
+        "symbols": 1,
+        "trades": 1
       },
       {
         "sector": "defense",
@@ -1039,21 +622,39 @@
         "more": 0,
         "symbols": 1,
         "trades": 1
+      },
+      {
+        "sector": "health",
+        "label": "Health care & pharma",
+        "committees": [
+          "Senate Health, Education, Labor & Pensions",
+          "Senate Veterans' Affairs",
+          "Senate Aging"
+        ],
+        "tickers": [
+          {
+            "ticker": "PFE",
+            "count": 1
+          }
+        ],
+        "more": 0,
+        "symbols": 1,
+        "trades": 1
       }
     ],
     "coverage": {
-      "classified": 27,
-      "total": 31
+      "classified": 12,
+      "total": 15
     }
   },
   "faq": [
     {
       "q": "What stocks does Tommy Tuberville trade?",
-      "a": "Tommy Tuberville has disclosed 48 trades across 31 tickers since January 2025. The most traded are AAPL (4), GOOGL (3) and MSFT (3). Each trade on this page links to the official filing it came from."
+      "a": "Tommy Tuberville has disclosed 19 trades across 15 tickers since December 2025. The most traded are WAB (1), TSCO (1) and AWK (1). Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Does Tommy Tuberville disclose trades on time?",
-      "a": "Yes. None of Tommy Tuberville's 48 disclosed trades was filed late: each arrived within the STOCK Act's 45-day legal maximum. The newest filing arrived on Dec 7, 2026."
+      "a": "Yes. None of Tommy Tuberville's 19 disclosed trades was filed late: each arrived within the STOCK Act's 45-day legal maximum. The newest filing arrived on Dec 7, 2026."
     },
     {
       "q": "What stocks does Tommy Tuberville own?",

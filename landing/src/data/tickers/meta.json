@@ -14,24 +14,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 705.19,
-    "chg1d": -2.34,
-    "chg1w": -3.67,
-    "chg1m": 11.32,
-    "rsi14": 57.0,
-    "sma50": 649.0,
-    "sma200": 631.05,
-    "ema8": 714.77,
-    "ema21": 689.74,
-    "emaGap": 3.63,
-    "vsSma50": 8.7,
-    "vsSma200": 11.7,
-    "relVol": 0.8,
-    "vol1y": 43.4,
+    "asOf": "2026-12-31",
+    "price": 703.04,
+    "chg1d": -0.3,
+    "chg1w": -3.72,
+    "chg1m": 8.5,
+    "rsi14": 56.2,
+    "sma50": 649.17,
+    "sma200": 631.45,
+    "ema8": 712.16,
+    "ema21": 690.95,
+    "emaGap": 3.07,
+    "vsSma50": 8.3,
+    "vsSma200": 11.3,
+    "relVol": 0.56,
+    "vol1y": 43.3,
     "high52w": 777.59,
     "low52w": 525.72,
-    "rangePos": 71.0,
+    "rangePos": 70.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -238,8 +238,8 @@
         "c": 736.89
       },
       {
-        "d": "2026-12-30",
-        "c": 705.19
+        "d": "2026-12-31",
+        "c": 703.04
       }
     ],
     "signals": [],
@@ -282,20 +282,20 @@
     }
   },
   "summary": {
-    "trades": 139,
-    "members": 28,
-    "congress": 27,
+    "trades": 71,
+    "members": 16,
+    "congress": 15,
     "executive": 1,
-    "whoLabel": "27 members of Congress and 1 executive-branch filer",
-    "buys": 89,
-    "sells": 50,
+    "whoLabel": "15 members of Congress and 1 executive-branch filer",
+    "buys": 43,
+    "sells": 28,
     "other": 0,
     "firstTx": "2019-08-23",
     "lastTx": "2026-11-30",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$2.1M",
-    "estSellLabel": "$808K",
-    "pctLate": 39
+    "estBuyLabel": "$737K",
+    "estSellLabel": "$224K",
+    "pctLate": 66
   },
   "topMembers": [
     {
@@ -307,72 +307,6 @@
       "buys": 22,
       "sells": 17,
       "estLabel": "$312K",
-      "hasPage": false
-    },
-    {
-      "name": "Cleo Fields",
-      "slug": "cleo-fields",
-      "party": "D",
-      "chamber": "House",
-      "trades": 13,
-      "buys": 13,
-      "sells": 0,
-      "estLabel": "$1.3M",
-      "hasPage": true
-    },
-    {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 10,
-      "buys": 2,
-      "sells": 8,
-      "estLabel": "$80K",
-      "hasPage": false
-    },
-    {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
-      "chamber": "House",
-      "trades": 7,
-      "buys": 4,
-      "sells": 3,
-      "estLabel": "$56K",
-      "hasPage": false
-    },
-    {
-      "name": "Gilbert Ray Cisneros, Jr.",
-      "slug": "gilbert-ray-cisneros-jr",
-      "party": "D",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 4,
-      "sells": 2,
-      "estLabel": "$48K",
-      "hasPage": true
-    },
-    {
-      "name": "Jonathan L. Jackson",
-      "slug": "jonathan-l-jackson",
-      "party": "D",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 4,
-      "sells": 2,
-      "estLabel": "$48K",
-      "hasPage": false
-    },
-    {
-      "name": "Kelly Morrison",
-      "slug": "kelly-morrison",
-      "party": "D",
-      "chamber": "House",
-      "trades": 5,
-      "buys": 5,
-      "sells": 0,
-      "estLabel": "$89K",
       "hasPage": false
     },
     {
@@ -398,14 +332,80 @@
       "hasPage": false
     },
     {
-      "name": "John Boozman",
-      "slug": "john-boozman",
+      "name": "Gilbert Ray Cisneros, Jr.",
+      "slug": "gilbert-ray-cisneros-jr",
+      "party": "D",
+      "chamber": "House",
+      "trades": 4,
+      "buys": 2,
+      "sells": 2,
+      "estLabel": "$32K",
+      "hasPage": true
+    },
+    {
+      "name": "Dan Crenshaw",
+      "slug": "dan-crenshaw",
+      "party": "R",
+      "chamber": "House",
+      "trades": 3,
+      "buys": 1,
+      "sells": 2,
+      "estLabel": "$24K",
+      "hasPage": false
+    },
+    {
+      "name": "Michael A. Rulli",
+      "slug": "michael-a-rulli",
+      "party": "R",
+      "chamber": "House",
+      "trades": 3,
+      "buys": 2,
+      "sells": 1,
+      "estLabel": "$24K",
+      "hasPage": false
+    },
+    {
+      "name": "Cleo Fields",
+      "slug": "cleo-fields",
+      "party": "D",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 2,
+      "sells": 0,
+      "estLabel": "$250K",
+      "hasPage": true
+    },
+    {
+      "name": "Jared Moskowitz",
+      "slug": "jared-moskowitz",
+      "party": "D",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 2,
+      "sells": 0,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Donald J. Trump",
+      "slug": "donald-j-trump",
+      "party": "R",
+      "chamber": "Executive",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$75K",
+      "hasPage": true
+    },
+    {
+      "name": "Markwayne Mullin",
+      "slug": "markwayne-mullin",
       "party": "R",
       "chamber": "Senate",
-      "trades": 4,
-      "buys": 4,
+      "trades": 1,
+      "buys": 1,
       "sells": 0,
-      "estLabel": "$32K",
+      "estLabel": "$75K",
       "hasPage": false
     }
   ],
@@ -715,15 +715,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded META stock?",
-      "a": "27 members of Congress and 1 executive-branch filer have disclosed 139 META trades since August 2019. The most active is Lucy McBath, with 39 trades, followed by Cleo Fields and Robert P. Bresnahan, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "15 members of Congress and 1 executive-branch filer have disclosed 71 META trades since August 2019. The most active is Lucy McBath, with 39 trades, followed by Julia Letlow and Maria Elvira Salazar. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling META?",
-      "a": "Of the 139 disclosed META trades, 89 were buys and 50 were sells. By the midpoint of each filed amount bracket, the buying comes to about $2.1M and the selling to about $808K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 71 disclosed META trades, 43 were buys and 28 were sells. By the midpoint of each filed amount bracket, the buying comes to about $737K and the selling to about $224K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are META trades disclosed?",
-      "a": "39% of the disclosed META trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 30, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "66% of the disclosed META trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 30, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

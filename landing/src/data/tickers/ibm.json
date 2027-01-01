@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 285.59,
-    "chg1d": 0.38,
-    "chg1w": 1.72,
-    "chg1m": 16.45,
-    "rsi14": 65.4,
-    "sma50": 257.48,
-    "sma200": 246.67,
-    "ema8": 281.38,
-    "ema21": 272.96,
-    "emaGap": 3.08,
-    "vsSma50": 10.9,
-    "vsSma200": 15.8,
-    "relVol": 0.4,
+    "asOf": "2026-12-31",
+    "price": 279.25,
+    "chg1d": -2.22,
+    "chg1w": -0.3,
+    "chg1m": 13.27,
+    "rsi14": 58.3,
+    "sma50": 258.22,
+    "sma200": 246.78,
+    "ema8": 280.91,
+    "ema21": 273.54,
+    "emaGap": 2.7,
+    "vsSma50": 8.1,
+    "vsSma200": 13.2,
+    "relVol": 0.35,
     "vol1y": 52.0,
     "high52w": 329.23,
     "low52w": 205.77,
-    "rangePos": 65.0,
+    "rangePos": 60.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,17 +236,17 @@
         "c": 284.53
       },
       {
-        "d": "2026-12-30",
-        "c": 285.59
+        "d": "2026-12-31",
+        "c": 279.25
       }
     ],
     "signals": [],
     "score": {
       "label": "Strong Buy",
-      "buys": 6,
-      "sells": 0,
+      "buys": 5,
+      "sells": 1,
       "holds": 1,
-      "ratio": 0.857
+      "ratio": 0.571
     },
     "votes": {
       "ema_cross": {
@@ -274,26 +274,26 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 61,
-    "members": 18,
-    "congress": 18,
+    "trades": 39,
+    "members": 13,
+    "congress": 13,
     "executive": 0,
-    "whoLabel": "18 members of Congress",
-    "buys": 32,
-    "sells": 29,
+    "whoLabel": "13 members of Congress",
+    "buys": 18,
+    "sells": 21,
     "other": 0,
     "firstTx": "2019-08-23",
     "lastTx": "2026-11-20",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$470K",
-    "estSellLabel": "$422K",
-    "pctLate": 16
+    "estBuyLabel": "$267K",
+    "estSellLabel": "$309K",
+    "pctLate": 21
   },
   "topMembers": [
     {
@@ -301,33 +301,11 @@
       "slug": "gilbert-ray-cisneros-jr",
       "party": "D",
       "chamber": "House",
-      "trades": 11,
-      "buys": 6,
+      "trades": 9,
+      "buys": 4,
       "sells": 5,
-      "estLabel": "$186K",
+      "estLabel": "$170K",
       "hasPage": true
-    },
-    {
-      "name": "Lloyd Doggett",
-      "slug": "lloyd-doggett",
-      "party": "D",
-      "chamber": "House",
-      "trades": 7,
-      "buys": 7,
-      "sells": 0,
-      "estLabel": "$56K",
-      "hasPage": false
-    },
-    {
-      "name": "Jonathan L. Jackson",
-      "slug": "jonathan-l-jackson",
-      "party": "D",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 3,
-      "sells": 3,
-      "estLabel": "$207K",
-      "hasPage": false
     },
     {
       "name": "Maria Elvira Salazar",
@@ -341,17 +319,6 @@
       "hasPage": false
     },
     {
-      "name": "Josh Gottheimer",
-      "slug": "josh-gottheimer",
-      "party": "D",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 1,
-      "sells": 5,
-      "estLabel": "$48K",
-      "hasPage": true
-    },
-    {
       "name": "David J. Taylor",
       "slug": "david-j-taylor",
       "party": "R",
@@ -360,6 +327,17 @@
       "buys": 2,
       "sells": 2,
       "estLabel": "$81K",
+      "hasPage": false
+    },
+    {
+      "name": "Lloyd Doggett",
+      "slug": "lloyd-doggett",
+      "party": "D",
+      "chamber": "House",
+      "trades": 4,
+      "buys": 4,
+      "sells": 0,
+      "estLabel": "$32K",
       "hasPage": false
     },
     {
@@ -374,25 +352,25 @@
       "hasPage": false
     },
     {
-      "name": "Julie Johnson",
-      "slug": "julie-johnson",
+      "name": "Josh Gottheimer",
+      "slug": "josh-gottheimer",
       "party": "D",
       "chamber": "House",
       "trades": 3,
       "buys": 0,
       "sells": 3,
       "estLabel": "$24K",
-      "hasPage": false
+      "hasPage": true
     },
     {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
+      "name": "Jonathan L. Jackson",
+      "slug": "jonathan-l-jackson",
+      "party": "D",
       "chamber": "House",
-      "trades": 3,
-      "buys": 3,
-      "sells": 0,
-      "estLabel": "$24K",
+      "trades": 2,
+      "buys": 0,
+      "sells": 2,
+      "estLabel": "$83K",
       "hasPage": false
     },
     {
@@ -404,6 +382,28 @@
       "buys": 2,
       "sells": 0,
       "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": true
+    },
+    {
+      "name": "Harriet M. Hageman",
+      "slug": "harriet-m-hageman",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
       "hasPage": false
     }
   ],
@@ -713,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded IBM stock?",
-      "a": "18 members of Congress have disclosed 61 IBM trades since August 2019. The most active is Gilbert Ray Cisneros, Jr., with 11 trades, followed by Lloyd Doggett and Jonathan L. Jackson. Each trade on this page links to the official filing it came from."
+      "a": "13 members of Congress have disclosed 39 IBM trades since August 2019. The most active is Gilbert Ray Cisneros, Jr., with 9 trades, followed by Maria Elvira Salazar and David J. Taylor. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling IBM?",
-      "a": "Of the 61 disclosed IBM trades, 32 were buys and 29 were sells. By the midpoint of each filed amount bracket, the buying comes to about $470K and the selling to about $422K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 39 disclosed IBM trades, 18 were buys and 21 were sells. By the midpoint of each filed amount bracket, the buying comes to about $267K and the selling to about $309K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are IBM trades disclosed?",
-      "a": "16% of the disclosed IBM trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "21% of the disclosed IBM trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

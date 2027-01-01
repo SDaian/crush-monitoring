@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 137.38,
-    "chg1d": 1.8,
-    "chg1w": 5.18,
-    "chg1m": 40.0,
-    "rsi14": 78.0,
-    "sma50": 109.28,
-    "sma200": 107.5,
-    "ema8": 131.79,
-    "ema21": 122.94,
-    "emaGap": 7.2,
-    "vsSma50": 25.7,
-    "vsSma200": 27.8,
-    "relVol": 0.73,
-    "vol1y": 39.9,
+    "asOf": "2026-12-31",
+    "price": 134.25,
+    "chg1d": -2.28,
+    "chg1w": 2.41,
+    "chg1m": 32.03,
+    "rsi14": 70.8,
+    "sma50": 109.83,
+    "sma200": 107.77,
+    "ema8": 132.34,
+    "ema21": 123.97,
+    "emaGap": 6.75,
+    "vsSma50": 22.2,
+    "vsSma200": 24.6,
+    "relVol": 0.4,
+    "vol1y": 40.0,
     "high52w": 137.38,
     "low52w": 73.35,
-    "rangePos": 100.0,
+    "rangePos": 95.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,18 +236,11 @@
         "c": 133.23
       },
       {
-        "d": "2026-12-30",
-        "c": 137.38
+        "d": "2026-12-31",
+        "c": 134.25
       }
     ],
-    "signals": [
-      {
-        "type": "new_52w_high",
-        "asof": "2026-12-30",
-        "label": "New 52-week high",
-        "dir": "bull"
-      }
-    ],
+    "signals": [],
     "score": {
       "label": "Strong Buy",
       "buys": 6,
@@ -287,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 60,
-    "members": 20,
-    "congress": 19,
+    "trades": 43,
+    "members": 11,
+    "congress": 10,
     "executive": 1,
-    "whoLabel": "19 members of Congress and 1 executive-branch filer",
-    "buys": 26,
-    "sells": 34,
+    "whoLabel": "10 members of Congress and 1 executive-branch filer",
+    "buys": 18,
+    "sells": 25,
     "other": 0,
     "firstTx": "2019-08-23",
     "lastTx": "2026-11-24",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$349K",
-    "estSellLabel": "$388K",
-    "pctLate": 47
+    "estBuyLabel": "$193K",
+    "estSellLabel": "$225K",
+    "pctLate": 58
   },
   "topMembers": [
     {
@@ -326,28 +319,6 @@
       "hasPage": false
     },
     {
-      "name": "Richard McCormick",
-      "slug": "richard-mccormick",
-      "party": "R",
-      "chamber": "House",
-      "trades": 5,
-      "buys": 2,
-      "sells": 3,
-      "estLabel": "$40K",
-      "hasPage": false
-    },
-    {
-      "name": "Jared Moskowitz",
-      "slug": "jared-moskowitz",
-      "party": "D",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 3,
-      "sells": 0,
-      "estLabel": "$49K",
-      "hasPage": false
-    },
-    {
       "name": "Gilbert Ray Cisneros, Jr.",
       "slug": "gilbert-ray-cisneros-jr",
       "party": "D",
@@ -370,26 +341,15 @@
       "hasPage": false
     },
     {
-      "name": "John Boozman",
-      "slug": "john-boozman",
+      "name": "Richard McCormick",
+      "slug": "richard-mccormick",
       "party": "R",
-      "chamber": "Senate",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
-    },
-    {
-      "name": "Josh Gottheimer",
-      "slug": "josh-gottheimer",
-      "party": "D",
       "chamber": "House",
-      "trades": 2,
+      "trades": 3,
       "buys": 0,
-      "sells": 2,
-      "estLabel": "$16K",
-      "hasPage": true
+      "sells": 3,
+      "estLabel": "$24K",
+      "hasPage": false
     },
     {
       "name": "Julia Letlow",
@@ -403,14 +363,47 @@
       "hasPage": false
     },
     {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
       "party": "R",
-      "chamber": "House",
-      "trades": 2,
+      "chamber": "Senate",
+      "trades": 1,
       "buys": 1,
+      "sells": 0,
+      "estLabel": "$33K",
+      "hasPage": true
+    },
+    {
+      "name": "Donald J. Trump",
+      "slug": "donald-j-trump",
+      "party": "R",
+      "chamber": "Executive",
+      "trades": 1,
+      "buys": 0,
       "sells": 1,
-      "estLabel": "$16K",
+      "estLabel": "$8K",
+      "hasPage": true
+    },
+    {
+      "name": "John Boozman",
+      "slug": "john-boozman",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
+      "name": "Linda T. Sánchez",
+      "slug": "linda-t-s-nchez",
+      "party": "D",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
       "hasPage": false
     }
   ],
@@ -720,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded CSCO stock?",
-      "a": "19 members of Congress and 1 executive-branch filer have disclosed 60 CSCO trades since August 2019. The most active is Lucy McBath, with 21 trades, followed by Maria Elvira Salazar and Richard McCormick. Each trade on this page links to the official filing it came from."
+      "a": "10 members of Congress and 1 executive-branch filer have disclosed 43 CSCO trades since August 2019. The most active is Lucy McBath, with 21 trades, followed by Maria Elvira Salazar and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling CSCO?",
-      "a": "Of the 60 disclosed CSCO trades, 26 were buys and 34 were sells. By the midpoint of each filed amount bracket, the buying comes to about $349K and the selling to about $388K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 43 disclosed CSCO trades, 18 were buys and 25 were sells. By the midpoint of each filed amount bracket, the buying comes to about $193K and the selling to about $225K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are CSCO trades disclosed?",
-      "a": "47% of the disclosed CSCO trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 24, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "58% of the disclosed CSCO trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 24, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

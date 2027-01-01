@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 45.33,
-    "chg1d": -1.48,
-    "chg1w": -1.13,
-    "chg1m": 1.18,
-    "rsi14": 51.2,
+    "asOf": "2026-12-31",
+    "price": 45.88,
+    "chg1d": 1.22,
+    "chg1w": -1.39,
+    "chg1m": 3.53,
+    "rsi14": 54.4,
     "sma50": 44.53,
-    "sma200": 49.36,
-    "ema8": 45.93,
-    "ema21": 45.32,
-    "emaGap": 1.33,
-    "vsSma50": 1.8,
-    "vsSma200": -8.2,
-    "relVol": 0.58,
+    "sma200": 49.23,
+    "ema8": 45.92,
+    "ema21": 45.37,
+    "emaGap": 1.2,
+    "vsSma50": 3.0,
+    "vsSma200": -6.8,
+    "relVol": 0.46,
     "vol1y": 41.5,
     "high52w": 98.65,
     "low52w": 41.58,
-    "rangePos": 7.0,
+    "rangePos": 8.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,8 +236,8 @@
         "c": 47.05
       },
       {
-        "d": "2026-12-30",
-        "c": 45.33
+        "d": "2026-12-31",
+        "c": 45.88
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 48,
-    "members": 12,
-    "congress": 11,
+    "trades": 27,
+    "members": 8,
+    "congress": 7,
     "executive": 1,
-    "whoLabel": "11 members of Congress and 1 executive-branch filer",
-    "buys": 21,
-    "sells": 27,
+    "whoLabel": "7 members of Congress and 1 executive-branch filer",
+    "buys": 14,
+    "sells": 13,
     "other": 0,
     "firstTx": "2023-02-23",
     "lastTx": "2026-09-09",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$193K",
-    "estSellLabel": "$424K",
-    "pctLate": 19
+    "estBuyLabel": "$137K",
+    "estSellLabel": "$263K",
+    "pctLate": 26
   },
   "topMembers": [
     {
@@ -301,10 +301,10 @@
       "slug": "gilbert-ray-cisneros-jr",
       "party": "D",
       "chamber": "House",
-      "trades": 18,
-      "buys": 9,
-      "sells": 9,
-      "estLabel": "$144K",
+      "trades": 9,
+      "buys": 7,
+      "sells": 2,
+      "estLabel": "$72K",
       "hasPage": true
     },
     {
@@ -312,21 +312,10 @@
       "slug": "kevin-hern",
       "party": "R",
       "chamber": "House",
-      "trades": 7,
+      "trades": 6,
       "buys": 0,
-      "sells": 7,
-      "estLabel": "$239K",
-      "hasPage": false
-    },
-    {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
-      "chamber": "House",
-      "trades": 5,
-      "buys": 2,
-      "sells": 3,
-      "estLabel": "$40K",
+      "sells": 6,
+      "estLabel": "$207K",
       "hasPage": false
     },
     {
@@ -341,28 +330,6 @@
       "hasPage": false
     },
     {
-      "name": "John Boozman",
-      "slug": "john-boozman",
-      "party": "R",
-      "chamber": "Senate",
-      "trades": 3,
-      "buys": 1,
-      "sells": 2,
-      "estLabel": "$24K",
-      "hasPage": false
-    },
-    {
-      "name": "Bruce Westerman",
-      "slug": "bruce-westerman",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
-    },
-    {
       "name": "Donald J. Trump",
       "slug": "donald-j-trump",
       "party": "R",
@@ -374,25 +341,14 @@
       "hasPage": true
     },
     {
-      "name": "Val T. Hoyle",
-      "slug": "val-t-hoyle",
-      "party": "D",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
-    },
-    {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
+      "name": "John Boozman",
+      "slug": "john-boozman",
       "party": "R",
-      "chamber": "House",
-      "trades": 1,
+      "chamber": "Senate",
+      "trades": 2,
       "buys": 0,
-      "sells": 1,
-      "estLabel": "$33K",
+      "sells": 2,
+      "estLabel": "$16K",
       "hasPage": false
     },
     {
@@ -404,6 +360,28 @@
       "buys": 1,
       "sells": 0,
       "estLabel": "$33K",
+      "hasPage": false
+    },
+    {
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": true
+    },
+    {
+      "name": "Harriet M. Hageman",
+      "slug": "harriet-m-hageman",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
       "hasPage": false
     }
   ],
@@ -697,31 +675,31 @@
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/d3daa40b-123d-4451-9974-02bf5a96d8da/"
     },
     {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
+      "hasPage": false,
       "party": "D",
-      "side": "BUY",
+      "side": "SELL",
       "amountBucket": "$1K – $15K",
-      "txDate": "2025-11-18",
-      "filedDate": "2025-12-15",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033619.pdf"
+      "txDate": "2023-09-08",
+      "filedDate": "2026-12-22",
+      "daysLate": 1156,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded BSX stock?",
-      "a": "11 members of Congress and 1 executive-branch filer have disclosed 48 BSX trades since February 2023. The most active is Gilbert Ray Cisneros, Jr., with 18 trades, followed by Kevin Hern and Lisa C. McClain. Each trade on this page links to the official filing it came from."
+      "a": "7 members of Congress and 1 executive-branch filer have disclosed 27 BSX trades since February 2023. The most active is Gilbert Ray Cisneros, Jr., with 9 trades, followed by Kevin Hern and Lucy McBath. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling BSX?",
-      "a": "Of the 48 disclosed BSX trades, 21 were buys and 27 were sells. By the midpoint of each filed amount bracket, the buying comes to about $193K and the selling to about $424K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 27 disclosed BSX trades, 14 were buys and 13 were sells. By the midpoint of each filed amount bracket, the buying comes to about $137K and the selling to about $263K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are BSX trades disclosed?",
-      "a": "19% of the disclosed BSX trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Sep 9, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "26% of the disclosed BSX trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Sep 9, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

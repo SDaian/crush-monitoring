@@ -12,20 +12,20 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 51.2,
-    "chg1d": -0.48,
-    "chg1w": 1.58,
-    "chg1m": 8.37,
-    "rsi14": 70.7,
-    "sma50": 47.1,
+    "asOf": "2026-12-31",
+    "price": 51.14,
+    "chg1d": -0.18,
+    "chg1w": 0.55,
+    "chg1m": 9.27,
+    "rsi14": 69.8,
+    "sma50": 47.23,
     "sma200": 47.05,
-    "ema8": 50.69,
-    "ema21": 49.39,
-    "emaGap": 2.62,
-    "vsSma50": 8.7,
-    "vsSma200": 8.8,
-    "relVol": 0.7,
+    "ema8": 50.79,
+    "ema21": 49.55,
+    "emaGap": 2.5,
+    "vsSma50": 8.3,
+    "vsSma200": 8.7,
+    "relVol": 0.34,
     "vol1y": 27.5,
     "high52w": 51.45,
     "low52w": 38.91,
@@ -236,24 +236,17 @@
         "c": 51.29
       },
       {
-        "d": "2026-12-30",
-        "c": 51.2
+        "d": "2026-12-31",
+        "c": 51.14
       }
     ],
-    "signals": [
-      {
-        "type": "golden_cross",
-        "asof": "2026-12-30",
-        "label": "Golden cross (50-day above 200-day)",
-        "dir": "bull"
-      }
-    ],
+    "signals": [],
     "score": {
       "label": "Strong Buy",
       "buys": 6,
-      "sells": 1,
-      "holds": 0,
-      "ratio": 0.714
+      "sells": 0,
+      "holds": 1,
+      "ratio": 0.857
     },
     "votes": {
       "ema_cross": {
@@ -273,7 +266,7 @@
         "muted": false
       },
       "rsi": {
-        "vote": -1,
+        "vote": 0,
         "muted": false
       },
       "chg_1m": {
@@ -287,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 57,
-    "members": 20,
-    "congress": 19,
+    "trades": 36,
+    "members": 13,
+    "congress": 12,
     "executive": 1,
-    "whoLabel": "19 members of Congress and 1 executive-branch filer",
-    "buys": 21,
-    "sells": 36,
+    "whoLabel": "12 members of Congress and 1 executive-branch filer",
+    "buys": 13,
+    "sells": 23,
     "other": 0,
     "firstTx": "2019-08-23",
     "lastTx": "2026-11-20",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$549K",
-    "estSellLabel": "$812K",
-    "pctLate": 37
+    "estBuyLabel": "$271K",
+    "estSellLabel": "$492K",
+    "pctLate": 56
   },
   "topMembers": [
     {
@@ -312,28 +305,6 @@
       "buys": 6,
       "sells": 7,
       "estLabel": "$104K",
-      "hasPage": false
-    },
-    {
-      "name": "Tim Moore",
-      "slug": "tim-moore",
-      "party": "R",
-      "chamber": "House",
-      "trades": 9,
-      "buys": 6,
-      "sells": 3,
-      "estLabel": "$478K",
-      "hasPage": false
-    },
-    {
-      "name": "Julie Johnson",
-      "slug": "julie-johnson",
-      "party": "D",
-      "chamber": "House",
-      "trades": 5,
-      "buys": 0,
-      "sells": 5,
-      "estLabel": "$40K",
       "hasPage": false
     },
     {
@@ -392,25 +363,47 @@
       "hasPage": false
     },
     {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
+      "name": "Tim Moore",
+      "slug": "tim-moore",
       "party": "R",
       "chamber": "House",
-      "trades": 2,
-      "buys": 1,
+      "trades": 1,
+      "buys": 0,
       "sells": 1,
-      "estLabel": "$16K",
+      "estLabel": "$33K",
       "hasPage": false
     },
     {
-      "name": "Sheldon Whitehouse",
-      "slug": "sheldon-whitehouse",
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": true
+    },
+    {
+      "name": "Gary C. Peters",
+      "slug": "gary-c-peters",
       "party": "D",
       "chamber": "Senate",
-      "trades": 2,
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
+      "name": "Julie Johnson",
+      "slug": "julie-johnson",
+      "party": "D",
+      "chamber": "House",
+      "trades": 1,
       "buys": 0,
-      "sells": 2,
-      "estLabel": "$16K",
+      "sells": 1,
+      "estLabel": "$8K",
       "hasPage": false
     }
   ],
@@ -692,43 +685,43 @@
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0dbb004e-a36f-4554-986d-d8b1a9a4769a/"
     },
     {
-      "member": "Tim Moore",
-      "memberSlug": "tim-moore",
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
       "hasPage": false,
-      "party": "R",
+      "party": "D",
       "side": "BUY",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-12-10",
-      "filedDate": "2025-12-19",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033670.pdf"
+      "amountBucket": "$1K – $15K",
+      "txDate": "2023-07-19",
+      "filedDate": "2026-12-22",
+      "daysLate": 1207,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
-      "member": "Tim Moore",
-      "memberSlug": "tim-moore",
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
       "hasPage": false,
-      "party": "R",
+      "party": "D",
       "side": "SELL",
-      "amountBucket": "$100K – $250K",
-      "txDate": "2025-11-19",
-      "filedDate": "2025-12-02",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033564.pdf"
+      "amountBucket": "$1K – $15K",
+      "txDate": "2023-06-05",
+      "filedDate": "2026-12-22",
+      "daysLate": 1251,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded VZ stock?",
-      "a": "19 members of Congress and 1 executive-branch filer have disclosed 57 VZ trades since August 2019. The most active is Lucy McBath, with 13 trades, followed by Tim Moore and Julie Johnson. Each trade on this page links to the official filing it came from."
+      "a": "12 members of Congress and 1 executive-branch filer have disclosed 36 VZ trades since August 2019. The most active is Lucy McBath, with 13 trades, followed by Donald J. Trump and Harriet M. Hageman. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling VZ?",
-      "a": "Of the 57 disclosed VZ trades, 21 were buys and 36 were sells. By the midpoint of each filed amount bracket, the buying comes to about $549K and the selling to about $812K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 36 disclosed VZ trades, 13 were buys and 23 were sells. By the midpoint of each filed amount bracket, the buying comes to about $271K and the selling to about $492K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are VZ trades disclosed?",
-      "a": "37% of the disclosed VZ trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "56% of the disclosed VZ trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 20, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

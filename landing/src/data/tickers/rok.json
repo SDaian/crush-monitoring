@@ -12,24 +12,24 @@
   },
   "indexable": false,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 398.02,
-    "chg1d": -1.52,
-    "chg1w": 0.17,
-    "chg1m": 0.59,
-    "rsi14": 50.4,
-    "sma50": 403.27,
-    "sma200": 425.97,
-    "ema8": 399.39,
-    "ema21": 396.76,
-    "emaGap": 0.66,
-    "vsSma50": -1.3,
-    "vsSma200": -6.6,
-    "relVol": 0.43,
-    "vol1y": 36.3,
+    "asOf": "2026-12-31",
+    "price": 390.87,
+    "chg1d": -1.8,
+    "chg1w": -2.98,
+    "chg1m": -4.14,
+    "rsi14": 46.1,
+    "sma50": 402.54,
+    "sma200": 426.14,
+    "ema8": 397.5,
+    "ema21": 396.23,
+    "emaGap": 0.32,
+    "vsSma50": -2.9,
+    "vsSma200": -8.3,
+    "relVol": 0.35,
+    "vol1y": 36.4,
     "high52w": 495.08,
     "low52w": 348.51,
-    "rangePos": 34.0,
+    "rangePos": 29.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,24 +236,17 @@
         "c": 404.33
       },
       {
-        "d": "2026-12-30",
-        "c": 398.02
+        "d": "2026-12-31",
+        "c": 390.87
       }
     ],
-    "signals": [
-      {
-        "type": "lose_sma50",
-        "asof": "2026-12-30",
-        "label": "Lost the 50-day average",
-        "dir": "bear"
-      }
-    ],
+    "signals": [],
     "score": {
-      "label": "Hold",
-      "buys": 2,
-      "sells": 3,
+      "label": "Strong Sell",
+      "buys": 0,
+      "sells": 5,
       "holds": 2,
-      "ratio": -0.143
+      "ratio": -0.714
     },
     "votes": {
       "ema_cross": {
@@ -277,30 +270,30 @@
         "muted": false
       },
       "chg_1m": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       },
       "chg_1w": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 18,
-    "members": 5,
-    "congress": 5,
+    "trades": 14,
+    "members": 2,
+    "congress": 2,
     "executive": 0,
-    "whoLabel": "5 members of Congress",
-    "buys": 4,
-    "sells": 14,
+    "whoLabel": "2 members of Congress",
+    "buys": 3,
+    "sells": 11,
     "other": 0,
     "firstTx": "2023-06-15",
     "lastTx": "2026-12-15",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$32K",
-    "estSellLabel": "$1.1M",
-    "pctLate": 17
+    "estBuyLabel": "$24K",
+    "estSellLabel": "$1.0M",
+    "pctLate": 21
   },
   "topMembers": [
     {
@@ -323,39 +316,6 @@
       "buys": 3,
       "sells": 0,
       "estLabel": "$24K",
-      "hasPage": false
-    },
-    {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
-    },
-    {
-      "name": "George Whitesides",
-      "slug": "george-whitesides",
-      "party": "D",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$75K",
-      "hasPage": false
-    },
-    {
-      "name": "Tim Moore",
-      "slug": "tim-moore",
-      "party": "R",
-      "chamber": "House",
-      "trades": 1,
-      "buys": 0,
-      "sells": 1,
-      "estLabel": "$33K",
       "hasPage": false
     }
   ],
@@ -493,54 +453,6 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf"
     },
     {
-      "member": "Robert P. Bresnahan, Jr.",
-      "memberSlug": "robert-p-bresnahan-jr",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-04-08",
-      "filedDate": "2025-04-28",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030238.pdf"
-    },
-    {
-      "member": "George Whitesides",
-      "memberSlug": "george-whitesides",
-      "hasPage": false,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$50K – $100K",
-      "txDate": "2025-03-24",
-      "filedDate": "2025-04-23",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027982.pdf"
-    },
-    {
-      "member": "Robert P. Bresnahan, Jr.",
-      "memberSlug": "robert-p-bresnahan-jr",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-02-25",
-      "filedDate": "2025-03-27",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029034.pdf"
-    },
-    {
-      "member": "Tim Moore",
-      "memberSlug": "tim-moore",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-02-21",
-      "filedDate": "2025-03-11",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027944.pdf"
-    },
-    {
       "member": "Lucy McBath",
       "memberSlug": "lucy-mcbath",
       "hasPage": false,
@@ -577,19 +489,19 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
   ],
-  "tradesShown": 18,
+  "tradesShown": 14,
   "faq": [
     {
       "q": "Who in Congress has traded ROK stock?",
-      "a": "5 members of Congress have disclosed 18 ROK trades since June 2023. The most active is Kevin Hern, with 11 trades, followed by Lucy McBath and Robert P. Bresnahan, Jr.. Each trade on this page links to the official filing it came from."
+      "a": "2 members of Congress have disclosed 14 ROK trades since June 2023. The most active is Kevin Hern, with 11 trades, followed by Lucy McBath. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling ROK?",
-      "a": "Of the 18 disclosed ROK trades, 4 were buys and 14 were sells. By the midpoint of each filed amount bracket, the buying comes to about $32K and the selling to about $1.1M. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 14 disclosed ROK trades, 3 were buys and 11 were sells. By the midpoint of each filed amount bracket, the buying comes to about $24K and the selling to about $1.0M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are ROK trades disclosed?",
-      "a": "17% of the disclosed ROK trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 15, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "21% of the disclosed ROK trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 15, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

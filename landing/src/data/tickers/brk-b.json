@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 591.0,
-    "chg1d": 0.02,
-    "chg1w": 1.17,
-    "chg1m": 2.94,
-    "rsi14": 66.2,
-    "sma50": 570.16,
-    "sma200": 512.88,
-    "ema8": 584.73,
-    "ema21": 577.75,
-    "emaGap": 1.21,
-    "vsSma50": 3.7,
-    "vsSma200": 15.2,
-    "relVol": 0.42,
+    "asOf": "2026-12-31",
+    "price": 586.94,
+    "chg1d": -0.75,
+    "chg1w": 0.26,
+    "chg1m": 2.3,
+    "rsi14": 60.8,
+    "sma50": 571.11,
+    "sma200": 513.36,
+    "ema8": 585.28,
+    "ema21": 578.62,
+    "emaGap": 1.15,
+    "vsSma50": 2.8,
+    "vsSma200": 14.3,
+    "relVol": 0.55,
     "vol1y": 15.1,
     "high52w": 592.94,
     "low52w": 465.4,
-    "rangePos": 98.0,
+    "rangePos": 95.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,8 +236,8 @@
         "c": 587.84
       },
       {
-        "d": "2026-12-30",
-        "c": 591.0
+        "d": "2026-12-31",
+        "c": 586.94
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 91,
-    "members": 25,
-    "congress": 24,
+    "trades": 46,
+    "members": 14,
+    "congress": 13,
     "executive": 1,
-    "whoLabel": "24 members of Congress and 1 executive-branch filer",
-    "buys": 44,
-    "sells": 47,
+    "whoLabel": "13 members of Congress and 1 executive-branch filer",
+    "buys": 21,
+    "sells": 25,
     "other": 0,
     "firstTx": "2019-08-23",
     "lastTx": "2026-11-06",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$609K",
-    "estSellLabel": "$1.2M",
-    "pctLate": 34
+    "estBuyLabel": "$309K",
+    "estSellLabel": "$608K",
+    "pctLate": 50
   },
   "topMembers": [
     {
@@ -308,70 +308,15 @@
       "hasPage": false
     },
     {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 9,
-      "buys": 5,
-      "sells": 4,
-      "estLabel": "$329K",
-      "hasPage": false
-    },
-    {
       "name": "Jerry Moran",
       "slug": "jerry-moran",
       "party": "R",
       "chamber": "Senate",
-      "trades": 7,
-      "buys": 7,
+      "trades": 5,
+      "buys": 5,
       "sells": 0,
-      "estLabel": "$81K",
+      "estLabel": "$65K",
       "hasPage": false
-    },
-    {
-      "name": "Gilbert Ray Cisneros, Jr.",
-      "slug": "gilbert-ray-cisneros-jr",
-      "party": "D",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 2,
-      "sells": 4,
-      "estLabel": "$48K",
-      "hasPage": true
-    },
-    {
-      "name": "Josh Gottheimer",
-      "slug": "josh-gottheimer",
-      "party": "D",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 1,
-      "sells": 5,
-      "estLabel": "$48K",
-      "hasPage": true
-    },
-    {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 3,
-      "sells": 3,
-      "estLabel": "$48K",
-      "hasPage": false
-    },
-    {
-      "name": "Marjorie Taylor Greene",
-      "slug": "marjorie-taylor-greene",
-      "party": "R",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 6,
-      "sells": 0,
-      "estLabel": "$48K",
-      "hasPage": true
     },
     {
       "name": "Maria Elvira Salazar",
@@ -385,17 +330,6 @@
       "hasPage": false
     },
     {
-      "name": "Val T. Hoyle",
-      "slug": "val-t-hoyle",
-      "party": "D",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 1,
-      "sells": 3,
-      "estLabel": "$32K",
-      "hasPage": false
-    },
-    {
       "name": "Christian D. Menefee",
       "slug": "christian-d-menefee",
       "party": "D",
@@ -404,6 +338,72 @@
       "buys": 0,
       "sells": 3,
       "estLabel": "$73K",
+      "hasPage": false
+    },
+    {
+      "name": "Gilbert Ray Cisneros, Jr.",
+      "slug": "gilbert-ray-cisneros-jr",
+      "party": "D",
+      "chamber": "House",
+      "trades": 3,
+      "buys": 0,
+      "sells": 3,
+      "estLabel": "$24K",
+      "hasPage": true
+    },
+    {
+      "name": "Tina Smith",
+      "slug": "tina-smith",
+      "party": "D",
+      "chamber": "Senate",
+      "trades": 2,
+      "buys": 0,
+      "sells": 2,
+      "estLabel": "$350K",
+      "hasPage": false
+    },
+    {
+      "name": "Josh Gottheimer",
+      "slug": "josh-gottheimer",
+      "party": "D",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 0,
+      "sells": 2,
+      "estLabel": "$16K",
+      "hasPage": true
+    },
+    {
+      "name": "Richard McCormick",
+      "slug": "richard-mccormick",
+      "party": "R",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 2,
+      "sells": 0,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$75K",
+      "hasPage": true
+    },
+    {
+      "name": "August Pfluger",
+      "slug": "august-pfluger",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$33K",
       "hasPage": false
     }
   ],
@@ -713,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded BRK.B stock?",
-      "a": "24 members of Congress and 1 executive-branch filer have disclosed 91 BRK.B trades since August 2019. The most active is Lucy McBath, with 19 trades, followed by Robert P. Bresnahan, Jr. and Jerry Moran. Each trade on this page links to the official filing it came from."
+      "a": "13 members of Congress and 1 executive-branch filer have disclosed 46 BRK.B trades since August 2019. The most active is Lucy McBath, with 19 trades, followed by Jerry Moran and Maria Elvira Salazar. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling BRK.B?",
-      "a": "Of the 91 disclosed BRK.B trades, 44 were buys and 47 were sells. By the midpoint of each filed amount bracket, the buying comes to about $609K and the selling to about $1.2M. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 46 disclosed BRK.B trades, 21 were buys and 25 were sells. By the midpoint of each filed amount bracket, the buying comes to about $309K and the selling to about $608K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are BRK.B trades disclosed?",
-      "a": "34% of the disclosed BRK.B trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "50% of the disclosed BRK.B trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 6, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 287.57,
-    "chg1d": -0.81,
-    "chg1w": 0.87,
-    "chg1m": -1.89,
-    "rsi14": 49.8,
-    "sma50": 287.87,
-    "sma200": 276.85,
-    "ema8": 287.77,
-    "ema21": 287.6,
-    "emaGap": 0.06,
-    "vsSma50": -0.1,
-    "vsSma200": 3.9,
-    "relVol": 0.5,
-    "vol1y": 28.5,
+    "asOf": "2026-12-31",
+    "price": 282.19,
+    "chg1d": -1.87,
+    "chg1w": -2.53,
+    "chg1m": -5.68,
+    "rsi14": 44.2,
+    "sma50": 287.84,
+    "sma200": 277.07,
+    "ema8": 286.53,
+    "ema21": 287.11,
+    "emaGap": -0.2,
+    "vsSma50": -2.0,
+    "vsSma200": 1.8,
+    "relVol": 0.43,
+    "vol1y": 28.6,
     "high52w": 305.79,
     "low52w": 213.45,
-    "rangePos": 80.0,
+    "rangePos": 74.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,29 +236,22 @@
         "c": 290.83
       },
       {
-        "d": "2026-12-30",
-        "c": 287.57
+        "d": "2026-12-31",
+        "c": 282.19
       }
     ],
-    "signals": [
-      {
-        "type": "lose_sma50",
-        "asof": "2026-12-30",
-        "label": "Lost the 50-day average",
-        "dir": "bear"
-      }
-    ],
+    "signals": [],
     "score": {
-      "label": "Buy",
-      "buys": 4,
-      "sells": 2,
-      "holds": 1,
-      "ratio": 0.286
+      "label": "Hold",
+      "buys": 2,
+      "sells": 3,
+      "holds": 2,
+      "ratio": -0.143
     },
     "votes": {
       "ema_cross": {
-        "vote": 1,
-        "muted": false
+        "vote": 0,
+        "muted": true
       },
       "vs_sma50": {
         "vote": -1,
@@ -281,26 +274,26 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 38,
-    "members": 9,
-    "congress": 9,
+    "trades": 25,
+    "members": 5,
+    "congress": 5,
     "executive": 0,
-    "whoLabel": "9 members of Congress",
-    "buys": 14,
-    "sells": 24,
+    "whoLabel": "5 members of Congress",
+    "buys": 10,
+    "sells": 15,
     "other": 0,
     "firstTx": "2024-09-10",
     "lastTx": "2026-08-25",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$161K",
-    "estSellLabel": "$482K",
-    "pctLate": 34
+    "estBuyLabel": "$80K",
+    "estSellLabel": "$336K",
+    "pctLate": 48
   },
   "topMembers": [
     {
@@ -308,10 +301,10 @@
       "slug": "april-mcclain-delaney",
       "party": "D",
       "chamber": "House",
-      "trades": 12,
+      "trades": 11,
       "buys": 0,
-      "sells": 12,
-      "estLabel": "$312K",
+      "sells": 11,
+      "estLabel": "$304K",
       "hasPage": true
     },
     {
@@ -323,50 +316,6 @@
       "buys": 8,
       "sells": 3,
       "estLabel": "$88K",
-      "hasPage": false
-    },
-    {
-      "name": "Markwayne Mullin",
-      "slug": "markwayne-mullin",
-      "party": "R",
-      "chamber": "Senate",
-      "trades": 6,
-      "buys": 3,
-      "sells": 3,
-      "estLabel": "$146K",
-      "hasPage": false
-    },
-    {
-      "name": "Gilbert Ray Cisneros, Jr.",
-      "slug": "gilbert-ray-cisneros-jr",
-      "party": "D",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 0,
-      "sells": 2,
-      "estLabel": "$41K",
-      "hasPage": true
-    },
-    {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 0,
-      "sells": 2,
-      "estLabel": "$16K",
-      "hasPage": false
-    },
-    {
-      "name": "Val T. Hoyle",
-      "slug": "val-t-hoyle",
-      "party": "D",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
       "hasPage": false
     },
     {
@@ -621,66 +570,6 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
-      "member": "Val T. Hoyle",
-      "memberSlug": "val-t-hoyle",
-      "hasPage": false,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-09-23",
-      "filedDate": "2025-10-10",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032211.pdf"
-    },
-    {
-      "member": "Markwayne Mullin",
-      "memberSlug": "markwayne-mullin",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-09-23",
-      "filedDate": "2025-10-01",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/54f81688-28f3-42cf-bba2-af5b3982b88b/"
-    },
-    {
-      "member": "Markwayne Mullin",
-      "memberSlug": "markwayne-mullin",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-09-23",
-      "filedDate": "2025-10-01",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/54f81688-28f3-42cf-bba2-af5b3982b88b/"
-    },
-    {
-      "member": "Markwayne Mullin",
-      "memberSlug": "markwayne-mullin",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$15K – $50K",
-      "txDate": "2025-09-23",
-      "filedDate": "2025-10-01",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/54f81688-28f3-42cf-bba2-af5b3982b88b/"
-    },
-    {
-      "member": "Robert P. Bresnahan, Jr.",
-      "memberSlug": "robert-p-bresnahan-jr",
-      "hasPage": false,
-      "party": "R",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-05-15",
-      "filedDate": "2025-06-09",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030482.pdf"
-    },
-    {
       "member": "Lucy McBath",
       "memberSlug": "lucy-mcbath",
       "hasPage": false,
@@ -693,31 +582,91 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
-      "member": "April McClain Delaney",
-      "memberSlug": "april-mcclain-delaney",
-      "hasPage": true,
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
+      "hasPage": false,
       "party": "D",
-      "side": "SELL",
+      "side": "BUY",
       "amountBucket": "$1K – $15K",
-      "txDate": "2025-03-25",
-      "filedDate": "2025-04-02",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029059.pdf"
+      "txDate": "2025-02-06",
+      "filedDate": "2026-12-22",
+      "daysLate": 639,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
+      "hasPage": false,
+      "party": "D",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-01-24",
+      "filedDate": "2026-12-22",
+      "daysLate": 652,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
+      "hasPage": false,
+      "party": "D",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2024-12-09",
+      "filedDate": "2026-12-22",
+      "daysLate": 698,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
+      "hasPage": false,
+      "party": "D",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2024-10-07",
+      "filedDate": "2026-12-22",
+      "daysLate": 761,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
+      "hasPage": false,
+      "party": "D",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2024-09-17",
+      "filedDate": "2026-12-22",
+      "daysLate": 781,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
+      "hasPage": false,
+      "party": "D",
+      "side": "BUY",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2024-09-10",
+      "filedDate": "2026-12-22",
+      "daysLate": 788,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded WAB stock?",
-      "a": "9 members of Congress have disclosed 38 WAB trades since September 2024. The most active is April McClain Delaney, with 12 trades, followed by Lucy McBath and Markwayne Mullin. Each trade on this page links to the official filing it came from."
+      "a": "5 members of Congress have disclosed 25 WAB trades since September 2024. The most active is April McClain Delaney, with 11 trades, followed by Lucy McBath and Alan Armstrong. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling WAB?",
-      "a": "Of the 38 disclosed WAB trades, 14 were buys and 24 were sells. By the midpoint of each filed amount bracket, the buying comes to about $161K and the selling to about $482K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 25 disclosed WAB trades, 10 were buys and 15 were sells. By the midpoint of each filed amount bracket, the buying comes to about $80K and the selling to about $336K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are WAB trades disclosed?",
-      "a": "34% of the disclosed WAB trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Aug 25, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "48% of the disclosed WAB trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Aug 25, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

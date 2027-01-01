@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 24.21,
-    "chg1d": -0.82,
-    "chg1w": 1.09,
-    "chg1m": 4.81,
-    "rsi14": 66.0,
-    "sma50": 22.5,
-    "sma200": 24.14,
-    "ema8": 24.01,
-    "ema21": 23.42,
-    "emaGap": 2.53,
-    "vsSma50": 7.6,
-    "vsSma200": 0.3,
-    "relVol": 0.57,
+    "asOf": "2026-12-31",
+    "price": 24.3,
+    "chg1d": 0.35,
+    "chg1w": 0.48,
+    "chg1m": 6.7,
+    "rsi14": 66.9,
+    "sma50": 22.52,
+    "sma200": 24.13,
+    "ema8": 24.08,
+    "ema21": 23.5,
+    "emaGap": 2.45,
+    "vsSma50": 7.9,
+    "vsSma200": 0.7,
+    "relVol": 0.38,
     "vol1y": 29.8,
     "high52w": 29.1,
     "low52w": 20.48,
-    "rangePos": 43.0,
+    "rangePos": 44.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,8 +236,8 @@
         "c": 24.44
       },
       {
-        "d": "2026-12-30",
-        "c": 24.21
+        "d": "2026-12-31",
+        "c": 24.3
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 50,
-    "members": 17,
-    "congress": 16,
+    "trades": 36,
+    "members": 11,
+    "congress": 10,
     "executive": 1,
-    "whoLabel": "16 members of Congress and 1 executive-branch filer",
-    "buys": 29,
-    "sells": 21,
+    "whoLabel": "10 members of Congress and 1 executive-branch filer",
+    "buys": 22,
+    "sells": 14,
     "other": 0,
     "firstTx": "2019-08-23",
     "lastTx": "2026-12-09",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$397K",
-    "estSellLabel": "$358K",
-    "pctLate": 30
+    "estBuyLabel": "$317K",
+    "estSellLabel": "$253K",
+    "pctLate": 33
   },
   "topMembers": [
     {
@@ -301,10 +301,10 @@
       "slug": "david-j-taylor",
       "party": "R",
       "chamber": "House",
-      "trades": 16,
-      "buys": 12,
-      "sells": 4,
-      "estLabel": "$128K",
+      "trades": 11,
+      "buys": 8,
+      "sells": 3,
+      "estLabel": "$88K",
       "hasPage": false
     },
     {
@@ -341,17 +341,6 @@
       "hasPage": false
     },
     {
-      "name": "Cleo Fields",
-      "slug": "cleo-fields",
-      "party": "D",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$65K",
-      "hasPage": true
-    },
-    {
       "name": "Donald J. Trump",
       "slug": "donald-j-trump",
       "party": "R",
@@ -361,28 +350,6 @@
       "sells": 1,
       "estLabel": "$41K",
       "hasPage": true
-    },
-    {
-      "name": "James Comer",
-      "slug": "james-comer",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
-    },
-    {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
     },
     {
       "name": "Alan Armstrong",
@@ -396,15 +363,48 @@
       "hasPage": true
     },
     {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
+      "name": "Gary C. Peters",
+      "slug": "gary-c-peters",
+      "party": "D",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
+      "name": "Harriet M. Hageman",
+      "slug": "harriet-m-hageman",
       "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
+      "name": "John Fetterman",
+      "slug": "john-fetterman",
+      "party": "D",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
+      "name": "Josh Gottheimer",
+      "slug": "josh-gottheimer",
+      "party": "D",
       "chamber": "House",
       "trades": 1,
       "buys": 0,
       "sells": 1,
-      "estLabel": "$33K",
-      "hasPage": false
+      "estLabel": "$8K",
+      "hasPage": true
     }
   ],
   "trades": [
@@ -713,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded T stock?",
-      "a": "16 members of Congress and 1 executive-branch filer have disclosed 50 T trades since August 2019. The most active is David J. Taylor, with 16 trades, followed by Lucy McBath and Tim Moore. Each trade on this page links to the official filing it came from."
+      "a": "10 members of Congress and 1 executive-branch filer have disclosed 36 T trades since August 2019. The most active is David J. Taylor, with 11 trades, followed by Lucy McBath and Tim Moore. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling T?",
-      "a": "Of the 50 disclosed T trades, 29 were buys and 21 were sells. By the midpoint of each filed amount bracket, the buying comes to about $397K and the selling to about $358K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 36 disclosed T trades, 22 were buys and 14 were sells. By the midpoint of each filed amount bracket, the buying comes to about $317K and the selling to about $253K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are T trades disclosed?",
-      "a": "30% of the disclosed T trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 9, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "33% of the disclosed T trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 9, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

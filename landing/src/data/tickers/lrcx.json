@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 175.84,
-    "chg1d": -2.97,
-    "chg1w": -2.35,
-    "chg1m": -11.23,
-    "rsi14": 41.1,
-    "sma50": 207.27,
-    "sma200": 278.36,
-    "ema8": 182.23,
-    "ema21": 188.92,
-    "emaGap": -3.54,
-    "vsSma50": -15.2,
-    "vsSma200": -36.8,
-    "relVol": 0.81,
+    "asOf": "2026-12-31",
+    "price": 172.28,
+    "chg1d": -2.02,
+    "chg1w": -4.96,
+    "chg1m": -16.83,
+    "rsi14": 39.6,
+    "sma50": 205.45,
+    "sma200": 278.09,
+    "ema8": 180.02,
+    "ema21": 187.4,
+    "emaGap": -3.94,
+    "vsSma50": -16.1,
+    "vsSma200": -38.0,
+    "relVol": 0.49,
     "vol1y": 73.3,
     "high52w": 433.33,
     "low52w": 171.18,
-    "rangePos": 2.0,
+    "rangePos": 0.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,8 +236,8 @@
         "c": 179.05
       },
       {
-        "d": "2026-12-30",
-        "c": 175.84
+        "d": "2026-12-31",
+        "c": 172.28
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 67,
-    "members": 16,
-    "congress": 16,
+    "trades": 40,
+    "members": 7,
+    "congress": 7,
     "executive": 0,
-    "whoLabel": "16 members of Congress",
-    "buys": 27,
-    "sells": 40,
+    "whoLabel": "7 members of Congress",
+    "buys": 19,
+    "sells": 21,
     "other": 0,
     "firstTx": "2021-03-30",
     "lastTx": "2026-11-24",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$399K",
-    "estSellLabel": "$626K",
-    "pctLate": 40
+    "estBuyLabel": "$244K",
+    "estSellLabel": "$217K",
+    "pctLate": 58
   },
   "topMembers": [
     {
@@ -312,21 +312,10 @@
       "slug": "david-j-taylor",
       "party": "R",
       "chamber": "House",
-      "trades": 16,
+      "trades": 12,
       "buys": 4,
-      "sells": 12,
-      "estLabel": "$177K",
-      "hasPage": false
-    },
-    {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
-      "party": "R",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 1,
-      "sells": 3,
-      "estLabel": "$215K",
+      "sells": 8,
+      "estLabel": "$145K",
       "hasPage": false
     },
     {
@@ -334,10 +323,43 @@
       "slug": "markwayne-mullin",
       "party": "R",
       "chamber": "Senate",
-      "trades": 3,
-      "buys": 2,
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$75K",
+      "hasPage": false
+    },
+    {
+      "name": "Cleo Fields",
+      "slug": "cleo-fields",
+      "party": "D",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$33K",
+      "hasPage": true
+    },
+    {
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": true
+    },
+    {
+      "name": "John Boozman",
+      "slug": "john-boozman",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 0,
       "sells": 1,
-      "estLabel": "$183K",
+      "estLabel": "$8K",
       "hasPage": false
     },
     {
@@ -345,65 +367,10 @@
       "slug": "sheldon-whitehouse",
       "party": "D",
       "chamber": "Senate",
-      "trades": 3,
+      "trades": 1,
       "buys": 0,
-      "sells": 3,
-      "estLabel": "$73K",
-      "hasPage": false
-    },
-    {
-      "name": "John Boozman",
-      "slug": "john-boozman",
-      "party": "R",
-      "chamber": "Senate",
-      "trades": 3,
-      "buys": 0,
-      "sells": 3,
-      "estLabel": "$24K",
-      "hasPage": false
-    },
-    {
-      "name": "Val T. Hoyle",
-      "slug": "val-t-hoyle",
-      "party": "D",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 1,
-      "sells": 2,
-      "estLabel": "$24K",
-      "hasPage": false
-    },
-    {
-      "name": "Byron Donalds",
-      "slug": "byron-donalds",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 2,
-      "sells": 0,
-      "estLabel": "$16K",
-      "hasPage": false
-    },
-    {
-      "name": "Jonathan L. Jackson",
-      "slug": "jonathan-l-jackson",
-      "party": "D",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
       "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
-    },
-    {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
+      "estLabel": "$8K",
       "hasPage": false
     }
   ],
@@ -713,15 +680,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded LRCX stock?",
-      "a": "16 members of Congress have disclosed 67 LRCX trades since March 2021. The most active is Lucy McBath, with 23 trades, followed by David J. Taylor and Jefferson Shreve. Each trade on this page links to the official filing it came from."
+      "a": "7 members of Congress have disclosed 40 LRCX trades since March 2021. The most active is Lucy McBath, with 23 trades, followed by David J. Taylor and Markwayne Mullin. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling LRCX?",
-      "a": "Of the 67 disclosed LRCX trades, 27 were buys and 40 were sells. By the midpoint of each filed amount bracket, the buying comes to about $399K and the selling to about $626K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 40 disclosed LRCX trades, 19 were buys and 21 were sells. By the midpoint of each filed amount bracket, the buying comes to about $244K and the selling to about $217K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are LRCX trades disclosed?",
-      "a": "40% of the disclosed LRCX trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 24, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "58% of the disclosed LRCX trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 24, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

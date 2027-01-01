@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 173.85,
-    "chg1d": -0.83,
-    "chg1w": -0.05,
-    "chg1m": 0.51,
-    "rsi14": 53.6,
-    "sma50": 169.7,
-    "sma200": 152.25,
-    "ema8": 174.56,
-    "ema21": 173.55,
-    "emaGap": 0.58,
-    "vsSma50": 2.4,
-    "vsSma200": 14.2,
-    "relVol": 0.6,
+    "asOf": "2026-12-31",
+    "price": 172.56,
+    "chg1d": -0.74,
+    "chg1w": -1.47,
+    "chg1m": 0.31,
+    "rsi14": 49.4,
+    "sma50": 169.96,
+    "sma200": 152.35,
+    "ema8": 174.12,
+    "ema21": 173.46,
+    "emaGap": 0.38,
+    "vsSma50": 1.5,
+    "vsSma200": 13.3,
+    "relVol": 0.37,
     "vol1y": 20.3,
     "high52w": 177.08,
     "low52w": 138.04,
-    "rangePos": 92.0,
+    "rangePos": 88.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,8 +236,8 @@
         "c": 176.49
       },
       {
-        "d": "2026-12-30",
-        "c": 173.85
+        "d": "2026-12-31",
+        "c": 172.56
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 82,
-    "members": 34,
-    "congress": 33,
+    "trades": 45,
+    "members": 18,
+    "congress": 17,
     "executive": 1,
-    "whoLabel": "33 members of Congress and 1 executive-branch filer",
-    "buys": 43,
-    "sells": 39,
+    "whoLabel": "17 members of Congress and 1 executive-branch filer",
+    "buys": 26,
+    "sells": 19,
     "other": 0,
     "firstTx": "2019-08-23",
     "lastTx": "2026-11-25",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$393K",
-    "estSellLabel": "$876K",
-    "pctLate": 24
+    "estBuyLabel": "$233K",
+    "estSellLabel": "$317K",
+    "pctLate": 31
   },
   "topMembers": [
     {
@@ -301,10 +301,10 @@
       "slug": "david-j-taylor",
       "party": "R",
       "chamber": "House",
-      "trades": 16,
-      "buys": 11,
+      "trades": 11,
+      "buys": 6,
       "sells": 5,
-      "estLabel": "$128K",
+      "estLabel": "$88K",
       "hasPage": false
     },
     {
@@ -319,28 +319,6 @@
       "hasPage": false
     },
     {
-      "name": "Lloyd Doggett",
-      "slug": "lloyd-doggett",
-      "party": "D",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 6,
-      "sells": 0,
-      "estLabel": "$48K",
-      "hasPage": false
-    },
-    {
-      "name": "Gilbert Ray Cisneros, Jr.",
-      "slug": "gilbert-ray-cisneros-jr",
-      "party": "D",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 2,
-      "sells": 2,
-      "estLabel": "$32K",
-      "hasPage": true
-    },
-    {
       "name": "Harriet M. Hageman",
       "slug": "harriet-m-hageman",
       "party": "R",
@@ -352,47 +330,14 @@
       "hasPage": false
     },
     {
-      "name": "Bruce Westerman",
-      "slug": "bruce-westerman",
-      "party": "R",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 1,
-      "sells": 2,
-      "estLabel": "$24K",
-      "hasPage": false
-    },
-    {
-      "name": "Julie Johnson",
-      "slug": "julie-johnson",
+      "name": "Lloyd Doggett",
+      "slug": "lloyd-doggett",
       "party": "D",
       "chamber": "House",
-      "trades": 3,
-      "buys": 0,
-      "sells": 3,
-      "estLabel": "$24K",
-      "hasPage": false
-    },
-    {
-      "name": "Val T. Hoyle",
-      "slug": "val-t-hoyle",
-      "party": "D",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 1,
-      "sells": 2,
-      "estLabel": "$24K",
-      "hasPage": false
-    },
-    {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 0,
-      "sells": 2,
-      "estLabel": "$150K",
+      "trades": 4,
+      "buys": 4,
+      "sells": 0,
+      "estLabel": "$32K",
       "hasPage": false
     },
     {
@@ -405,6 +350,61 @@
       "sells": 2,
       "estLabel": "$83K",
       "hasPage": false
+    },
+    {
+      "name": "Gilbert Ray Cisneros, Jr.",
+      "slug": "gilbert-ray-cisneros-jr",
+      "party": "D",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 0,
+      "sells": 2,
+      "estLabel": "$16K",
+      "hasPage": true
+    },
+    {
+      "name": "Julia Letlow",
+      "slug": "julia-letlow",
+      "party": "R",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 2,
+      "sells": 0,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Maria Elvira Salazar",
+      "slug": "maria-elvira-salazar",
+      "party": "R",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 2,
+      "sells": 0,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$33K",
+      "hasPage": true
+    },
+    {
+      "name": "Donald J. Trump",
+      "slug": "donald-j-trump",
+      "party": "R",
+      "chamber": "Executive",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$33K",
+      "hasPage": true
     }
   ],
   "trades": [
@@ -713,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded PG stock?",
-      "a": "33 members of Congress and 1 executive-branch filer have disclosed 82 PG trades since August 2019. The most active is David J. Taylor, with 16 trades, followed by Lucy McBath and Lloyd Doggett. Each trade on this page links to the official filing it came from."
+      "a": "17 members of Congress and 1 executive-branch filer have disclosed 45 PG trades since August 2019. The most active is David J. Taylor, with 11 trades, followed by Lucy McBath and Harriet M. Hageman. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling PG?",
-      "a": "Of the 82 disclosed PG trades, 43 were buys and 39 were sells. By the midpoint of each filed amount bracket, the buying comes to about $393K and the selling to about $876K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 45 disclosed PG trades, 26 were buys and 19 were sells. By the midpoint of each filed amount bracket, the buying comes to about $233K and the selling to about $317K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are PG trades disclosed?",
-      "a": "24% of the disclosed PG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 25, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "31% of the disclosed PG trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 25, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 351.43,
-    "chg1d": -0.86,
-    "chg1w": 1.01,
-    "chg1m": 5.95,
-    "rsi14": 57.3,
-    "sma50": 327.27,
-    "sma200": 325.73,
-    "ema8": 350.96,
-    "ema21": 342.69,
-    "emaGap": 2.41,
-    "vsSma50": 7.4,
-    "vsSma200": 7.9,
-    "relVol": 0.78,
-    "vol1y": 35.3,
+    "asOf": "2026-12-31",
+    "price": 340.83,
+    "chg1d": -3.02,
+    "chg1w": -4.28,
+    "chg1m": 1.13,
+    "rsi14": 50.5,
+    "sma50": 328.09,
+    "sma200": 325.93,
+    "ema8": 348.7,
+    "ema21": 342.52,
+    "emaGap": 1.8,
+    "vsSma50": 3.9,
+    "vsSma200": 4.6,
+    "relVol": 0.56,
+    "vol1y": 35.5,
     "high52w": 381.22,
     "low52w": 273.25,
-    "rangePos": 72.0,
+    "rangePos": 63.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,17 +236,17 @@
         "c": 360.12
       },
       {
-        "d": "2026-12-30",
-        "c": 351.43
+        "d": "2026-12-31",
+        "c": 340.83
       }
     ],
     "signals": [],
     "score": {
       "label": "Strong Buy",
-      "buys": 6,
-      "sells": 0,
+      "buys": 5,
+      "sells": 1,
       "holds": 1,
-      "ratio": 0.857
+      "ratio": 0.571
     },
     "votes": {
       "ema_cross": {
@@ -274,26 +274,26 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 47,
-    "members": 14,
-    "congress": 13,
+    "trades": 33,
+    "members": 9,
+    "congress": 8,
     "executive": 1,
-    "whoLabel": "13 members of Congress and 1 executive-branch filer",
-    "buys": 14,
-    "sells": 33,
+    "whoLabel": "8 members of Congress and 1 executive-branch filer",
+    "buys": 9,
+    "sells": 24,
     "other": 0,
     "firstTx": "2022-03-14",
     "lastTx": "2026-09-24",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$295K",
-    "estSellLabel": "$380K",
-    "pctLate": 55
+    "estBuyLabel": "$121K",
+    "estSellLabel": "$217K",
+    "pctLate": 61
   },
   "topMembers": [
     {
@@ -305,28 +305,6 @@
       "buys": 3,
       "sells": 16,
       "estLabel": "$152K",
-      "hasPage": false
-    },
-    {
-      "name": "Austin Scott",
-      "slug": "austin-scott",
-      "party": "R",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 0,
-      "sells": 6,
-      "estLabel": "$48K",
-      "hasPage": false
-    },
-    {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
-      "party": "R",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 2,
-      "sells": 2,
-      "estLabel": "$258K",
       "hasPage": false
     },
     {
@@ -374,17 +352,6 @@
       "hasPage": false
     },
     {
-      "name": "Val T. Hoyle",
-      "slug": "val-t-hoyle",
-      "party": "D",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
-    },
-    {
       "name": "Alan Armstrong",
       "slug": "alan-armstrong",
       "party": "R",
@@ -396,13 +363,35 @@
       "hasPage": true
     },
     {
-      "name": "John Boozman",
-      "slug": "john-boozman",
+      "name": "Austin Scott",
+      "slug": "austin-scott",
       "party": "R",
-      "chamber": "Senate",
+      "chamber": "House",
       "trades": 1,
-      "buys": 1,
-      "sells": 0,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
+      "name": "Laurel M. Lee",
+      "slug": "laurel-m-lee",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
+      "name": "Matt Van Epps",
+      "slug": "matt-van-epps",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
       "estLabel": "$8K",
       "hasPage": false
     }
@@ -625,18 +614,6 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
-      "member": "Val T. Hoyle",
-      "memberSlug": "val-t-hoyle",
-      "hasPage": false,
-      "party": "D",
-      "side": "SELL",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-09-23",
-      "filedDate": "2025-10-10",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032211.pdf"
-    },
-    {
       "member": "Lucy McBath",
       "memberSlug": "lucy-mcbath",
       "hasPage": false,
@@ -659,18 +636,6 @@
       "filedDate": "2026-12-22",
       "daysLate": 457,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
-    },
-    {
-      "member": "John Boozman",
-      "memberSlug": "john-boozman",
-      "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-07-31",
-      "filedDate": "2025-08-06",
-      "daysLate": 0,
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/796ac37b-f491-4311-b8aa-fe2c233f2487/"
     },
     {
       "member": "Lucy McBath",
@@ -707,21 +672,45 @@
       "filedDate": "2026-12-22",
       "daysLate": 502,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-06-04",
+      "filedDate": "2026-12-22",
+      "daysLate": 521,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-05-21",
+      "filedDate": "2026-12-22",
+      "daysLate": 535,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded GE stock?",
-      "a": "13 members of Congress and 1 executive-branch filer have disclosed 47 GE trades since March 2022. The most active is Lucy McBath, with 19 trades, followed by Austin Scott and Jefferson Shreve. Each trade on this page links to the official filing it came from."
+      "a": "8 members of Congress and 1 executive-branch filer have disclosed 33 GE trades since March 2022. The most active is Lucy McBath, with 19 trades, followed by Donald J. Trump and Jared Moskowitz. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling GE?",
-      "a": "Of the 47 disclosed GE trades, 14 were buys and 33 were sells. By the midpoint of each filed amount bracket, the buying comes to about $295K and the selling to about $380K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 33 disclosed GE trades, 9 were buys and 24 were sells. By the midpoint of each filed amount bracket, the buying comes to about $121K and the selling to about $217K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are GE trades disclosed?",
-      "a": "55% of the disclosed GE trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Sep 24, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "61% of the disclosed GE trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Sep 24, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

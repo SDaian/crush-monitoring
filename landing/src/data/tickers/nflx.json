@@ -12,20 +12,20 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 62.28,
-    "chg1d": -1.19,
-    "chg1w": -1.46,
-    "chg1m": 1.14,
-    "rsi14": 50.9,
-    "sma50": 61.93,
-    "sma200": 76.49,
-    "ema8": 63.01,
-    "ema21": 62.04,
-    "emaGap": 1.56,
-    "vsSma50": 0.6,
-    "vsSma200": -18.6,
-    "relVol": 0.67,
+    "asOf": "2026-12-31",
+    "price": 62.33,
+    "chg1d": 0.08,
+    "chg1w": -3.74,
+    "chg1m": 2.15,
+    "rsi14": 51.1,
+    "sma50": 61.8,
+    "sma200": 76.33,
+    "ema8": 62.86,
+    "ema21": 62.07,
+    "emaGap": 1.27,
+    "vsSma50": 0.9,
+    "vsSma200": -18.3,
+    "relVol": 0.57,
     "vol1y": 35.8,
     "high52w": 107.79,
     "low52w": 56.73,
@@ -236,8 +236,8 @@
         "c": 65.59
       },
       {
-        "d": "2026-12-30",
-        "c": 62.28
+        "d": "2026-12-31",
+        "c": 62.33
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 74,
-    "members": 23,
-    "congress": 22,
+    "trades": 35,
+    "members": 11,
+    "congress": 10,
     "executive": 1,
-    "whoLabel": "22 members of Congress and 1 executive-branch filer",
-    "buys": 41,
-    "sells": 33,
+    "whoLabel": "10 members of Congress and 1 executive-branch filer",
+    "buys": 18,
+    "sells": 17,
     "other": 0,
     "firstTx": "2019-08-23",
     "lastTx": "2026-10-02",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$1.4M",
-    "estSellLabel": "$690K",
-    "pctLate": 30
+    "estBuyLabel": "$236K",
+    "estSellLabel": "$203K",
+    "pctLate": 54
   },
   "topMembers": [
     {
@@ -308,17 +308,6 @@
       "hasPage": false
     },
     {
-      "name": "Cleo Fields",
-      "slug": "cleo-fields",
-      "party": "D",
-      "chamber": "House",
-      "trades": 9,
-      "buys": 9,
-      "sells": 0,
-      "estLabel": "$974K",
-      "hasPage": true
-    },
-    {
       "name": "Byron Donalds",
       "slug": "byron-donalds",
       "party": "R",
@@ -330,80 +319,91 @@
       "hasPage": false
     },
     {
+      "name": "Cleo Fields",
+      "slug": "cleo-fields",
+      "party": "D",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 2,
+      "sells": 0,
+      "estLabel": "$83K",
+      "hasPage": true
+    },
+    {
+      "name": "Donald J. Trump",
+      "slug": "donald-j-trump",
+      "party": "R",
+      "chamber": "Executive",
+      "trades": 2,
+      "buys": 0,
+      "sells": 2,
+      "estLabel": "$16K",
+      "hasPage": true
+    },
+    {
+      "name": "Jonathan L. Jackson",
+      "slug": "jonathan-l-jackson",
+      "party": "D",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$75K",
+      "hasPage": false
+    },
+    {
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$33K",
+      "hasPage": true
+    },
+    {
+      "name": "Angus S. King, Jr.",
+      "slug": "angus-s-king-jr",
+      "party": "I",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
+      "name": "Cory A. Booker",
+      "slug": "cory-a-booker",
+      "party": "D",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
       "name": "Gilbert Ray Cisneros, Jr.",
       "slug": "gilbert-ray-cisneros-jr",
       "party": "D",
       "chamber": "House",
-      "trades": 4,
-      "buys": 2,
-      "sells": 2,
-      "estLabel": "$32K",
-      "hasPage": true
-    },
-    {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 2,
-      "sells": 2,
-      "estLabel": "$32K",
-      "hasPage": false
-    },
-    {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 4,
+      "trades": 1,
       "buys": 0,
-      "sells": 4,
-      "estLabel": "$32K",
-      "hasPage": false
-    },
-    {
-      "name": "Bruce Westerman",
-      "slug": "bruce-westerman",
-      "party": "R",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 1,
-      "sells": 2,
-      "estLabel": "$24K",
-      "hasPage": false
-    },
-    {
-      "name": "Marjorie Taylor Greene",
-      "slug": "marjorie-taylor-greene",
-      "party": "R",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 3,
-      "sells": 0,
-      "estLabel": "$24K",
+      "sells": 1,
+      "estLabel": "$8K",
       "hasPage": true
     },
     {
-      "name": "Val T. Hoyle",
-      "slug": "val-t-hoyle",
-      "party": "D",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 2,
-      "sells": 1,
-      "estLabel": "$24K",
-      "hasPage": false
-    },
-    {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
+      "name": "John Boozman",
+      "slug": "john-boozman",
       "party": "R",
-      "chamber": "House",
-      "trades": 2,
+      "chamber": "Senate",
+      "trades": 1,
       "buys": 1,
-      "sells": 1,
-      "estLabel": "$208K",
+      "sells": 0,
+      "estLabel": "$8K",
       "hasPage": false
     }
   ],
@@ -685,43 +685,43 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033739.pdf"
     },
     {
-      "member": "Cleo Fields",
-      "memberSlug": "cleo-fields",
-      "hasPage": true,
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
+      "hasPage": false,
       "party": "D",
-      "side": "BUY",
+      "side": "SELL",
       "amountBucket": "$1K – $15K",
-      "txDate": "2025-12-03",
-      "filedDate": "2025-12-17",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033616.pdf"
+      "txDate": "2025-06-23",
+      "filedDate": "2026-12-22",
+      "daysLate": 502,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
-      "member": "Cleo Fields",
-      "memberSlug": "cleo-fields",
-      "hasPage": true,
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
+      "hasPage": false,
       "party": "D",
       "side": "BUY",
       "amountBucket": "$1K – $15K",
-      "txDate": "2025-12-03",
-      "filedDate": "2025-12-17",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033616.pdf"
+      "txDate": "2025-04-08",
+      "filedDate": "2026-12-22",
+      "daysLate": 578,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded NFLX stock?",
-      "a": "22 members of Congress and 1 executive-branch filer have disclosed 74 NFLX trades since August 2019. The most active is Lucy McBath, with 18 trades, followed by Cleo Fields and Byron Donalds. Each trade on this page links to the official filing it came from."
+      "a": "10 members of Congress and 1 executive-branch filer have disclosed 35 NFLX trades since August 2019. The most active is Lucy McBath, with 18 trades, followed by Byron Donalds and Cleo Fields. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling NFLX?",
-      "a": "Of the 74 disclosed NFLX trades, 41 were buys and 33 were sells. By the midpoint of each filed amount bracket, the buying comes to about $1.4M and the selling to about $690K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 35 disclosed NFLX trades, 18 were buys and 17 were sells. By the midpoint of each filed amount bracket, the buying comes to about $236K and the selling to about $203K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are NFLX trades disclosed?",
-      "a": "30% of the disclosed NFLX trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 2, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "54% of the disclosed NFLX trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 2, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

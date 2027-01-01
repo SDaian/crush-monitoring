@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 473.05,
-    "chg1d": -0.82,
-    "chg1w": -0.54,
-    "chg1m": 10.58,
-    "rsi14": 50.3,
-    "sma50": 481.55,
-    "sma200": 462.31,
-    "ema8": 477.11,
-    "ema21": 470.13,
-    "emaGap": 1.48,
-    "vsSma50": -1.8,
-    "vsSma200": 2.3,
-    "relVol": 0.57,
+    "asOf": "2026-12-31",
+    "price": 466.25,
+    "chg1d": -1.44,
+    "chg1w": -4.38,
+    "chg1m": 0.55,
+    "rsi14": 48.9,
+    "sma50": 480.18,
+    "sma200": 463.66,
+    "ema8": 474.7,
+    "ema21": 469.78,
+    "emaGap": 1.05,
+    "vsSma50": -2.9,
+    "vsSma200": 0.6,
+    "relVol": 0.56,
     "vol1y": 78.3,
     "high52w": 649.42,
     "low52w": 190.95,
-    "rangePos": 62.0,
+    "rangePos": 60.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,8 +236,8 @@
         "c": 481.1
       },
       {
-        "d": "2026-12-30",
-        "c": 473.05
+        "d": "2026-12-31",
+        "c": 466.25
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 71,
-    "members": 17,
-    "congress": 17,
+    "trades": 39,
+    "members": 10,
+    "congress": 10,
     "executive": 0,
-    "whoLabel": "17 members of Congress",
-    "buys": 54,
-    "sells": 17,
+    "whoLabel": "10 members of Congress",
+    "buys": 30,
+    "sells": 9,
     "other": 0,
     "firstTx": "2022-03-14",
     "lastTx": "2026-12-11",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$811K",
-    "estSellLabel": "$411K",
-    "pctLate": 31
+    "estBuyLabel": "$356K",
+    "estSellLabel": "$97K",
+    "pctLate": 46
   },
   "topMembers": [
     {
@@ -312,77 +312,11 @@
       "slug": "gilbert-ray-cisneros-jr",
       "party": "D",
       "chamber": "House",
-      "trades": 11,
-      "buys": 8,
+      "trades": 10,
+      "buys": 7,
       "sells": 3,
-      "estLabel": "$162K",
+      "estLabel": "$129K",
       "hasPage": true
-    },
-    {
-      "name": "Marjorie Taylor Greene",
-      "slug": "marjorie-taylor-greene",
-      "party": "R",
-      "chamber": "House",
-      "trades": 9,
-      "buys": 9,
-      "sells": 0,
-      "estLabel": "$72K",
-      "hasPage": true
-    },
-    {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
-      "chamber": "House",
-      "trades": 7,
-      "buys": 4,
-      "sells": 3,
-      "estLabel": "$105K",
-      "hasPage": false
-    },
-    {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
-      "party": "R",
-      "chamber": "House",
-      "trades": 5,
-      "buys": 3,
-      "sells": 2,
-      "estLabel": "$290K",
-      "hasPage": false
-    },
-    {
-      "name": "Cleo Fields",
-      "slug": "cleo-fields",
-      "party": "D",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 4,
-      "sells": 0,
-      "estLabel": "$173K",
-      "hasPage": true
-    },
-    {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 1,
-      "sells": 2,
-      "estLabel": "$73K",
-      "hasPage": false
-    },
-    {
-      "name": "Dan Newhouse",
-      "slug": "dan-newhouse",
-      "party": "R",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 2,
-      "sells": 1,
-      "estLabel": "$24K",
-      "hasPage": false
     },
     {
       "name": "Josh Gottheimer",
@@ -396,6 +330,17 @@
       "hasPage": true
     },
     {
+      "name": "Dan Newhouse",
+      "slug": "dan-newhouse",
+      "party": "R",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 1,
+      "sells": 1,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
       "name": "Julia Letlow",
       "slug": "julia-letlow",
       "party": "R",
@@ -404,6 +349,61 @@
       "buys": 2,
       "sells": 0,
       "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Cleo Fields",
+      "slug": "cleo-fields",
+      "party": "D",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$75K",
+      "hasPage": true
+    },
+    {
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$33K",
+      "hasPage": true
+    },
+    {
+      "name": "Harriet M. Hageman",
+      "slug": "harriet-m-hageman",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
+      "name": "Rick W. Allen",
+      "slug": "rick-w-allen",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
+      "name": "Thomas R. Suozzi",
+      "slug": "thomas-r-suozzi",
+      "party": "D",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
       "hasPage": false
     }
   ],
@@ -713,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded AMD stock?",
-      "a": "17 members of Congress have disclosed 71 AMD trades since March 2022. The most active is Lucy McBath, with 17 trades, followed by Gilbert Ray Cisneros, Jr. and Marjorie Taylor Greene. Each trade on this page links to the official filing it came from."
+      "a": "10 members of Congress have disclosed 39 AMD trades since March 2022. The most active is Lucy McBath, with 17 trades, followed by Gilbert Ray Cisneros, Jr. and Josh Gottheimer. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling AMD?",
-      "a": "Of the 71 disclosed AMD trades, 54 were buys and 17 were sells. By the midpoint of each filed amount bracket, the buying comes to about $811K and the selling to about $411K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 39 disclosed AMD trades, 30 were buys and 9 were sells. By the midpoint of each filed amount bracket, the buying comes to about $356K and the selling to about $97K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are AMD trades disclosed?",
-      "a": "31% of the disclosed AMD trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "46% of the disclosed AMD trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

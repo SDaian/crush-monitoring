@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 161.77,
-    "chg1d": -0.66,
-    "chg1w": 1.95,
-    "chg1m": 0.17,
-    "rsi14": 54.2,
-    "sma50": 165.13,
-    "sma200": 157.79,
-    "ema8": 159.55,
-    "ema21": 159.02,
-    "emaGap": 0.34,
-    "vsSma50": -2.0,
-    "vsSma200": 2.5,
-    "relVol": 0.51,
+    "asOf": "2026-12-31",
+    "price": 163.52,
+    "chg1d": 1.06,
+    "chg1w": 2.73,
+    "chg1m": 0.87,
+    "rsi14": 57.2,
+    "sma50": 164.84,
+    "sma200": 157.81,
+    "ema8": 160.44,
+    "ema21": 159.43,
+    "emaGap": 0.64,
+    "vsSma50": -0.8,
+    "vsSma200": 3.6,
+    "relVol": 0.7,
     "vol1y": 28.1,
     "high52w": 187.25,
     "low52w": 118.49,
-    "rangePos": 63.0,
+    "rangePos": 65.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,8 +236,8 @@
         "c": 160.16
       },
       {
-        "d": "2026-12-30",
-        "c": 161.77
+        "d": "2026-12-31",
+        "c": 163.52
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 75,
-    "members": 24,
-    "congress": 24,
+    "trades": 50,
+    "members": 13,
+    "congress": 13,
     "executive": 0,
-    "whoLabel": "24 members of Congress",
-    "buys": 29,
-    "sells": 41,
-    "other": 5,
+    "whoLabel": "13 members of Congress",
+    "buys": 18,
+    "sells": 28,
+    "other": 4,
     "firstTx": "2019-08-23",
     "lastTx": "2026-12-17",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$440K",
-    "estSellLabel": "$727K",
-    "pctLate": 48
+    "estBuyLabel": "$260K",
+    "estSellLabel": "$532K",
+    "pctLate": 66
   },
   "topMembers": [
     {
@@ -312,54 +312,10 @@
       "slug": "kevin-hern",
       "party": "R",
       "chamber": "House",
-      "trades": 6,
-      "buys": 1,
-      "sells": 3,
-      "estLabel": "$598K",
-      "hasPage": false
-    },
-    {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
-      "chamber": "House",
       "trades": 5,
-      "buys": 3,
-      "sells": 2,
-      "estLabel": "$40K",
-      "hasPage": false
-    },
-    {
-      "name": "Julie Johnson",
-      "slug": "julie-johnson",
-      "party": "D",
-      "chamber": "House",
-      "trades": 4,
       "buys": 0,
-      "sells": 4,
-      "estLabel": "$32K",
-      "hasPage": false
-    },
-    {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
-      "party": "R",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 2,
-      "sells": 1,
-      "estLabel": "$183K",
-      "hasPage": false
-    },
-    {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 1,
-      "sells": 2,
-      "estLabel": "$49K",
+      "sells": 3,
+      "estLabel": "$590K",
       "hasPage": false
     },
     {
@@ -372,17 +328,6 @@
       "sells": 1,
       "estLabel": "$150K",
       "hasPage": true
-    },
-    {
-      "name": "Bruce Westerman",
-      "slug": "bruce-westerman",
-      "party": "R",
-      "chamber": "House",
-      "trades": 2,
-      "buys": 1,
-      "sells": 1,
-      "estLabel": "$16K",
-      "hasPage": false
     },
     {
       "name": "Josh Gottheimer",
@@ -404,6 +349,61 @@
       "buys": 1,
       "sells": 1,
       "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Michael Guest",
+      "slug": "michael-guest",
+      "party": "R",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 0,
+      "sells": 0,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "James A. Himes",
+      "slug": "james-a-himes",
+      "party": "D",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$33K",
+      "hasPage": false
+    },
+    {
+      "name": "Tim Walberg",
+      "slug": "tim-walberg",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$33K",
+      "hasPage": false
+    },
+    {
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
+      "hasPage": true
+    },
+    {
+      "name": "Harriet M. Hageman",
+      "slug": "harriet-m-hageman",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
       "hasPage": false
     }
   ],
@@ -713,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded XOM stock?",
-      "a": "24 members of Congress have disclosed 75 XOM trades since August 2019. The most active is Lucy McBath, with 30 trades, followed by Kevin Hern and Lisa C. McClain. Each trade on this page links to the official filing it came from."
+      "a": "13 members of Congress have disclosed 50 XOM trades since August 2019. The most active is Lucy McBath, with 30 trades, followed by Kevin Hern and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling XOM?",
-      "a": "Of the 75 disclosed XOM trades, 29 were buys and 41 were sells. By the midpoint of each filed amount bracket, the buying comes to about $440K and the selling to about $727K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 50 disclosed XOM trades, 18 were buys and 28 were sells. By the midpoint of each filed amount bracket, the buying comes to about $260K and the selling to about $532K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are XOM trades disclosed?",
-      "a": "48% of the disclosed XOM trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 17, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "66% of the disclosed XOM trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 17, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

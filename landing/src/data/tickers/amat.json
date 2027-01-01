@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 291.13,
-    "chg1d": -2.32,
-    "chg1w": -2.94,
-    "chg1m": -12.21,
-    "rsi14": 40.4,
-    "sma50": 342.71,
-    "sma200": 442.2,
-    "ema8": 301.62,
-    "ema21": 313.33,
-    "emaGap": -3.74,
-    "vsSma50": -15.1,
-    "vsSma200": -34.2,
-    "relVol": 0.73,
+    "asOf": "2026-12-31",
+    "price": 286.31,
+    "chg1d": -1.66,
+    "chg1w": -5.23,
+    "chg1m": -17.15,
+    "rsi14": 39.2,
+    "sma50": 340.34,
+    "sma200": 441.87,
+    "ema8": 298.22,
+    "ema21": 310.88,
+    "emaGap": -4.07,
+    "vsSma50": -15.9,
+    "vsSma200": -35.2,
+    "relVol": 0.53,
     "vol1y": 68.5,
     "high52w": 723.0,
     "low52w": 256.99,
-    "rangePos": 7.0,
+    "rangePos": 6.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,8 +236,8 @@
         "c": 297.52
       },
       {
-        "d": "2026-12-30",
-        "c": 291.13
+        "d": "2026-12-31",
+        "c": 286.31
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 53,
-    "members": 14,
-    "congress": 14,
+    "trades": 33,
+    "members": 8,
+    "congress": 8,
     "executive": 0,
-    "whoLabel": "14 members of Congress",
-    "buys": 33,
-    "sells": 20,
+    "whoLabel": "8 members of Congress",
+    "buys": 20,
+    "sells": 13,
     "other": 0,
     "firstTx": "2022-03-14",
     "lastTx": "2026-12-11",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$621K",
-    "estSellLabel": "$361K",
-    "pctLate": 34
+    "estBuyLabel": "$209K",
+    "estSellLabel": "$104K",
+    "pctLate": 55
   },
   "topMembers": [
     {
@@ -319,61 +319,6 @@
       "hasPage": false
     },
     {
-      "name": "Jefferson Shreve",
-      "slug": "jefferson-shreve",
-      "party": "R",
-      "chamber": "House",
-      "trades": 5,
-      "buys": 3,
-      "sells": 2,
-      "estLabel": "$290K",
-      "hasPage": false
-    },
-    {
-      "name": "John Boozman",
-      "slug": "john-boozman",
-      "party": "R",
-      "chamber": "Senate",
-      "trades": 4,
-      "buys": 1,
-      "sells": 3,
-      "estLabel": "$32K",
-      "hasPage": false
-    },
-    {
-      "name": "Marjorie Taylor Greene",
-      "slug": "marjorie-taylor-greene",
-      "party": "R",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 4,
-      "sells": 0,
-      "estLabel": "$32K",
-      "hasPage": true
-    },
-    {
-      "name": "Markwayne Mullin",
-      "slug": "markwayne-mullin",
-      "party": "R",
-      "chamber": "Senate",
-      "trades": 3,
-      "buys": 2,
-      "sells": 1,
-      "estLabel": "$140K",
-      "hasPage": false
-    },
-    {
-      "name": "Dan Newhouse",
-      "slug": "dan-newhouse",
-      "party": "R",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 2,
-      "sells": 1,
-      "estLabel": "$24K",
-      "hasPage": false
-    },
-    {
       "name": "Josh Gottheimer",
       "slug": "josh-gottheimer",
       "party": "D",
@@ -385,8 +330,8 @@
       "hasPage": true
     },
     {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
+      "name": "Dan Newhouse",
+      "slug": "dan-newhouse",
       "party": "R",
       "chamber": "House",
       "trades": 2,
@@ -396,15 +341,48 @@
       "hasPage": false
     },
     {
-      "name": "Ashley Moody",
-      "slug": "ashley-moody",
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
       "party": "R",
       "chamber": "Senate",
       "trades": 1,
       "buys": 1,
       "sells": 0,
-      "estLabel": "$175K",
+      "estLabel": "$33K",
+      "hasPage": true
+    },
+    {
+      "name": "Markwayne Mullin",
+      "slug": "markwayne-mullin",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$33K",
       "hasPage": false
+    },
+    {
+      "name": "John Boozman",
+      "slug": "john-boozman",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
+      "name": "John J. McGuire III",
+      "slug": "john-j-mcguire-iii",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": true
     }
   ],
   "trades": [
@@ -685,43 +663,43 @@
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/b195126e-7bb2-4d54-baf5-e6fc8e7a0165/"
     },
     {
-      "member": "Dan Newhouse",
-      "memberSlug": "dan-newhouse",
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
       "hasPage": false,
-      "party": "R",
-      "side": "BUY",
-      "amountBucket": "$1K – $15K",
-      "txDate": "2025-08-18",
-      "filedDate": "2025-09-17",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032091.pdf"
-    },
-    {
-      "member": "Lisa C. McClain",
-      "memberSlug": "lisa-c-mcclain",
-      "hasPage": false,
-      "party": "R",
+      "party": "D",
       "side": "SELL",
       "amountBucket": "$1K – $15K",
-      "txDate": "2025-08-04",
-      "filedDate": "2025-08-13",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf"
+      "txDate": "2025-06-04",
+      "filedDate": "2026-12-22",
+      "daysLate": 521,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+    },
+    {
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
+      "hasPage": false,
+      "party": "D",
+      "side": "SELL",
+      "amountBucket": "$1K – $15K",
+      "txDate": "2025-04-17",
+      "filedDate": "2026-12-22",
+      "daysLate": 569,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded AMAT stock?",
-      "a": "14 members of Congress have disclosed 53 AMAT trades since March 2022. The most active is Lucy McBath, with 18 trades, followed by Jared Moskowitz and Jefferson Shreve. Each trade on this page links to the official filing it came from."
+      "a": "8 members of Congress have disclosed 33 AMAT trades since March 2022. The most active is Lucy McBath, with 18 trades, followed by Jared Moskowitz and Josh Gottheimer. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling AMAT?",
-      "a": "Of the 53 disclosed AMAT trades, 33 were buys and 20 were sells. By the midpoint of each filed amount bracket, the buying comes to about $621K and the selling to about $361K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 33 disclosed AMAT trades, 20 were buys and 13 were sells. By the midpoint of each filed amount bracket, the buying comes to about $209K and the selling to about $104K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are AMAT trades disclosed?",
-      "a": "34% of the disclosed AMAT trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "55% of the disclosed AMAT trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

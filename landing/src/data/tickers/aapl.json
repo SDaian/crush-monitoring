@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 339.98,
-    "chg1d": -1.0,
-    "chg1w": -0.46,
-    "chg1m": -3.96,
-    "rsi14": 46.8,
-    "sma50": 345.66,
-    "sma200": 313.65,
-    "ema8": 341.35,
-    "ema21": 342.21,
-    "emaGap": -0.25,
-    "vsSma50": -1.6,
-    "vsSma200": 8.4,
-    "relVol": 0.68,
-    "vol1y": 25.4,
+    "asOf": "2026-12-31",
+    "price": 336.84,
+    "chg1d": -0.92,
+    "chg1w": -1.63,
+    "chg1m": -4.09,
+    "rsi14": 43.6,
+    "sma50": 345.61,
+    "sma200": 314.07,
+    "ema8": 340.34,
+    "ema21": 341.72,
+    "emaGap": -0.4,
+    "vsSma50": -2.5,
+    "vsSma200": 7.3,
+    "relVol": 0.79,
+    "vol1y": 25.5,
     "high52w": 358.54,
     "low52w": 246.63,
-    "rangePos": 83.0,
+    "rangePos": 81.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,8 +236,8 @@
         "c": 345.67
       },
       {
-        "d": "2026-12-30",
-        "c": 339.98
+        "d": "2026-12-31",
+        "c": 336.84
       }
     ],
     "signals": [],
@@ -280,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 193,
-    "members": 48,
-    "congress": 48,
+    "trades": 106,
+    "members": 30,
+    "congress": 30,
     "executive": 0,
-    "whoLabel": "48 members of Congress",
-    "buys": 102,
-    "sells": 91,
+    "whoLabel": "30 members of Congress",
+    "buys": 59,
+    "sells": 47,
     "other": 0,
     "firstTx": "2019-08-23",
     "lastTx": "2026-12-11",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$3.8M",
-    "estSellLabel": "$48.3M",
-    "pctLate": 36
+    "estBuyLabel": "$1.5M",
+    "estSellLabel": "$31.2M",
+    "pctLate": 56
   },
   "topMembers": [
     {
@@ -308,17 +308,6 @@
       "hasPage": false
     },
     {
-      "name": "Cleo Fields",
-      "slug": "cleo-fields",
-      "party": "D",
-      "chamber": "House",
-      "trades": 23,
-      "buys": 23,
-      "sells": 0,
-      "estLabel": "$1.9M",
-      "hasPage": true
-    },
-    {
       "name": "Ed Case",
       "slug": "ed-case",
       "party": "D",
@@ -330,72 +319,6 @@
       "hasPage": false
     },
     {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
-      "chamber": "House",
-      "trades": 9,
-      "buys": 5,
-      "sells": 4,
-      "estLabel": "$146K",
-      "hasPage": false
-    },
-    {
-      "name": "Shelley Moore Capito",
-      "slug": "shelley-moore-capito",
-      "party": "R",
-      "chamber": "Senate",
-      "trades": 8,
-      "buys": 0,
-      "sells": 8,
-      "estLabel": "$89K",
-      "hasPage": false
-    },
-    {
-      "name": "David J. Taylor",
-      "slug": "david-j-taylor",
-      "party": "R",
-      "chamber": "House",
-      "trades": 7,
-      "buys": 2,
-      "sells": 5,
-      "estLabel": "$56K",
-      "hasPage": false
-    },
-    {
-      "name": "Josh Gottheimer",
-      "slug": "josh-gottheimer",
-      "party": "D",
-      "chamber": "House",
-      "trades": 7,
-      "buys": 1,
-      "sells": 6,
-      "estLabel": "$56K",
-      "hasPage": true
-    },
-    {
-      "name": "Nancy Pelosi",
-      "slug": "nancy-pelosi",
-      "party": "D",
-      "chamber": "House",
-      "trades": 5,
-      "buys": 1,
-      "sells": 4,
-      "estLabel": "$45.6M",
-      "hasPage": true
-    },
-    {
-      "name": "Sheldon Whitehouse",
-      "slug": "sheldon-whitehouse",
-      "party": "D",
-      "chamber": "Senate",
-      "trades": 5,
-      "buys": 0,
-      "sells": 5,
-      "estLabel": "$163K",
-      "hasPage": false
-    },
-    {
       "name": "Julia Letlow",
       "slug": "julia-letlow",
       "party": "R",
@@ -404,6 +327,83 @@
       "buys": 3,
       "sells": 2,
       "estLabel": "$65K",
+      "hasPage": false
+    },
+    {
+      "name": "David J. Taylor",
+      "slug": "david-j-taylor",
+      "party": "R",
+      "chamber": "House",
+      "trades": 5,
+      "buys": 2,
+      "sells": 3,
+      "estLabel": "$40K",
+      "hasPage": false
+    },
+    {
+      "name": "Cleo Fields",
+      "slug": "cleo-fields",
+      "party": "D",
+      "chamber": "House",
+      "trades": 4,
+      "buys": 4,
+      "sells": 0,
+      "estLabel": "$32K",
+      "hasPage": true
+    },
+    {
+      "name": "Shelley Moore Capito",
+      "slug": "shelley-moore-capito",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 4,
+      "buys": 0,
+      "sells": 4,
+      "estLabel": "$32K",
+      "hasPage": false
+    },
+    {
+      "name": "Nancy Pelosi",
+      "slug": "nancy-pelosi",
+      "party": "D",
+      "chamber": "House",
+      "trades": 3,
+      "buys": 1,
+      "sells": 2,
+      "estLabel": "$30.4M",
+      "hasPage": true
+    },
+    {
+      "name": "John Boozman",
+      "slug": "john-boozman",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 3,
+      "buys": 2,
+      "sells": 1,
+      "estLabel": "$24K",
+      "hasPage": false
+    },
+    {
+      "name": "Katie Boyd Britt",
+      "slug": "katie-boyd-britt",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 3,
+      "buys": 2,
+      "sells": 1,
+      "estLabel": "$24K",
+      "hasPage": false
+    },
+    {
+      "name": "Michael A. Rulli",
+      "slug": "michael-a-rulli",
+      "party": "R",
+      "chamber": "House",
+      "trades": 3,
+      "buys": 1,
+      "sells": 2,
+      "estLabel": "$24K",
       "hasPage": false
     }
   ],
@@ -713,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded AAPL stock?",
-      "a": "48 members of Congress have disclosed 193 AAPL trades since August 2019. The most active is Lucy McBath, with 39 trades, followed by Cleo Fields and Ed Case. Each trade on this page links to the official filing it came from."
+      "a": "30 members of Congress have disclosed 106 AAPL trades since August 2019. The most active is Lucy McBath, with 39 trades, followed by Ed Case and Julia Letlow. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling AAPL?",
-      "a": "Of the 193 disclosed AAPL trades, 102 were buys and 91 were sells. By the midpoint of each filed amount bracket, the buying comes to about $3.8M and the selling to about $48.3M. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 106 disclosed AAPL trades, 59 were buys and 47 were sells. By the midpoint of each filed amount bracket, the buying comes to about $1.5M and the selling to about $31.2M. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are AAPL trades disclosed?",
-      "a": "36% of the disclosed AAPL trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "56% of the disclosed AAPL trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Dec 11, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

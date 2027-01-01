@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 212.92,
-    "chg1d": 2.11,
-    "chg1w": 3.48,
-    "chg1m": 26.44,
-    "rsi14": 70.6,
-    "sma50": 181.53,
-    "sma200": 159.77,
-    "ema8": 205.36,
-    "ema21": 194.19,
-    "emaGap": 5.75,
-    "vsSma50": 17.3,
-    "vsSma200": 33.3,
-    "relVol": 1.21,
+    "asOf": "2026-12-31",
+    "price": 210.44,
+    "chg1d": -1.16,
+    "chg1w": 1.26,
+    "chg1m": 16.55,
+    "rsi14": 67.5,
+    "sma50": 181.89,
+    "sma200": 160.05,
+    "ema8": 206.49,
+    "ema21": 195.67,
+    "emaGap": 5.53,
+    "vsSma50": 15.7,
+    "vsSma200": 31.5,
+    "relVol": 0.69,
     "vol1y": 60.0,
     "high52w": 212.92,
     "low52w": 107.27,
-    "rangePos": 100.0,
+    "rangePos": 98.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,30 +236,17 @@
         "c": 208.16
       },
       {
-        "d": "2026-12-30",
-        "c": 212.92
+        "d": "2026-12-31",
+        "c": 210.44
       }
     ],
-    "signals": [
-      {
-        "type": "rsi_overbought",
-        "asof": "2026-12-30",
-        "label": "RSI crossed above 70 (overbought)",
-        "dir": "neutral"
-      },
-      {
-        "type": "new_52w_high",
-        "asof": "2026-12-30",
-        "label": "New 52-week high",
-        "dir": "bull"
-      }
-    ],
+    "signals": [],
     "score": {
       "label": "Strong Buy",
       "buys": 6,
-      "sells": 1,
-      "holds": 0,
-      "ratio": 0.714
+      "sells": 0,
+      "holds": 1,
+      "ratio": 0.857
     },
     "votes": {
       "ema_cross": {
@@ -279,7 +266,7 @@
         "muted": false
       },
       "rsi": {
-        "vote": -1,
+        "vote": 0,
         "muted": false
       },
       "chg_1m": {
@@ -293,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 59,
-    "members": 17,
-    "congress": 16,
+    "trades": 26,
+    "members": 10,
+    "congress": 9,
     "executive": 1,
-    "whoLabel": "16 members of Congress and 1 executive-branch filer",
-    "buys": 40,
-    "sells": 19,
+    "whoLabel": "9 members of Congress and 1 executive-branch filer",
+    "buys": 15,
+    "sells": 11,
     "other": 0,
-    "firstTx": "2024-06-06",
+    "firstTx": "2025-04-16",
     "lastTx": "2026-10-30",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$1.0M",
-    "estSellLabel": "$360K",
-    "pctLate": 32
+    "estBuyLabel": "$218K",
+    "estSellLabel": "$162K",
+    "pctLate": 54
   },
   "topMembers": [
     {
@@ -314,32 +301,10 @@
       "slug": "gilbert-ray-cisneros-jr",
       "party": "D",
       "chamber": "House",
-      "trades": 13,
-      "buys": 9,
-      "sells": 4,
-      "estLabel": "$153K",
-      "hasPage": true
-    },
-    {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
-      "chamber": "House",
       "trades": 8,
-      "buys": 5,
-      "sells": 3,
-      "estLabel": "$347K",
-      "hasPage": false
-    },
-    {
-      "name": "Cleo Fields",
-      "slug": "cleo-fields",
-      "party": "D",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 6,
-      "sells": 0,
-      "estLabel": "$441K",
+      "buys": 4,
+      "sells": 4,
+      "estLabel": "$113K",
       "hasPage": true
     },
     {
@@ -351,39 +316,6 @@
       "buys": 5,
       "sells": 1,
       "estLabel": "$48K",
-      "hasPage": false
-    },
-    {
-      "name": "Julie Johnson",
-      "slug": "julie-johnson",
-      "party": "D",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 2,
-      "sells": 2,
-      "estLabel": "$32K",
-      "hasPage": false
-    },
-    {
-      "name": "Marjorie Taylor Greene",
-      "slug": "marjorie-taylor-greene",
-      "party": "R",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 4,
-      "sells": 0,
-      "estLabel": "$32K",
-      "hasPage": true
-    },
-    {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 2,
-      "sells": 2,
-      "estLabel": "$32K",
       "hasPage": false
     },
     {
@@ -417,6 +349,61 @@
       "buys": 0,
       "sells": 2,
       "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Michael A. Rulli",
+      "slug": "michael-a-rulli",
+      "party": "R",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 1,
+      "sells": 1,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$33K",
+      "hasPage": true
+    },
+    {
+      "name": "Thomas R. Suozzi",
+      "slug": "thomas-r-suozzi",
+      "party": "D",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$33K",
+      "hasPage": false
+    },
+    {
+      "name": "Harriet M. Hageman",
+      "slug": "harriet-m-hageman",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
+      "hasPage": false
+    },
+    {
+      "name": "John Boozman",
+      "slug": "john-boozman",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
       "hasPage": false
     }
   ],
@@ -698,43 +685,43 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
+      "hasPage": false,
       "party": "D",
       "side": "BUY",
       "amountBucket": "$1K – $15K",
-      "txDate": "2025-11-18",
-      "filedDate": "2025-12-15",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033619.pdf"
+      "txDate": "2025-08-07",
+      "filedDate": "2026-12-22",
+      "daysLate": 457,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     },
     {
-      "member": "Gilbert Ray Cisneros, Jr.",
-      "memberSlug": "gilbert-ray-cisneros-jr",
-      "hasPage": true,
+      "member": "John W. Hickenlooper",
+      "memberSlug": "john-w-hickenlooper",
+      "hasPage": false,
       "party": "D",
-      "side": "BUY",
+      "side": "SELL",
       "amountBucket": "$1K – $15K",
-      "txDate": "2025-11-07",
-      "filedDate": "2025-12-15",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033619.pdf"
+      "txDate": "2025-06-03",
+      "filedDate": "2026-05-05",
+      "daysLate": 291,
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/8036348f-2470-41f7-be97-d822d0b17e7c/"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded PLTR stock?",
-      "a": "16 members of Congress and 1 executive-branch filer have disclosed 59 PLTR trades since June 2024. The most active is Gilbert Ray Cisneros, Jr., with 13 trades, followed by Lisa C. McClain and Cleo Fields. Each trade on this page links to the official filing it came from."
+      "a": "9 members of Congress and 1 executive-branch filer have disclosed 26 PLTR trades since April 2025. The most active is Gilbert Ray Cisneros, Jr., with 8 trades, followed by Lucy McBath and Jonathan L. Jackson. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling PLTR?",
-      "a": "Of the 59 disclosed PLTR trades, 40 were buys and 19 were sells. By the midpoint of each filed amount bracket, the buying comes to about $1.0M and the selling to about $360K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 26 disclosed PLTR trades, 15 were buys and 11 were sells. By the midpoint of each filed amount bracket, the buying comes to about $218K and the selling to about $162K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are PLTR trades disclosed?",
-      "a": "32% of the disclosed PLTR trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 30, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "54% of the disclosed PLTR trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 30, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

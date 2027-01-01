@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 138.78,
-    "chg1d": -2.16,
-    "chg1w": -0.31,
-    "chg1m": -2.4,
-    "rsi14": 49.3,
-    "sma50": 139.36,
-    "sma200": 141.97,
-    "ema8": 139.76,
+    "asOf": "2026-12-31",
+    "price": 139.22,
+    "chg1d": 0.32,
+    "chg1w": -0.34,
+    "chg1m": -1.46,
+    "rsi14": 50.3,
+    "sma50": 139.47,
+    "sma200": 141.89,
+    "ema8": 139.64,
     "ema21": 139.2,
-    "emaGap": 0.41,
-    "vsSma50": -0.4,
-    "vsSma200": -2.2,
-    "relVol": 0.6,
+    "emaGap": 0.32,
+    "vsSma50": -0.2,
+    "vsSma200": -1.9,
+    "relVol": 0.56,
     "vol1y": 22.4,
     "high52w": 170.49,
     "low52w": 123.73,
-    "rangePos": 32.0,
+    "rangePos": 33.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,18 +236,11 @@
         "c": 141.93
       },
       {
-        "d": "2026-12-30",
-        "c": 138.78
+        "d": "2026-12-31",
+        "c": 139.22
       }
     ],
-    "signals": [
-      {
-        "type": "lose_sma50",
-        "asof": "2026-12-30",
-        "label": "Lost the 50-day average",
-        "dir": "bear"
-      }
-    ],
+    "signals": [],
     "score": {
       "label": "Strong Sell",
       "buys": 0,
@@ -287,20 +280,20 @@
     }
   },
   "summary": {
-    "trades": 67,
-    "members": 28,
-    "congress": 27,
+    "trades": 34,
+    "members": 15,
+    "congress": 14,
     "executive": 1,
-    "whoLabel": "27 members of Congress and 1 executive-branch filer",
-    "buys": 28,
-    "sells": 39,
+    "whoLabel": "14 members of Congress and 1 executive-branch filer",
+    "buys": 14,
+    "sells": 20,
     "other": 0,
     "firstTx": "2019-08-23",
     "lastTx": "2026-11-09",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$298K",
-    "estSellLabel": "$909K",
-    "pctLate": 25
+    "estBuyLabel": "$137K",
+    "estSellLabel": "$325K",
+    "pctLate": 41
   },
   "topMembers": [
     {
@@ -315,61 +308,6 @@
       "hasPage": false
     },
     {
-      "name": "Julie Johnson",
-      "slug": "julie-johnson",
-      "party": "D",
-      "chamber": "House",
-      "trades": 7,
-      "buys": 1,
-      "sells": 6,
-      "estLabel": "$56K",
-      "hasPage": false
-    },
-    {
-      "name": "Jared Moskowitz",
-      "slug": "jared-moskowitz",
-      "party": "D",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 1,
-      "sells": 3,
-      "estLabel": "$57K",
-      "hasPage": false
-    },
-    {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 2,
-      "sells": 2,
-      "estLabel": "$32K",
-      "hasPage": false
-    },
-    {
-      "name": "Scott Franklin",
-      "slug": "scott-franklin",
-      "party": "R",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 3,
-      "sells": 1,
-      "estLabel": "$32K",
-      "hasPage": false
-    },
-    {
-      "name": "Robert P. Bresnahan, Jr.",
-      "slug": "robert-p-bresnahan-jr",
-      "party": "R",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 1,
-      "sells": 2,
-      "estLabel": "$98K",
-      "hasPage": false
-    },
-    {
       "name": "Harriet M. Hageman",
       "slug": "harriet-m-hageman",
       "party": "R",
@@ -381,14 +319,14 @@
       "hasPage": false
     },
     {
-      "name": "Richard McCormick",
-      "slug": "richard-mccormick",
-      "party": "R",
+      "name": "Jared Moskowitz",
+      "slug": "jared-moskowitz",
+      "party": "D",
       "chamber": "House",
       "trades": 3,
-      "buys": 2,
-      "sells": 1,
-      "estLabel": "$24K",
+      "buys": 0,
+      "sells": 3,
+      "estLabel": "$49K",
       "hasPage": false
     },
     {
@@ -411,6 +349,61 @@
       "buys": 1,
       "sells": 1,
       "estLabel": "$83K",
+      "hasPage": true
+    },
+    {
+      "name": "Scott Franklin",
+      "slug": "scott-franklin",
+      "party": "R",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 2,
+      "sells": 0,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Mike Kelly",
+      "slug": "mike-kelly",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$33K",
+      "hasPage": false
+    },
+    {
+      "name": "Robert F. Onder, Jr.",
+      "slug": "robert-f-onder-jr",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$33K",
+      "hasPage": false
+    },
+    {
+      "name": "Thomas H. Kean, Jr.",
+      "slug": "thomas-h-kean-jr",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$33K",
+      "hasPage": false
+    },
+    {
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$8K",
       "hasPage": true
     }
   ],
@@ -704,31 +697,31 @@
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033760.pdf"
     },
     {
-      "member": "Julie Johnson",
-      "memberSlug": "julie-johnson",
+      "member": "Lucy McBath",
+      "memberSlug": "lucy-mcbath",
       "hasPage": false,
       "party": "D",
-      "side": "SELL",
+      "side": "BUY",
       "amountBucket": "$1K – $15K",
-      "txDate": "2025-11-13",
-      "filedDate": "2025-12-11",
-      "daysLate": 0,
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033611.pdf"
+      "txDate": "2025-10-31",
+      "filedDate": "2026-12-22",
+      "daysLate": 372,
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
     }
   ],
   "tradesShown": 25,
   "faq": [
     {
       "q": "Who in Congress has traded PEP stock?",
-      "a": "27 members of Congress and 1 executive-branch filer have disclosed 67 PEP trades since August 2019. The most active is Lucy McBath, with 12 trades, followed by Julie Johnson and Jared Moskowitz. Each trade on this page links to the official filing it came from."
+      "a": "14 members of Congress and 1 executive-branch filer have disclosed 34 PEP trades since August 2019. The most active is Lucy McBath, with 12 trades, followed by Harriet M. Hageman and Jared Moskowitz. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling PEP?",
-      "a": "Of the 67 disclosed PEP trades, 28 were buys and 39 were sells. By the midpoint of each filed amount bracket, the buying comes to about $298K and the selling to about $909K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 34 disclosed PEP trades, 14 were buys and 20 were sells. By the midpoint of each filed amount bracket, the buying comes to about $137K and the selling to about $325K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are PEP trades disclosed?",
-      "a": "25% of the disclosed PEP trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 9, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "41% of the disclosed PEP trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 9, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

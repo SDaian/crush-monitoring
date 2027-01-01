@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 111.43,
-    "chg1d": 4.16,
-    "chg1w": 5.14,
-    "chg1m": 4.9,
-    "rsi14": 64.5,
-    "sma50": 106.12,
+    "asOf": "2026-12-31",
+    "price": 110.0,
+    "chg1d": -1.29,
+    "chg1w": 3.03,
+    "chg1m": 4.91,
+    "rsi14": 59.8,
+    "sma50": 106.27,
     "sma200": 100.58,
-    "ema8": 107.56,
-    "ema21": 106.31,
-    "emaGap": 1.17,
-    "vsSma50": 5.0,
-    "vsSma200": 10.8,
-    "relVol": 1.2,
+    "ema8": 108.1,
+    "ema21": 106.65,
+    "emaGap": 1.36,
+    "vsSma50": 3.5,
+    "vsSma200": 9.4,
+    "relVol": 0.58,
     "vol1y": 29.0,
     "high52w": 127.78,
     "low52w": 82.56,
-    "rangePos": 64.0,
+    "rangePos": 61.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,8 +236,8 @@
         "c": 108.03
       },
       {
-        "d": "2026-12-30",
-        "c": 111.43
+        "d": "2026-12-31",
+        "c": 110.0
       }
     ],
     "signals": [],
@@ -280,44 +280,22 @@
     }
   },
   "summary": {
-    "trades": 60,
-    "members": 23,
-    "congress": 22,
+    "trades": 34,
+    "members": 16,
+    "congress": 15,
     "executive": 1,
-    "whoLabel": "22 members of Congress and 1 executive-branch filer",
-    "buys": 27,
-    "sells": 32,
+    "whoLabel": "15 members of Congress and 1 executive-branch filer",
+    "buys": 14,
+    "sells": 19,
     "other": 1,
     "firstTx": "2019-08-23",
     "lastTx": "2026-10-02",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$216K",
-    "estSellLabel": "$464K",
-    "pctLate": 20
+    "estBuyLabel": "$112K",
+    "estSellLabel": "$293K",
+    "pctLate": 29
   },
   "topMembers": [
-    {
-      "name": "Gilbert Ray Cisneros, Jr.",
-      "slug": "gilbert-ray-cisneros-jr",
-      "party": "D",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 3,
-      "sells": 3,
-      "estLabel": "$48K",
-      "hasPage": true
-    },
-    {
-      "name": "Josh Gottheimer",
-      "slug": "josh-gottheimer",
-      "party": "D",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 3,
-      "sells": 3,
-      "estLabel": "$48K",
-      "hasPage": true
-    },
     {
       "name": "Lucy McBath",
       "slug": "lucy-mcbath",
@@ -330,58 +308,25 @@
       "hasPage": false
     },
     {
-      "name": "Richard McCormick",
-      "slug": "richard-mccormick",
-      "party": "R",
-      "chamber": "House",
-      "trades": 6,
-      "buys": 5,
-      "sells": 1,
-      "estLabel": "$48K",
-      "hasPage": false
-    },
-    {
-      "name": "Byron Donalds",
-      "slug": "byron-donalds",
-      "party": "R",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 2,
-      "sells": 2,
-      "estLabel": "$32K",
-      "hasPage": false
-    },
-    {
-      "name": "Julie Johnson",
-      "slug": "julie-johnson",
+      "name": "Gilbert Ray Cisneros, Jr.",
+      "slug": "gilbert-ray-cisneros-jr",
       "party": "D",
       "chamber": "House",
-      "trades": 4,
-      "buys": 0,
-      "sells": 4,
-      "estLabel": "$32K",
-      "hasPage": false
+      "trades": 5,
+      "buys": 2,
+      "sells": 3,
+      "estLabel": "$40K",
+      "hasPage": true
     },
     {
-      "name": "Thomas H. Kean, Jr.",
-      "slug": "thomas-h-kean-jr",
+      "name": "Richard McCormick",
+      "slug": "richard-mccormick",
       "party": "R",
       "chamber": "House",
       "trades": 4,
       "buys": 3,
       "sells": 1,
       "estLabel": "$32K",
-      "hasPage": false
-    },
-    {
-      "name": "Jared Moskowitz",
-      "slug": "jared-moskowitz",
-      "party": "D",
-      "chamber": "House",
-      "trades": 3,
-      "buys": 0,
-      "sells": 3,
-      "estLabel": "$24K",
       "hasPage": false
     },
     {
@@ -396,14 +341,69 @@
       "hasPage": false
     },
     {
-      "name": "Bruce Westerman",
-      "slug": "bruce-westerman",
+      "name": "Byron Donalds",
+      "slug": "byron-donalds",
+      "party": "R",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 0,
+      "sells": 2,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Donald J. Trump",
+      "slug": "donald-j-trump",
+      "party": "R",
+      "chamber": "Executive",
+      "trades": 2,
+      "buys": 1,
+      "sells": 1,
+      "estLabel": "$16K",
+      "hasPage": true
+    },
+    {
+      "name": "Julia Letlow",
+      "slug": "julia-letlow",
       "party": "R",
       "chamber": "House",
       "trades": 2,
       "buys": 1,
       "sells": 1,
       "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Julie Johnson",
+      "slug": "julie-johnson",
+      "party": "D",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 0,
+      "sells": 2,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Thomas H. Kean, Jr.",
+      "slug": "thomas-h-kean-jr",
+      "party": "R",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 1,
+      "sells": 1,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Pete Sessions",
+      "slug": "pete-sessions",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$75K",
       "hasPage": false
     }
   ],
@@ -713,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded ABT stock?",
-      "a": "22 members of Congress and 1 executive-branch filer have disclosed 60 ABT trades since August 2019. The most active is Gilbert Ray Cisneros, Jr., with 6 trades, followed by Josh Gottheimer and Lucy McBath. Each trade on this page links to the official filing it came from."
+      "a": "15 members of Congress and 1 executive-branch filer have disclosed 34 ABT trades since August 2019. The most active is Lucy McBath, with 6 trades, followed by Gilbert Ray Cisneros, Jr. and Richard McCormick. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling ABT?",
-      "a": "Of the 60 disclosed ABT trades, 27 were buys and 32 were sells. By the midpoint of each filed amount bracket, the buying comes to about $216K and the selling to about $464K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 34 disclosed ABT trades, 14 were buys and 19 were sells. By the midpoint of each filed amount bracket, the buying comes to about $112K and the selling to about $293K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are ABT trades disclosed?",
-      "a": "20% of the disclosed ABT trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 2, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "29% of the disclosed ABT trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Oct 2, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }

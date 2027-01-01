@@ -12,24 +12,24 @@
   },
   "indexable": true,
   "technical": {
-    "asOf": "2026-12-30",
-    "price": 1339.95,
-    "chg1d": -0.77,
-    "chg1w": 1.38,
-    "chg1m": -3.9,
-    "rsi14": 45.6,
-    "sma50": 1368.11,
-    "sma200": 1163.47,
-    "ema8": 1341.9,
-    "ema21": 1353.53,
-    "emaGap": -0.86,
-    "vsSma50": -2.1,
-    "vsSma200": 15.2,
-    "relVol": 0.5,
+    "asOf": "2026-12-31",
+    "price": 1326.56,
+    "chg1d": -0.95,
+    "chg1w": -0.2,
+    "chg1m": -3.66,
+    "rsi14": 42.3,
+    "sma50": 1368.95,
+    "sma200": 1165.45,
+    "ema8": 1338.37,
+    "ema21": 1351.02,
+    "emaGap": -0.94,
+    "vsSma50": -3.1,
+    "vsSma200": 13.8,
+    "relVol": 0.66,
     "vol1y": 34.8,
     "high52w": 1443.5,
     "low52w": 851.21,
-    "rangePos": 83.0,
+    "rangePos": 80.0,
     "series": [
       {
         "d": "2026-01-09",
@@ -236,17 +236,17 @@
         "c": 1349.81
       },
       {
-        "d": "2026-12-30",
-        "c": 1339.95
+        "d": "2026-12-31",
+        "c": 1326.56
       }
     ],
     "signals": [],
     "score": {
       "label": "Hold",
-      "buys": 3,
-      "sells": 2,
+      "buys": 2,
+      "sells": 3,
       "holds": 2,
-      "ratio": 0.143
+      "ratio": -0.143
     },
     "votes": {
       "ema_cross": {
@@ -274,26 +274,26 @@
         "muted": false
       },
       "chg_1w": {
-        "vote": 1,
+        "vote": -1,
         "muted": false
       }
     }
   },
   "summary": {
-    "trades": 87,
-    "members": 24,
-    "congress": 24,
+    "trades": 39,
+    "members": 12,
+    "congress": 12,
     "executive": 0,
-    "whoLabel": "24 members of Congress",
-    "buys": 38,
-    "sells": 49,
+    "whoLabel": "12 members of Congress",
+    "buys": 20,
+    "sells": 19,
     "other": 0,
     "firstTx": "2019-11-27",
     "lastTx": "2026-11-17",
     "lastFiling": "2026-12-22",
-    "estBuyLabel": "$579K",
-    "estSellLabel": "$675K",
-    "pctLate": 29
+    "estBuyLabel": "$252K",
+    "estSellLabel": "$152K",
+    "pctLate": 46
   },
   "topMembers": [
     {
@@ -308,25 +308,14 @@
       "hasPage": false
     },
     {
-      "name": "Josh Gottheimer",
-      "slug": "josh-gottheimer",
-      "party": "D",
-      "chamber": "House",
-      "trades": 13,
-      "buys": 1,
-      "sells": 12,
-      "estLabel": "$104K",
-      "hasPage": true
-    },
-    {
       "name": "David J. Taylor",
       "slug": "david-j-taylor",
       "party": "R",
       "chamber": "House",
-      "trades": 8,
-      "buys": 3,
-      "sells": 5,
-      "estLabel": "$89K",
+      "trades": 5,
+      "buys": 1,
+      "sells": 4,
+      "estLabel": "$40K",
       "hasPage": false
     },
     {
@@ -334,44 +323,11 @@
       "slug": "gilbert-ray-cisneros-jr",
       "party": "D",
       "chamber": "House",
-      "trades": 6,
-      "buys": 4,
-      "sells": 2,
-      "estLabel": "$115K",
+      "trades": 4,
+      "buys": 3,
+      "sells": 1,
+      "estLabel": "$99K",
       "hasPage": true
-    },
-    {
-      "name": "Jonathan L. Jackson",
-      "slug": "jonathan-l-jackson",
-      "party": "D",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 2,
-      "sells": 2,
-      "estLabel": "$81K",
-      "hasPage": false
-    },
-    {
-      "name": "Julie Johnson",
-      "slug": "julie-johnson",
-      "party": "D",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 0,
-      "sells": 4,
-      "estLabel": "$32K",
-      "hasPage": false
-    },
-    {
-      "name": "Lisa C. McClain",
-      "slug": "lisa-c-mcclain",
-      "party": "R",
-      "chamber": "House",
-      "trades": 4,
-      "buys": 2,
-      "sells": 2,
-      "estLabel": "$32K",
-      "hasPage": false
     },
     {
       "name": "Michael A. Rulli",
@@ -385,26 +341,70 @@
       "hasPage": false
     },
     {
-      "name": "John Boozman",
-      "slug": "john-boozman",
-      "party": "R",
+      "name": "Angus S. King, Jr.",
+      "slug": "angus-s-king-jr",
+      "party": "I",
       "chamber": "Senate",
-      "trades": 3,
-      "buys": 2,
+      "trades": 2,
+      "buys": 1,
       "sells": 1,
-      "estLabel": "$24K",
+      "estLabel": "$16K",
       "hasPage": false
     },
     {
-      "name": "Marjorie Taylor Greene",
-      "slug": "marjorie-taylor-greene",
+      "name": "Byron Donalds",
+      "slug": "byron-donalds",
       "party": "R",
       "chamber": "House",
-      "trades": 3,
-      "buys": 3,
+      "trades": 2,
+      "buys": 2,
       "sells": 0,
-      "estLabel": "$24K",
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Harriet M. Hageman",
+      "slug": "harriet-m-hageman",
+      "party": "R",
+      "chamber": "House",
+      "trades": 2,
+      "buys": 1,
+      "sells": 1,
+      "estLabel": "$16K",
+      "hasPage": false
+    },
+    {
+      "name": "Markwayne Mullin",
+      "slug": "markwayne-mullin",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 1,
+      "sells": 0,
+      "estLabel": "$33K",
+      "hasPage": false
+    },
+    {
+      "name": "Alan Armstrong",
+      "slug": "alan-armstrong",
+      "party": "R",
+      "chamber": "Senate",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
       "hasPage": true
+    },
+    {
+      "name": "Dan Newhouse",
+      "slug": "dan-newhouse",
+      "party": "R",
+      "chamber": "House",
+      "trades": 1,
+      "buys": 0,
+      "sells": 1,
+      "estLabel": "$8K",
+      "hasPage": false
     }
   ],
   "trades": [
@@ -713,15 +713,15 @@
   "faq": [
     {
       "q": "Who in Congress has traded LLY stock?",
-      "a": "24 members of Congress have disclosed 87 LLY trades since November 2019. The most active is Lucy McBath, with 15 trades, followed by Josh Gottheimer and David J. Taylor. Each trade on this page links to the official filing it came from."
+      "a": "12 members of Congress have disclosed 39 LLY trades since November 2019. The most active is Lucy McBath, with 15 trades, followed by David J. Taylor and Gilbert Ray Cisneros, Jr.. Each trade on this page links to the official filing it came from."
     },
     {
       "q": "Is Congress buying or selling LLY?",
-      "a": "Of the 87 disclosed LLY trades, 38 were buys and 49 were sells. By the midpoint of each filed amount bracket, the buying comes to about $579K and the selling to about $675K. Filings disclose brackets, never exact amounts, so these totals are estimates."
+      "a": "Of the 39 disclosed LLY trades, 20 were buys and 19 were sells. By the midpoint of each filed amount bracket, the buying comes to about $252K and the selling to about $152K. Filings disclose brackets, never exact amounts, so these totals are estimates."
     },
     {
       "q": "How late are LLY trades disclosed?",
-      "a": "29% of the disclosed LLY trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 17, 2026, and the newest filing arrived on Dec 22, 2026."
+      "a": "46% of the disclosed LLY trades were filed late, past the STOCK Act's 45-day legal maximum. The newest trade is dated Nov 17, 2026, and the newest filing arrived on Dec 22, 2026."
     }
   ]
 }
